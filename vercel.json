@@ -1,0 +1,17 @@
+{
+  "functions": {
+    "backend/main.py": {
+      "maxDuration": 30,
+      "excludeFiles": "{tests/**,legacy/**,paper_visualizations/**,vaayu_ml/authoritative_data/cpcb_raw/**,vaayu_ml/authoritative_data/raw_meteorology/**,vaayu_ml/d4/models/**,vaayu_ml/d4_1/models/**,vaayu_ml/d4/shap/shap_values.npy,vaayu_ml/d4_1/shap/shap_values.npy,vaayu_ml/d4_2/shap/shap_values.npy,.venv/**,node_modules/**}"
+    }
+  },
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "rewrites": [
+    { "source": "/api/(.*)", "destination": "/backend/main.py" },
+    { "source": "/cities", "destination": "/backend/main.py" },
+    { "source": "/map", "destination": "/backend/main.py" },
+    { "source": "/metrics", "destination": "/backend/main.py" },
+    { "source": "/predict", "destination": "/backend/main.py" }
+  ]
+}

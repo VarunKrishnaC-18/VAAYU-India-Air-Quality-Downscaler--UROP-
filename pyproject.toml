@@ -1,0 +1,9 @@
+[project]
+name = "vaayu-backend"
+version = "1.0.0"
+requires-python = ">=3.12"
+description = "VAAYU — ML-based PM2.5 spatial estimation API"
+
+[tool.vercel]
+# Tell Vercel where to find the FastAPI app object
+entrypoint = "backend.main:app"
