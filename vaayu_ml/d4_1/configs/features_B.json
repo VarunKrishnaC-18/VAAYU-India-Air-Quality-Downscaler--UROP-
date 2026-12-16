@@ -1,0 +1,33 @@
+{
+  "experiment": "B",
+  "features": [
+    "temp_2m_c",
+    "humidity_pct",
+    "dew_point_c",
+    "wind_speed_kmh",
+    "surface_pressure_hpa",
+    "precipitation_mm",
+    "cloud_cover_pct",
+    "solar_radiation_wm2",
+    "wind_dir_sin",
+    "wind_dir_cos",
+    "dew_point_depression",
+    "latitude",
+    "longitude",
+    "hour",
+    "day_of_week",
+    "month",
+    "day_of_year",
+    "is_weekend",
+    "season",
+    "hour_sin",
+    "hour_cos",
+    "day_of_year_sin",
+    "day_of_year_cos",
+    "boundary_layer_height_m"
+  ],
+  "count": 24,
+  "has_blh": true,
+  "has_sh": false,
+  "has_dpd": true
+}

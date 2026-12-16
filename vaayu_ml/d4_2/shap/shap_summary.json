@@ -1,0 +1,122 @@
+{
+  "model": "LightGBM",
+  "sample_size": 5000,
+  "causality_disclaimer": "SHAP values describe statistical model attribution and relative predictive contribution, not physical atmospheric causation.",
+  "feature_importance": [
+    {
+      "rank": 1,
+      "feature": "day_of_year_cos",
+      "mean_abs_shap": 10.7386
+    },
+    {
+      "rank": 2,
+      "feature": "latitude",
+      "mean_abs_shap": 7.6184
+    },
+    {
+      "rank": 3,
+      "feature": "surface_pressure_hpa",
+      "mean_abs_shap": 6.2665
+    },
+    {
+      "rank": 4,
+      "feature": "dew_point_c",
+      "mean_abs_shap": 5.8234
+    },
+    {
+      "rank": 5,
+      "feature": "longitude",
+      "mean_abs_shap": 5.4875
+    },
+    {
+      "rank": 6,
+      "feature": "day_of_year",
+      "mean_abs_shap": 3.2002
+    },
+    {
+      "rank": 7,
+      "feature": "wind_speed_kmh",
+      "mean_abs_shap": 2.9645
+    },
+    {
+      "rank": 8,
+      "feature": "cloud_cover_pct",
+      "mean_abs_shap": 2.0973
+    },
+    {
+      "rank": 9,
+      "feature": "day_of_year_sin",
+      "mean_abs_shap": 1.9535
+    },
+    {
+      "rank": 10,
+      "feature": "hour",
+      "mean_abs_shap": 1.8415
+    },
+    {
+      "rank": 11,
+      "feature": "solar_radiation_wm2",
+      "mean_abs_shap": 1.7483
+    },
+    {
+      "rank": 12,
+      "feature": "dew_point_depression",
+      "mean_abs_shap": 1.5961
+    },
+    {
+      "rank": 13,
+      "feature": "temp_2m_c",
+      "mean_abs_shap": 1.3542
+    },
+    {
+      "rank": 14,
+      "feature": "hour_sin",
+      "mean_abs_shap": 1.2755
+    },
+    {
+      "rank": 15,
+      "feature": "precipitation_mm",
+      "mean_abs_shap": 1.0438
+    },
+    {
+      "rank": 16,
+      "feature": "humidity_pct",
+      "mean_abs_shap": 0.6298
+    },
+    {
+      "rank": 17,
+      "feature": "hour_cos",
+      "mean_abs_shap": 0.6248
+    },
+    {
+      "rank": 18,
+      "feature": "season",
+      "mean_abs_shap": 0.5786
+    },
+    {
+      "rank": 19,
+      "feature": "wind_dir_sin",
+      "mean_abs_shap": 0.4875
+    },
+    {
+      "rank": 20,
+      "feature": "day_of_week",
+      "mean_abs_shap": 0.4775
+    },
+    {
+      "rank": 21,
+      "feature": "wind_dir_cos",
+      "mean_abs_shap": 0.465
+    },
+    {
+      "rank": 22,
+      "feature": "month",
+      "mean_abs_shap": 0.2937
+    },
+    {
+      "rank": 23,
+      "feature": "is_weekend",
+      "mean_abs_shap": 0.026
+    }
+  ]
+}

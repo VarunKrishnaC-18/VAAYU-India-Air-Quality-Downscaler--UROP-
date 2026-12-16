@@ -1,0 +1,222 @@
+[
+  {
+    "canonical_city": "Agartala",
+    "latitude": 23.8315,
+    "longitude": 91.2868,
+    "timestamp": "2024-11-15T06:30:00Z",
+    "predicted_pm25": 60.47,
+    "observed_pm25": 42.96,
+    "model_version": "D4.2-LightGBM",
+    "model_hash": "9fcfe538253eda41626a5153c5fdb84eaaef3e93520d045ea3ce59b08536d2cb"
+  },
+  {
+    "canonical_city": "Ahmedabad",
+    "latitude": 23.0225,
+    "longitude": 72.5714,
+    "timestamp": "2024-11-15T06:30:00Z",
+    "predicted_pm25": 55.9,
+    "observed_pm25": 51.9,
+    "model_version": "D4.2-LightGBM",
+    "model_hash": "9fcfe538253eda41626a5153c5fdb84eaaef3e93520d045ea3ce59b08536d2cb"
+  },
+  {
+    "canonical_city": "Bengaluru",
+    "latitude": 12.9716,
+    "longitude": 77.5946,
+    "timestamp": "2024-11-15T06:30:00Z",
+    "predicted_pm25": 37.94,
+    "observed_pm25": 19.51,
+    "model_version": "D4.2-LightGBM",
+    "model_hash": "9fcfe538253eda41626a5153c5fdb84eaaef3e93520d045ea3ce59b08536d2cb"
+  },
+  {
+    "canonical_city": "Bhopal",
+    "latitude": 23.2599,
+    "longitude": 77.4126,
+    "timestamp": "2024-11-15T06:30:00Z",
+    "predicted_pm25": 76.65,
+    "observed_pm25": 62.5,
+    "model_version": "D4.2-LightGBM",
+    "model_hash": "9fcfe538253eda41626a5153c5fdb84eaaef3e93520d045ea3ce59b08536d2cb"
+  },
+  {
+    "canonical_city": "Bhubaneswar",
+    "latitude": 20.2961,
+    "longitude": 85.8245,
+    "timestamp": "2024-11-15T06:30:00Z",
+    "predicted_pm25": 62.24,
+    "observed_pm25": 73.5,
+    "model_version": "D4.2-LightGBM",
+    "model_hash": "9fcfe538253eda41626a5153c5fdb84eaaef3e93520d045ea3ce59b08536d2cb"
+  },
+  {
+    "canonical_city": "Chandigarh",
+    "latitude": 30.7333,
+    "longitude": 76.7794,
+    "timestamp": "2024-11-15T06:30:00Z",
+    "predicted_pm25": 72.93,
+    "observed_pm25": 151.66,
+    "model_version": "D4.2-LightGBM",
+    "model_hash": "9fcfe538253eda41626a5153c5fdb84eaaef3e93520d045ea3ce59b08536d2cb"
+  },
+  {
+    "canonical_city": "Chennai",
+    "latitude": 13.0827,
+    "longitude": 80.2707,
+    "timestamp": "2024-11-15T06:30:00Z",
+    "predicted_pm25": 33.88,
+    "observed_pm25": 18.38,
+    "model_version": "D4.2-LightGBM",
+    "model_hash": "9fcfe538253eda41626a5153c5fdb84eaaef3e93520d045ea3ce59b08536d2cb"
+  },
+  {
+    "canonical_city": "Dehradun",
+    "latitude": 30.3165,
+    "longitude": 78.0322,
+    "timestamp": "2024-11-15T06:30:00Z",
+    "predicted_pm25": 32.54,
+    "observed_pm25": 52.27,
+    "model_version": "D4.2-LightGBM",
+    "model_hash": "9fcfe538253eda41626a5153c5fdb84eaaef3e93520d045ea3ce59b08536d2cb"
+  },
+  {
+    "canonical_city": "Delhi",
+    "latitude": 28.6139,
+    "longitude": 77.209,
+    "timestamp": "2024-11-15T06:30:00Z",
+    "predicted_pm25": 226.96,
+    "observed_pm25": 344.99,
+    "model_version": "D4.2-LightGBM",
+    "model_hash": "9fcfe538253eda41626a5153c5fdb84eaaef3e93520d045ea3ce59b08536d2cb"
+  },
+  {
+    "canonical_city": "Gangtok",
+    "latitude": 27.3389,
+    "longitude": 88.6065,
+    "timestamp": "2024-11-15T06:30:00Z",
+    "predicted_pm25": 6.47,
+    "observed_pm25": NaN,
+    "model_version": "D4.2-LightGBM",
+    "model_hash": "9fcfe538253eda41626a5153c5fdb84eaaef3e93520d045ea3ce59b08536d2cb"
+  },
+  {
+    "canonical_city": "Gurugram",
+    "latitude": 28.4595,
+    "longitude": 77.0266,
+    "timestamp": "2024-11-15T06:30:00Z",
+    "predicted_pm25": 203.95,
+    "observed_pm25": 130.04,
+    "model_version": "D4.2-LightGBM",
+    "model_hash": "9fcfe538253eda41626a5153c5fdb84eaaef3e93520d045ea3ce59b08536d2cb"
+  },
+  {
+    "canonical_city": "Guwahati",
+    "latitude": 26.1445,
+    "longitude": 91.7362,
+    "timestamp": "2024-11-15T06:30:00Z",
+    "predicted_pm25": 51.13,
+    "observed_pm25": 25.38,
+    "model_version": "D4.2-LightGBM",
+    "model_hash": "9fcfe538253eda41626a5153c5fdb84eaaef3e93520d045ea3ce59b08536d2cb"
+  },
+  {
+    "canonical_city": "Hyderabad",
+    "latitude": 17.385,
+    "longitude": 78.4867,
+    "timestamp": "2024-11-15T06:30:00Z",
+    "predicted_pm25": 44.08,
+    "observed_pm25": 43.37,
+    "model_version": "D4.2-LightGBM",
+    "model_hash": "9fcfe538253eda41626a5153c5fdb84eaaef3e93520d045ea3ce59b08536d2cb"
+  },
+  {
+    "canonical_city": "Jaipur",
+    "latitude": 26.9124,
+    "longitude": 75.7873,
+    "timestamp": "2024-11-15T06:30:00Z",
+    "predicted_pm25": 111.47,
+    "observed_pm25": 64.48,
+    "model_version": "D4.2-LightGBM",
+    "model_hash": "9fcfe538253eda41626a5153c5fdb84eaaef3e93520d045ea3ce59b08536d2cb"
+  },
+  {
+    "canonical_city": "Kolkata",
+    "latitude": 22.5726,
+    "longitude": 88.3639,
+    "timestamp": "2024-11-15T06:30:00Z",
+    "predicted_pm25": 52.92,
+    "observed_pm25": 77.22,
+    "model_version": "D4.2-LightGBM",
+    "model_hash": "9fcfe538253eda41626a5153c5fdb84eaaef3e93520d045ea3ce59b08536d2cb"
+  },
+  {
+    "canonical_city": "Lucknow",
+    "latitude": 26.8467,
+    "longitude": 80.9462,
+    "timestamp": "2024-11-15T06:30:00Z",
+    "predicted_pm25": 65.01,
+    "observed_pm25": 142.87,
+    "model_version": "D4.2-LightGBM",
+    "model_hash": "9fcfe538253eda41626a5153c5fdb84eaaef3e93520d045ea3ce59b08536d2cb"
+  },
+  {
+    "canonical_city": "Mumbai",
+    "latitude": 19.076,
+    "longitude": 72.8777,
+    "timestamp": "2024-11-15T06:30:00Z",
+    "predicted_pm25": 53.96,
+    "observed_pm25": 52.1,
+    "model_version": "D4.2-LightGBM",
+    "model_hash": "9fcfe538253eda41626a5153c5fdb84eaaef3e93520d045ea3ce59b08536d2cb"
+  },
+  {
+    "canonical_city": "Patna",
+    "latitude": 25.5941,
+    "longitude": 85.1376,
+    "timestamp": "2024-11-15T06:30:00Z",
+    "predicted_pm25": 87.72,
+    "observed_pm25": 119.73,
+    "model_version": "D4.2-LightGBM",
+    "model_hash": "9fcfe538253eda41626a5153c5fdb84eaaef3e93520d045ea3ce59b08536d2cb"
+  },
+  {
+    "canonical_city": "Raipur",
+    "latitude": 21.2514,
+    "longitude": 81.6296,
+    "timestamp": "2024-11-15T06:30:00Z",
+    "predicted_pm25": 40.6,
+    "observed_pm25": 11.44,
+    "model_version": "D4.2-LightGBM",
+    "model_hash": "9fcfe538253eda41626a5153c5fdb84eaaef3e93520d045ea3ce59b08536d2cb"
+  },
+  {
+    "canonical_city": "Shillong",
+    "latitude": 25.5788,
+    "longitude": 91.8933,
+    "timestamp": "2024-11-15T06:30:00Z",
+    "predicted_pm25": 14.92,
+    "observed_pm25": NaN,
+    "model_version": "D4.2-LightGBM",
+    "model_hash": "9fcfe538253eda41626a5153c5fdb84eaaef3e93520d045ea3ce59b08536d2cb"
+  },
+  {
+    "canonical_city": "Thiruvananthapuram",
+    "latitude": 8.5241,
+    "longitude": 76.9366,
+    "timestamp": "2024-11-15T06:30:00Z",
+    "predicted_pm25": 24.27,
+    "observed_pm25": 22.93,
+    "model_version": "D4.2-LightGBM",
+    "model_hash": "9fcfe538253eda41626a5153c5fdb84eaaef3e93520d045ea3ce59b08536d2cb"
+  },
+  {
+    "canonical_city": "Visakhapatnam",
+    "latitude": 17.6868,
+    "longitude": 83.2185,
+    "timestamp": "2024-11-15T06:30:00Z",
+    "predicted_pm25": 51.77,
+    "observed_pm25": 93.5,
+    "model_version": "D4.2-LightGBM",
+    "model_hash": "9fcfe538253eda41626a5153c5fdb84eaaef3e93520d045ea3ce59b08536d2cb"
+  }
+]

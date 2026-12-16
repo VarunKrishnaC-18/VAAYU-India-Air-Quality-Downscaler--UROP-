@@ -1,0 +1,43 @@
+{
+  "environment": {
+    "timestamp_utc": "2026-09-25T18:13:48.324380+00:00",
+    "python_version": "3.14.2 (v3.14.2:df793163d58, Dec  5 2025, 12:18:06) [Clang 16.0.0 (clang-1600.0.26.6)]",
+    "platform": "macOS-15.5-arm64-arm-64bit-Mach-O",
+    "processor": "arm",
+    "packages": {
+      "sklearn": "1.5.2",
+      "lightgbm": "4.6.0",
+      "xgboost": "3.2.0",
+      "shap": "0.51.0"
+    }
+  },
+  "integrity": {
+    "d3_hash": "98fb8d606b7695c52e713c54493523182596bee81f1271ace1fc6389654281d1",
+    "d3_status": "MATCH",
+    "d4_final_model_hash": "af071b8bc090be90847ed4d116cc8512811a15a66c0709811f533c137f50009b",
+    "d4_status": "MATCH"
+  },
+  "selected_experiment": "D4.1-A",
+  "final_metrics": {
+    "r2": 0.537236,
+    "rmse": 30.7297,
+    "mae": 18.6516,
+    "n": 173346
+  },
+  "spatial_cv_metrics": {
+    "model": "LightGBM",
+    "mean_r2": 0.4871790000000001,
+    "std_r2": 0.1023257249317101,
+    "mean_rmse": 31.049580000000002,
+    "std_rmse": 5.202649279126935,
+    "mean_mae": 21.70866,
+    "std_mae": 3.8615296588787196,
+    "overall_oof_r2": 0.524488,
+    "overall_oof_rmse": 31.7335,
+    "overall_oof_mae": 21.8753,
+    "median_best_iteration": 280
+  },
+  "d3_hash": "98fb8d606b7695c52e713c54493523182596bee81f1271ace1fc6389654281d1",
+  "d4_intact": true,
+  "elapsed_seconds": 695.22
+}

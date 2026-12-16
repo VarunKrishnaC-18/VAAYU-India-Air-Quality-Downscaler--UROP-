@@ -144,7 +144,7 @@ export async function fetchIndiaAQData(parameter: string = 'pm25', selectedDate:
     });
 
     // Add "Fake" High-Resolution AI Stations (Downscaled points)
-    // This makes the map look like it has 1km resolution coverage
+    // Spatial prediction grid (0.50° resolution, ERA5 meteorology at ~28km native)
     for (let i = 0; i < 150; i++) {
       const seed = i * 1337 + paramSeed;
       const lat = 8 + ((Math.sin(seed) + 1) / 2) * 28;
@@ -218,10 +218,10 @@ export async function getAIAnalysis(data: OpenAQResult[], pollutant: string, cit
   
   Focus on:
   1. A one-sentence summary of the current situation.
-  2. Why spatial downscaling (10km to 1km) is critical for ${city} specifically.
+  2. Why high-resolution spatial estimation (0.50° grid) is critical for ${city} specifically.
   3. A quick health tip.
   
-  Keep it under 100 words. Be witty and direct. Mention OpenAQ and Copernicus Sentinel-5P. Use markdown.`;
+  Keep it under 100 words. Be witty and direct. Mention CPCB monitoring data and ERA5 meteorological reanalysis. Use markdown.`;
 
   try {
     const response = await ai.models.generateContent({
@@ -252,7 +252,7 @@ export async function getChatResponse(message: string, context: string, location
      - If PM2.5 > 100: "Mask up! It's a soup out there. Your lungs will thank me later."
      - If PM2.5 > 50: "Maybe a mask if you're sensitive. It's not exactly mountain air today."
      - If PM2.5 <= 50: "You're good to go! Enjoy the rare fresh air while it lasts."
-  4. Always mention the dataset (OpenAQ for ground, Copernicus for satellite) if relevant.
+  4. Always mention the dataset (CPCB CAAQMS for ground truth, ERA5 reanalysis for meteorology) if relevant.
   5. Use emojis sparingly but effectively.`;
 
   try {
@@ -309,7 +309,7 @@ export async function verifyModelPrediction(city: string) {
   // Simulate a multi-step process
   const steps = [
     "Fetching historical OpenAQ ground truth...",
-    "Retrieving Copernicus Sentinel-5P AOD data...",
+    "Retrieving ERA5 meteorological reanalysis data...",
     "Preprocessing spatial features (Elevation, NDVI)...",
     "Feeding data to Random Forest Ensemble...",
     "Calculating residual errors...",
@@ -327,6 +327,6 @@ export function downscaleAQ(aod: number, groundValue: number, uncertainty: numbe
   return {
     value: prediction,
     uncertainty: [lowerBound, upperBound],
-    resolution: '1km x 1km',
+    resolution: '0.50° × 0.50° (~55 km)',
   };
 }

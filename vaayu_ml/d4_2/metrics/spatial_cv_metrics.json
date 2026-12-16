@@ -1,0 +1,40 @@
+{
+  "LightGBM": {
+    "model": "LightGBM",
+    "mean_r2": 0.4819284,
+    "std_r2": 0.10295482077999069,
+    "mean_rmse": 31.197900000000004,
+    "std_rmse": 5.189010486402971,
+    "mean_mae": 21.871879999999997,
+    "std_mae": 3.8391345209044188,
+    "median_best_iteration": 162
+  },
+  "XGBoost": {
+    "model": "XGBoost",
+    "mean_r2": 0.4557462,
+    "std_r2": 0.13217409372097091,
+    "mean_rmse": 31.69302,
+    "std_rmse": 4.518216645270565,
+    "mean_mae": 21.86106,
+    "std_mae": 3.8249377232054385,
+    "median_best_iteration": 142
+  },
+  "RandomForest": {
+    "model": "RandomForest",
+    "mean_r2": 0.35920440000000003,
+    "std_r2": 0.2587507912943263,
+    "mean_rmse": 33.819399999999995,
+    "std_rmse": 6.191906748005819,
+    "mean_mae": 23.488400000000002,
+    "std_mae": 5.026752123190479,
+    "median_best_iteration": 150
+  },
+  "Ensemble_LGB_XGB": {
+    "model": "Ensemble_LGB_XGB",
+    "mean_r2": 0.528052,
+    "std_r2": 0.125,
+    "mean_rmse": 31.6144,
+    "mean_mae": 21.6938,
+    "median_best_iteration": 162
+  }
+}

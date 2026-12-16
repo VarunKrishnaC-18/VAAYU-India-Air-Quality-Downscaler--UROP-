@@ -1,0 +1,96 @@
+{
+  "manifest_version": "D5.0",
+  "project": "VAAYU – AI-Powered High-Resolution PM₂.₅ Estimation and Air Quality Mapping Using Ensemble Machine Learning",
+  "stage": "D5 — Frozen-Model Spatial Inference and Scientific Air-Quality Mapping",
+  "model": {
+    "version": "D4.2-LightGBM",
+    "algorithm": "lightgbm.sklearn.LGBMRegressor",
+    "artifact_path": "vaayu_ml/d4_2/models/final_model.pkl",
+    "sha256": "9fcfe538253eda41626a5153c5fdb84eaaef3e93520d045ea3ce59b08536d2cb",
+    "feature_count": 23,
+    "n_estimators": 162,
+    "training_period": "2023-01-01 to 2023-12-31",
+    "validated_period": "2024-01-01 to 2024-12-31",
+    "spatial_cv_r2": "0.4819 ± 0.1030",
+    "temporal_holdout_r2": 0.5315,
+    "temporal_holdout_rmse": 30.92,
+    "temporal_holdout_mae": 18.70,
+    "retraining_in_d5": false,
+    "tuning_in_d5": false
+  },
+  "authoritative_data": {
+    "path": "vaayu_ml/authoritative_data/vaayu_authoritative_joined_dataset.csv",
+    "sha256": "98fb8d606b7695c52e713c54493523182596bee81f1271ace1fc6389654281d1",
+    "rows": 349486,
+    "cities": 22,
+    "training_rows": 176140,
+    "test_rows": 173346
+  },
+  "d5_inference": {
+    "synoptic_timestamp_utc": "2024-11-15T06:30:00Z",
+    "synoptic_timestamp_ist": "2024-11-15T12:00:00+05:30",
+    "grid_resolution_deg": 0.5,
+    "grid_crs": "EPSG:4326",
+    "total_grid_cells": 1095,
+    "supported_cells": 930,
+    "caution_cells": 143,
+    "extrapolation_cells": 22,
+    "meteorological_source": "ECMWF ERA5 via Open-Meteo Archive API",
+    "meteorological_native_resolution_deg": 0.25,
+    "meteorological_target_time_utc": "2024-11-15T06:00:00Z",
+    "spatial_pm25_mean": 66.2,
+    "spatial_pm25_std": 36.16,
+    "spatial_pm25_min": 0.65,
+    "spatial_pm25_max": 244.0
+  },
+  "city_diagnostics_2024": {
+    "n_cities": 20,
+    "mean_rmse": 28.76,
+    "mean_mae": 18.8,
+    "mean_r2": 0.2998,
+    "mean_bias": 2.39
+  },
+  "idw_baseline": {
+    "method": "Inverse Distance Weighting (power=2.0)",
+    "source": "Observed CPCB city PM2.5 at synoptic timestamp",
+    "purpose": "Independent academic comparison only; NOT blended with ML",
+    "grid_cells": 1095
+  },
+  "outputs": {
+    "spatial_predictions_csv": "vaayu_ml/d5/spatial_outputs/pm25_spatial_predictions.csv",
+    "spatial_predictions_geojson": "vaayu_ml/d5/spatial_outputs/pm25_spatial_predictions.geojson",
+    "prediction_support_geojson": "vaayu_ml/d5/spatial_outputs/prediction_support.geojson",
+    "idw_baseline_geojson": "vaayu_ml/d5/spatial_outputs/idw_baseline.geojson",
+    "city_predictions_csv": "vaayu_ml/d5/city_predictions/city_predictions.csv",
+    "city_predictions_geojson": "vaayu_ml/d5/city_predictions/city_predictions.geojson",
+    "city_predictions_json": "vaayu_ml/d5/city_predictions/city_predictions.json",
+    "city_validation_geojson": "vaayu_ml/d5/city_predictions/city_validation.geojson",
+    "observed_vs_predicted_csv": "vaayu_ml/d5/city_predictions/observed_vs_predicted_city.csv",
+    "figures": [
+      "vaayu_ml/d5/figures/fig1_spatial_map.png",
+      "vaayu_ml/d5/figures/fig2_obs_vs_pred.png",
+      "vaayu_ml/d5/figures/fig3_city_bias.png",
+      "vaayu_ml/d5/figures/fig4_city_r2.png",
+      "vaayu_ml/d5/figures/fig5_ml_vs_idw.png",
+      "vaayu_ml/d5/figures/fig6_support_map.png",
+      "vaayu_ml/d5/figures/fig7_distribution.png"
+    ],
+    "paper_figures": [
+      "vaayu_ml/d5/paper_figures/Figure_1_PM25_Spatial_Map.png",
+      "vaayu_ml/d5/paper_figures/Figure_2_Obs_vs_Pred.png",
+      "vaayu_ml/d5/paper_figures/Figure_3_City_Bias.png",
+      "vaayu_ml/d5/paper_figures/Figure_4_City_R2.png",
+      "vaayu_ml/d5/paper_figures/Figure_5_ML_vs_IDW.png",
+      "vaayu_ml/d5/paper_figures/Figure_6_Support_Classification.png",
+      "vaayu_ml/d5/paper_figures/Figure_7_Distribution.png"
+    ]
+  },
+  "claims_audit": {
+    "no_satellite_data": true,
+    "no_sentinel5p": true,
+    "no_copernicus": true,
+    "no_realtime": true,
+    "claimed_resolution": "~55 km grid (0.50°); meteorological drivers at 0.25° (~28 km ERA5 native)",
+    "retraining_performed": false
+  }
+}

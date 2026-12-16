@@ -1,0 +1,182 @@
+canonical_city,canonical_state,cpcb_state,cpcb_city,station_id,station_name,operator,latitude,longitude,available_2023,available_2024,all_years,source
+Agartala,Tripura,Tripura,Agartala,site_5587,"Bardowali, Agartala - Tripura SPCB",Tripura SPCB,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Agartala,Tripura,Tripura,Agartala,site_5377,"Kunjaban, Agartala - Tripura SPCB",Tripura SPCB,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Ahmedabad,Gujarat,Gujarat,Ahmedabad,site_5453,"Chandkheda, Ahmedabad - IITM",IITM,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Ahmedabad,Gujarat,Gujarat,Ahmedabad,site_5450,"Gyaspur, Ahmedabad - IITM",IITM,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Ahmedabad,Gujarat,Gujarat,Ahmedabad,site_308,"Maninagar, Ahmedabad - GPCB",GPCB,,,True,True,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Ahmedabad,Gujarat,Gujarat,Ahmedabad,site_5452,"Raikhad, Ahmedabad - IITM",IITM,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Ahmedabad,Gujarat,Gujarat,Ahmedabad,site_5451,"Rakhial, Ahmedabad - IITM",IITM,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Ahmedabad,Gujarat,Gujarat,Ahmedabad,site_5454,"SAC ISRO Bopal, Ahmedabad - IITM",IITM,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Ahmedabad,Gujarat,Gujarat,Ahmedabad,site_5455,"SAC ISRO Satellite, Ahmedabad - IITM",IITM,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Ahmedabad,Gujarat,Gujarat,Ahmedabad,site_5449,"Sardar Vallabhbhai Patel Stadium, Ahmedabad - IITM",IITM,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Ahmedabad,Gujarat,Gujarat,Ahmedabad,site_5456,"SVPI Airport Hansol, Ahmedabad - IITM",IITM,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Aizawl,Mizoram,Mizoram,Aizawl,site_5346,"Sikulpuikawn, Aizawl - Mizoram PCB",Mizoram PCB,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Bengaluru,Karnataka,Karnataka,Bengaluru,site_1553,"Bapuji Nagar, Bengaluru - KSPCB",KSPCB,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Bengaluru,Karnataka,Karnataka,Bengaluru,site_162,"BTM Layout, Bengaluru - CPCB",CPCB,,,True,True,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Bengaluru,Karnataka,Karnataka,Bengaluru,site_164,"BWSSB Kadabesanahalli, Bengaluru - CPCB",CPCB,,,True,False,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2025,2026",CPCB_CAAQMS_repository
+Bengaluru,Karnataka,Karnataka,Bengaluru,site_165,"City Railway Station, Bengaluru - KSPCB",KSPCB,,,True,True,"2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Bengaluru,Karnataka,Karnataka,Bengaluru,site_1554,"Hebbal, Bengaluru - KSPCB",KSPCB,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Bengaluru,Karnataka,Karnataka,Bengaluru,site_1555,"Hombegowda Nagar, Bengaluru - KSPCB",KSPCB,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Bengaluru,Karnataka,Karnataka,Bengaluru,site_1556,"Jayanagar 5th Block, Bengaluru - KSPCB",KSPCB,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Bengaluru,Karnataka,Karnataka,Bengaluru,site_5729,"Jigani, Bengaluru - KSPCB",KSPCB,,,True,True,"2017,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Bengaluru,Karnataka,Karnataka,Bengaluru,site_5681,"Kasturi Nagar, Bengaluru - KSPCB",KSPCB,,,True,True,"2017,2018,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Bengaluru,Karnataka,Karnataka,Bengaluru,site_163,"Peenya, Bengaluru - CPCB",CPCB,,,True,True,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Bengaluru,Karnataka,Karnataka,Bengaluru,site_5678,"RVCE-Mailasandra, Bengaluru - KSPCB",KSPCB,,,True,True,"2017,2018,2022,2023,2024,2025",CPCB_CAAQMS_repository
+Bengaluru,Karnataka,Karnataka,Bengaluru,site_166,"Sanegurava Halli, Bengaluru - KSPCB",KSPCB,,,True,True,"2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Bengaluru,Karnataka,Karnataka,Bengaluru,site_5686,"Shivapura_Peenya, Bengaluru - KSPCB",KSPCB,,,True,True,"2017,2018,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Bengaluru,Karnataka,Karnataka,Bengaluru,site_1558,"Silk Board, Bengaluru - KSPCB",KSPCB,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Bhopal,Madhya Pradesh,Madhya Pradesh,Bhopal,site_5708,"Idgah Hills, Bhopal - MPPCB",MPPCB,,,True,True,"2017,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Bhopal,Madhya Pradesh,Madhya Pradesh,Bhopal,site_5650,"Paryavaran Parisar, Bhopal - MPPCB",MPPCB,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Bhopal,Madhya Pradesh,Madhya Pradesh,Bhopal,site_5247,"T T Nagar, Bhopal - MPPCB",MPPCB,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Bhubaneswar,Odisha,Odisha,Bhubaneswar,site_5940,"Lingraj Mandir, Bhubaneswar - OSPCB",OSPCB,,,True,True,"2023,2024,2025,2026",CPCB_CAAQMS_repository
+Bhubaneswar,Odisha,Odisha,Bhubaneswar,site_5943,"Patia, Bhubaneswar - OSPCB",OSPCB,,,True,True,"2023,2024,2025,2026",CPCB_CAAQMS_repository
+Chandigarh,Chandigarh,Chandigarh,Chandigarh,site_5491,"Sector 22, Chandigarh - CPCC",CPCC,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Chandigarh,Chandigarh,Chandigarh,Chandigarh,site_5127,"Sector-25, Chandigarh - CPCC",CPCC,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025",CPCB_CAAQMS_repository
+Chandigarh,Chandigarh,Chandigarh,Chandigarh,site_5582,"Sector-53, Chandigarh - CPCC",CPCC,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025",CPCB_CAAQMS_repository
+Chennai,Tamil Nadu,Tamil Nadu,Chennai,site_293,"Alandur Bus Depot, Chennai - CPCB",CPCB,,,True,True,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Chennai,Tamil Nadu,Tamil Nadu,Chennai,site_5361,"Arumbakkam, Chennai - TNPCB",TNPCB,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Chennai,Tamil Nadu,Tamil Nadu,Chennai,site_5618,"Gandhi Nagar_Ennore, Chennai - TNPCB",TNPCB,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Chennai,Tamil Nadu,Tamil Nadu,Chennai,site_5365,"Kodungaiyur, Chennai - TNPCB",TNPCB,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Chennai,Tamil Nadu,Tamil Nadu,Chennai,site_306,"Manali, Chennai - CPCB",CPCB,,,True,True,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Chennai,Tamil Nadu,Tamil Nadu,Chennai,site_5092,"Manali Village, Chennai - TNPCB",TNPCB,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Chennai,Tamil Nadu,Tamil Nadu,Chennai,site_5363,"Perungudi, Chennai - TNPCB",TNPCB,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Chennai,Tamil Nadu,Tamil Nadu,Chennai,site_5364,"Royapuram, Chennai - TNPCB",TNPCB,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Chennai,Tamil Nadu,Tamil Nadu,Chennai,site_288,"Velachery Res. Area, Chennai - CPCB",CPCB,,,True,True,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Dehradun,Uttarakhand,Uttarakhand,Dehradun,site_5594,"Doon University, Dehradun - UKPCB",UKPCB,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Delhi,Delhi,Delhi,Delhi,site_5024,"Alipur, Delhi - DPCC",DPCC,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Delhi,Delhi,Delhi,Delhi,site_301,"Anand Vihar, Delhi - DPCC",DPCC,,,True,True,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Delhi,Delhi,Delhi,Delhi,site_1420,"Ashok Vihar, Delhi - DPCC",DPCC,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Delhi,Delhi,Delhi,Delhi,site_108,"Aya Nagar, Delhi - IITM",IITM,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Delhi,Delhi,Delhi,Delhi,site_1560,"Bawana, Delhi - DPCC",DPCC,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Delhi,Delhi,Delhi,Delhi,site_104,"Burari Crossing, Delhi - IITM",IITM,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Delhi,Delhi,Delhi,Delhi,site_6078,"Cantonment Area, Delhi - DPCC",DPCC,,,False,False,2026,CPCB_CAAQMS_repository
+Delhi,Delhi,Delhi,Delhi,site_5393,"Chandni Chowk, Delhi - IITM",IITM,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Delhi,Delhi,Delhi,Delhi,site_6079,"Commonwealth Sports Complex, Delhi - DPCC",DPCC,,,False,False,"2025,2026",CPCB_CAAQMS_repository
+Delhi,Delhi,Delhi,Delhi,site_103,"CRRI Mathura Road, Delhi - IITM",IITM,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Delhi,Delhi,Delhi,Delhi,site_1421,"Dr. Karni Singh Shooting Range, Delhi - DPCC",DPCC,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Delhi,Delhi,Delhi,Delhi,site_118,"DTU, Delhi - CPCB",CPCB,,,True,True,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Delhi,Delhi,Delhi,Delhi,site_1422,"Dwarka-Sector 8, Delhi - DPCC",DPCC,,,False,False,,CPCB_CAAQMS_repository
+Delhi,Delhi,Delhi,Delhi,site_106,"IGI Airport (T3), Delhi - IITM",IITM,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Delhi,Delhi,Delhi,Delhi,site_6080,"IGNOU_Maidan Garhi, Delhi - DPCC",DPCC,,,False,False,"2025,2026",CPCB_CAAQMS_repository
+Delhi,Delhi,Delhi,Delhi,site_114,"IHBAS, Dilshad Garden, Delhi - CPCB",CPCB,,,True,True,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Delhi,Delhi,Delhi,Delhi,site_6060,"IIT Delhi, Delhi - IITM",IITM,,,False,False,"2025,2026",CPCB_CAAQMS_repository
+Delhi,Delhi,Delhi,Delhi,site_109,"IMD Lodhi Road, Delhi - IITM",IITM,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Delhi,Delhi,Delhi,Delhi,site_117,"ITO, Delhi - CPCB",CPCB,,,True,True,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Delhi,Delhi,Delhi,Delhi,site_1423,"Jahangirpuri, Delhi - DPCC",DPCC,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Delhi,Delhi,Delhi,Delhi,site_1424,"Jawaharlal Nehru Stadium, Delhi - DPCC",DPCC,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Delhi,Delhi,Delhi,Delhi,site_6076,"JNU, Delhi - DPCC",DPCC,,,False,False,"2025,2026",CPCB_CAAQMS_repository
+Delhi,Delhi,Delhi,Delhi,site_5395,"Lodhi Road, Delhi - IITM",IITM,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Delhi,Delhi,Delhi,Delhi,site_1425,"Major Dhyan Chand National Stadium, Delhi - DPCC",DPCC,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Delhi,Delhi,Delhi,Delhi,site_122,"Mandir Marg, Delhi - DPCC",DPCC,,,True,True,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Delhi,Delhi,Delhi,Delhi,site_1561,"Mundka, Delhi - DPCC",DPCC,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Delhi,Delhi,Delhi,Delhi,site_1427,"Najafgarh, Delhi - DPCC",DPCC,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Delhi,Delhi,Delhi,Delhi,site_1426,"Narela, Delhi - DPCC",DPCC,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Delhi,Delhi,Delhi,Delhi,site_1429,"Nehru Nagar, Delhi - DPCC",DPCC,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Delhi,Delhi,Delhi,Delhi,site_105,"North Campus, DU, Delhi - IITM",IITM,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Delhi,Delhi,Delhi,Delhi,site_115,"NSIT Dwarka, Delhi - CPCB",CPCB,,,True,True,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Delhi,Delhi,Delhi,Delhi,site_6077,"NSUT Jaffarpur, Delhi - DPCC",DPCC,,,False,False,"2025,2026",CPCB_CAAQMS_repository
+Delhi,Delhi,Delhi,Delhi,site_1428,"Okhla Phase-2, Delhi - DPCC",DPCC,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025",CPCB_CAAQMS_repository
+Delhi,Delhi,Delhi,Delhi,site_1431,"Patparganj, Delhi - DPCC",DPCC,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Delhi,Delhi,Delhi,Delhi,site_125,"Punjabi Bagh, Delhi - DPCC",DPCC,,,True,True,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Delhi,Delhi,Delhi,Delhi,site_107,"Pusa, Delhi - IITM",IITM,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Delhi,Delhi,Delhi,Delhi,site_1563,Pusa_IMD,UNKNOWN,,,False,False,,CPCB_CAAQMS_repository
+Delhi,Delhi,Delhi,Delhi,site_124,"R K Puram, Delhi - DPCC",DPCC,,,True,True,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Delhi,Delhi,Delhi,Delhi,site_1430,"Rohini, Delhi - DPCC",DPCC,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Delhi,Delhi,Delhi,Delhi,site_113,"Shadipur, Delhi - CPCB",CPCB,,,True,True,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Delhi,Delhi,Delhi,Delhi,site_119,"Sirifort, Delhi - CPCB",CPCB,,,True,True,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Delhi,Delhi,Delhi,Delhi,site_1432,"Sonia Vihar, Delhi - DPCC",DPCC,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Delhi,Delhi,Delhi,Delhi,site_1562,"Sri Aurobindo Marg, Delhi - DPCC",DPCC,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Delhi,Delhi,Delhi,Delhi,site_6081,"Talkatora Garden, Delhi - DPCC",DPCC,,,False,False,"2025,2026",CPCB_CAAQMS_repository
+Delhi,Delhi,Delhi,Delhi,site_1435,"Vivek Vihar, Delhi - DPCC",DPCC,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Delhi,Delhi,Delhi,Delhi,site_1434,"Wazirpur, Delhi - DPCC",DPCC,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Gangtok,Sikkim,Sikkim,Gangtok,site_5590,"Zero Point GICI, Gangtok - SSPCB",SSPCB,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Gurugram,Haryana,Haryana,Gurugram,site_5025,"NISE Gwal Pahari, Gurugram - IITM",IITM,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Gurugram,Haryana,Haryana,Gurugram,site_5345,"Sector-51, Gurugram - HSPCB",HSPCB,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025",CPCB_CAAQMS_repository
+Gurugram,Haryana,Haryana,Gurugram,site_5344,"Teri Gram, Gurugram - HSPCB",HSPCB,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Gurugram,Haryana,Haryana,Gurugram,site_146,"Vikas Sadan, Gurugram - HSPCB",HSPCB,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Guwahati,Assam,Assam,Guwahati,site_5651,"IITG, Guwahati - PCBA",PCBA,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Guwahati,Assam,Assam,Guwahati,site_5683,"LGBI Airport, Guwahati - PCBA",PCBA,,,True,True,"2017,2018,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Guwahati,Assam,Assam,Guwahati,site_5417,"Pan Bazaar, Guwahati - PCBA",PCBA,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Guwahati,Assam,Assam,Guwahati,site_5073,"Railway Colony, Guwahati - PCBA",PCBA,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Hyderabad,Telangana,Telangana,Hyderabad,site_199,"Bollaram Industrial Area, Hyderabad - TSPCB",TSPCB,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Hyderabad,Telangana,Telangana,Hyderabad,site_262,"Central University, Hyderabad - TSPCB",TSPCB,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Hyderabad,Telangana,Telangana,Hyderabad,site_5596,"ECIL Kapra, Hyderabad - TSPCB",TSPCB,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Hyderabad,Telangana,Telangana,Hyderabad,site_251,"ICRISAT Patancheru, Hyderabad - TSPCB",TSPCB,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Hyderabad,Telangana,Telangana,Hyderabad,site_275,"IDA Pashamylaram, Hyderabad - TSPCB",TSPCB,,,True,True,"2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Hyderabad,Telangana,Telangana,Hyderabad,site_5597,"IITH Kandi, Hyderabad - TSPCB",TSPCB,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Hyderabad,Telangana,Telangana,Hyderabad,site_5604,"Kokapet, Hyderabad - TSPCB",TSPCB,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Hyderabad,Telangana,Telangana,Hyderabad,site_5599,"Kompally Municipal Office, Hyderabad - TSPCB",TSPCB,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Hyderabad,Telangana,Telangana,Hyderabad,site_5600,"Nacharam_TSIIC IALA, Hyderabad - TSPCB",TSPCB,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Hyderabad,Telangana,Telangana,Hyderabad,site_5595,"New Malakpet, Hyderabad - TSPCB",TSPCB,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Hyderabad,Telangana,Telangana,Hyderabad,site_5602,"Ramachandrapuram, Hyderabad - TSPCB",TSPCB,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Hyderabad,Telangana,Telangana,Hyderabad,site_294,"Sanathnagar, Hyderabad - TSPCB",TSPCB,,,True,True,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Hyderabad,Telangana,Telangana,Hyderabad,site_5598,"Somajiguda, Hyderabad - TSPCB",TSPCB,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Hyderabad,Telangana,Telangana,Hyderabad,site_298,"Zoo Park, Hyderabad - TSPCB",TSPCB,,,True,True,"2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Imphal,Manipur,Manipur,Imphal,site_5592,"DM College of Science, Imphal - Manipur PCB",Manipur PCB,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Imphal,Manipur,Manipur,Imphal,site_5591,"Manipur University, Imphal - Manipur PCB",Manipur PCB,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Itanagar,Arunachal Pradesh,Arunachal Pradesh,Naharlagun,site_5446,"Naharlagun, Naharlagun - APSPCB",APSPCB,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Jaipur,Rajasthan,Rajasthan,Jaipur,site_1393,"Adarsh Nagar, Jaipur - RSPCB",RSPCB,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Jaipur,Rajasthan,Rajasthan,Jaipur,site_5725,"Mansarovar Sector-12, Jaipur - RSPCB",RSPCB,,,True,True,"2017,2023,2024,2025",CPCB_CAAQMS_repository
+Jaipur,Rajasthan,Rajasthan,Jaipur,site_134,"Police Commissionerate, Jaipur - RSPCB",RSPCB,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Jaipur,Rajasthan,Rajasthan,Jaipur,site_5728,"RIICO Sitapura, Jaipur - RSPCB",RSPCB,,,True,True,"2017,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Jaipur,Rajasthan,Rajasthan,Jaipur,site_5727,"Sector-2 Murlipura, Jaipur - RSPCB",RSPCB,,,True,True,"2017,2023,2024,2025",CPCB_CAAQMS_repository
+Jaipur,Rajasthan,Rajasthan,Jaipur,site_1396,"Shastri Nagar, Jaipur - RSPCB",RSPCB,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Kohima,Nagaland,Nagaland,Kohima,site_5375,"PWD Junction, Kohima - NPCB",NPCB,,,False,False,"2025,2026",CPCB_CAAQMS_repository
+Kolkata,West Bengal,West Bengal,Kolkata,site_5238,"Ballygunge, Kolkata - WBPCB",WBPCB,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Kolkata,West Bengal,West Bengal,Kolkata,site_5129,"Bidhannagar, Kolkata - WBPCB",WBPCB,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Kolkata,West Bengal,West Bengal,Kolkata,site_5110,"Fort William, Kolkata - WBPCB",WBPCB,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Kolkata,West Bengal,West Bengal,Kolkata,site_5111,"Jadavpur, Kolkata - WBPCB",WBPCB,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Kolkata,West Bengal,West Bengal,Kolkata,site_296,"Rabindra Bharati University, Kolkata - WBPCB",WBPCB,,,True,True,"2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Kolkata,West Bengal,West Bengal,Kolkata,site_5126,"Rabindra Sarobar, Kolkata - WBPCB",WBPCB,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Kolkata,West Bengal,West Bengal,Kolkata,site_309,"Victoria, Kolkata - WBPCB",WBPCB,,,True,True,"2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Lucknow,Uttar Pradesh,Uttar Pradesh,Lucknow,site_5460,"B R Ambedkar University, Lucknow - UPPCB",UPPCB,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Lucknow,Uttar Pradesh,Uttar Pradesh,Lucknow,site_5128,"Gomti Nagar, Lucknow - UPPCB",UPPCB,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Lucknow,Uttar Pradesh,Uttar Pradesh,Lucknow,site_272,"Kendriya Vidyalaya, Lucknow - CPCB",CPCB,,,True,True,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Lucknow,Uttar Pradesh,Uttar Pradesh,Lucknow,site_5462,"Kukrail Picnic Spot-1, Lucknow - UPPCB",UPPCB,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025",CPCB_CAAQMS_repository
+Lucknow,Uttar Pradesh,Uttar Pradesh,Lucknow,site_277,"Lalbagh, Lucknow - CPCB",CPCB,,,True,True,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Lucknow,Uttar Pradesh,Uttar Pradesh,Lucknow,site_297,"Talkatora District Industries Center, Lucknow - CPCB",CPCB,,,True,True,"2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Mumbai,Maharashtra,Maharashtra,Mumbai,site_5392,"Bandra Kurla Complex, Mumbai - IITM",IITM,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Mumbai,Maharashtra,Maharashtra,Mumbai,site_5810,"Bandra Kurla Complex, Mumbai - MPCB",MPCB,,,True,True,"2017,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Mumbai,Maharashtra,Maharashtra,Mumbai,site_168,"Bandra, Mumbai - MPCB",MPCB,,,True,True,"2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Mumbai,Maharashtra,Maharashtra,Mumbai,site_5400,"Borivali East, Mumbai - IITM",IITM,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Mumbai,Maharashtra,Maharashtra,Mumbai,site_5113,"Borivali East, Mumbai - MPCB",MPCB,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Mumbai,Maharashtra,Maharashtra,Mumbai,site_5960,"Byculla, Mumbai - BMC",BMC,,,True,True,"2023,2024,2025,2026",CPCB_CAAQMS_repository
+Mumbai,Maharashtra,Maharashtra,Mumbai,site_5399,"Chakala-Andheri East, Mumbai - IITM",IITM,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025",CPCB_CAAQMS_repository
+Mumbai,Maharashtra,Maharashtra,Mumbai,site_5811,"Chembur, Mumbai - MPCB",MPCB,,,True,True,"2017,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Mumbai,Maharashtra,Maharashtra,Mumbai,site_5107,"Chhatrapati Shivaji Intl. Airport (T2), Mumbai - MPCB",MPCB,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Mumbai,Maharashtra,Maharashtra,Mumbai,site_5120,"Colaba, Mumbai - MPCB",MPCB,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Mumbai,Maharashtra,Maharashtra,Mumbai,site_5396,"Deonar, Mumbai - IITM",IITM,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Mumbai,Maharashtra,Maharashtra,Mumbai,site_5964,"Ghatkopar, Mumbai - BMC",BMC,,,True,True,"2023,2024,2025,2026",CPCB_CAAQMS_repository
+Mumbai,Maharashtra,Maharashtra,Mumbai,site_5412,"Kandivali East, Mumbai - MPCB",MPCB,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Mumbai,Maharashtra,Maharashtra,Mumbai,site_5962,"Kandivali West, Mumbai - BMC",BMC,,,True,True,"2023,2024,2025,2026",CPCB_CAAQMS_repository
+Mumbai,Maharashtra,Maharashtra,Mumbai,site_5814,"Kherwadi_Bandra East, Mumbai - MPCB",MPCB,,,True,True,"2017,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Mumbai,Maharashtra,Maharashtra,Mumbai,site_5397,"Khindipada-Bhandup West, Mumbai - IITM",IITM,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025",CPCB_CAAQMS_repository
+Mumbai,Maharashtra,Maharashtra,Mumbai,site_5104,"Kurla, Mumbai - MPCB",MPCB,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Mumbai,Maharashtra,Maharashtra,Mumbai,site_5402,"Malad West, Mumbai - IITM",IITM,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Mumbai,Maharashtra,Maharashtra,Mumbai,site_5394,"Mazgaon, Mumbai - IITM",IITM,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Mumbai,Maharashtra,Maharashtra,Mumbai,site_5807,"Mindspace-Malad West, Mumbai - MPCB",MPCB,,,True,True,"2017,2023,2024,2025",CPCB_CAAQMS_repository
+Mumbai,Maharashtra,Maharashtra,Mumbai,site_5413,"Mulund West, Mumbai - MPCB",MPCB,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Mumbai,Maharashtra,Maharashtra,Mumbai,site_5398,"Navy Nagar-Colaba, Mumbai - IITM",IITM,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025",CPCB_CAAQMS_repository
+Mumbai,Maharashtra,Maharashtra,Mumbai,site_5112,"Powai, Mumbai - MPCB",MPCB,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Mumbai,Maharashtra,Maharashtra,Mumbai,site_5963,"Sewri, Mumbai - BMC",BMC,,,True,True,"2023,2024,2025,2026",CPCB_CAAQMS_repository
+Mumbai,Maharashtra,Maharashtra,Mumbai,site_5961,"Shivaji Nagar, Mumbai - BMC",BMC,,,True,True,"2023,2024,2025,2026",CPCB_CAAQMS_repository
+Mumbai,Maharashtra,Maharashtra,Mumbai,site_5403,"Siddharth Nagar-Worli, Mumbai - IITM",IITM,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025",CPCB_CAAQMS_repository
+Mumbai,Maharashtra,Maharashtra,Mumbai,site_5119,"Sion, Mumbai - MPCB",MPCB,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Mumbai,Maharashtra,Maharashtra,Mumbai,site_5102,"Vasai West, Mumbai - MPCB",MPCB,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Mumbai,Maharashtra,Maharashtra,Mumbai,site_5106,"Vile Parle West, Mumbai - MPCB",MPCB,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Mumbai,Maharashtra,Maharashtra,Mumbai,site_5115,"Worli, Mumbai - MPCB",MPCB,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Patna,Bihar,Bihar,Patna,site_5336,"DRM Office Danapur, Patna - BSPCB",BSPCB,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Patna,Bihar,Bihar,Patna,site_5335,"Govt. High School Shikarpur, Patna - BSPCB",BSPCB,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Patna,Bihar,Bihar,Patna,site_157,"IGSC Planetarium Complex, Patna - BSPCB",BSPCB,,,True,True,"2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Patna,Bihar,Bihar,Patna,site_5261,"Muradpur, Patna - BSPCB",BSPCB,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Patna,Bihar,Bihar,Patna,site_5262,"Rajbansi Nagar, Patna - BSPCB",BSPCB,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Patna,Bihar,Bihar,Patna,site_5263,"Samanpura, Patna - BSPCB",BSPCB,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Raipur,Chhattisgarh,Chhattisgarh,Raipur,site_5652,"AIIMS, Raipur - CECB",CECB,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Raipur,Chhattisgarh,Chhattisgarh,Raipur,site_5655,"Bhatagaon New ISBT, Raipur - CECB",CECB,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Raipur,Chhattisgarh,Chhattisgarh,Raipur,site_5654,"Krishak Nagar, Raipur - CECB",CECB,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Raipur,Chhattisgarh,Chhattisgarh,Raipur,site_5653,"Siltara Phase-II, Raipur - CECB",CECB,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025",CPCB_CAAQMS_repository
+Shillong,Meghalaya,Meghalaya,Shillong,site_5593,"JN Stadium, Shillong - Meghalaya PCB",Meghalaya PCB,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Shillong,Meghalaya,Meghalaya,Shillong,site_5131,"Lumpyngngad, Shillong - Meghalaya PCB",Meghalaya PCB,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Thiruvananthapuram,Kerala,Kerala,Thiruvananthapuram,site_5331,"Kariavattom, Thiruvananthapuram - Kerala PCB",Kerala PCB,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Thiruvananthapuram,Kerala,Kerala,Thiruvananthapuram,site_252,"Plammoodu, Thiruvananthapuram - Kerala PCB",Kerala PCB,,,True,True,"2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository
+Visakhapatnam,Andhra Pradesh,Andhra Pradesh,Visakhapatnam,site_260,"GVM Corporation, Visakhapatnam - APPCB",APPCB,,,True,True,"2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026",CPCB_CAAQMS_repository

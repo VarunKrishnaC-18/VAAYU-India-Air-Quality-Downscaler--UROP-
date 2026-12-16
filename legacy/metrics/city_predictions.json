@@ -1,0 +1,524 @@
+[
+  {
+    "city": "Visakhapatnam",
+    "lat": 17.6868,
+    "lon": 83.2185,
+    "pm25_predicted": 60.96614132736862,
+    "aqi": 127,
+    "category": "Satisfactory",
+    "date": "2025-11-26"
+  },
+  {
+    "city": "shimla",
+    "lat": 31.1048,
+    "lon": 77.1734,
+    "pm25_predicted": 18.2226327675819,
+    "aqi": 46,
+    "category": "Good",
+    "date": "2025-11-26"
+  },
+  {
+    "city": "Ranchi",
+    "lat": 23.3441,
+    "lon": 85.3096,
+    "pm25_predicted": 57.66540421758064,
+    "aqi": 121,
+    "category": "Satisfactory",
+    "date": "2025-11-26"
+  },
+  {
+    "city": "Raipur",
+    "lat": 21.2514,
+    "lon": 81.6296,
+    "pm25_predicted": 83.72775321129187,
+    "aqi": 171,
+    "category": "Satisfactory",
+    "date": "2025-11-26"
+  },
+  {
+    "city": "Patna",
+    "lat": 25.5941,
+    "lon": 85.1376,
+    "pm25_predicted": 109.21671848865374,
+    "aqi": 219,
+    "category": "Moderate",
+    "date": "2025-11-26"
+  },
+  {
+    "city": "Panaji",
+    "lat": 15.4909,
+    "lon": 73.8278,
+    "pm25_predicted": 38.22839303906081,
+    "aqi": 84,
+    "category": "Good",
+    "date": "2025-11-26"
+  },
+  {
+    "city": "Mumbai",
+    "lat": 19.076,
+    "lon": 72.8777,
+    "pm25_predicted": 75.38108013360889,
+    "aqi": 155,
+    "category": "Satisfactory",
+    "date": "2025-11-26"
+  },
+  {
+    "city": "Lucknow",
+    "lat": 26.8467,
+    "lon": 80.9462,
+    "pm25_predicted": 88.03879873013038,
+    "aqi": 179,
+    "category": "Satisfactory",
+    "date": "2025-11-26"
+  },
+  {
+    "city": "Kolkata",
+    "lat": 22.5726,
+    "lon": 88.3639,
+    "pm25_predicted": 104.5886370462908,
+    "aqi": 210,
+    "category": "Moderate",
+    "date": "2025-11-26"
+  },
+  {
+    "city": "Kohima",
+    "lat": 25.6751,
+    "lon": 94.1086,
+    "pm25_predicted": 10.576460227946082,
+    "aqi": 32,
+    "category": "Good",
+    "date": "2025-11-26"
+  },
+  {
+    "city": "Jaipur",
+    "lat": 26.9124,
+    "lon": 75.7873,
+    "pm25_predicted": 55.384835869661664,
+    "aqi": 117,
+    "category": "Satisfactory",
+    "date": "2025-11-26"
+  },
+  {
+    "city": "Itanagar",
+    "lat": 27.0844,
+    "lon": 93.6053,
+    "pm25_predicted": 9.786512483480081,
+    "aqi": 30,
+    "category": "Good",
+    "date": "2025-11-26"
+  },
+  {
+    "city": "Imphal",
+    "lat": 24.817,
+    "lon": 93.9368,
+    "pm25_predicted": 16.201524602410746,
+    "aqi": 42,
+    "category": "Good",
+    "date": "2025-11-26"
+  },
+  {
+    "city": "Hyderabad",
+    "lat": 17.385,
+    "lon": 78.4867,
+    "pm25_predicted": 49.43939015166563,
+    "aqi": 105,
+    "category": "Good",
+    "date": "2025-11-26"
+  },
+  {
+    "city": "Guwahati",
+    "lat": 26.1445,
+    "lon": 91.7362,
+    "pm25_predicted": 22.32698368336138,
+    "aqi": 54,
+    "category": "Good",
+    "date": "2025-11-26"
+  },
+  {
+    "city": "Gurugram",
+    "lat": 28.4595,
+    "lon": 77.0266,
+    "pm25_predicted": 123.79399935884294,
+    "aqi": 247,
+    "category": "Moderate",
+    "date": "2025-11-26"
+  },
+  {
+    "city": "Gangtok",
+    "lat": 27.3389,
+    "lon": 88.6065,
+    "pm25_predicted": 17.198274558427197,
+    "aqi": 44,
+    "category": "Good",
+    "date": "2025-11-26"
+  },
+  {
+    "city": "Delhi",
+    "lat": 28.6139,
+    "lon": 77.209,
+    "pm25_predicted": 111.71578457872289,
+    "aqi": 224,
+    "category": "Moderate",
+    "date": "2025-11-26"
+  },
+  {
+    "city": "Dehradun",
+    "lat": 30.3165,
+    "lon": 78.0322,
+    "pm25_predicted": 33.877297254344036,
+    "aqi": 76,
+    "category": "Good",
+    "date": "2025-11-26"
+  },
+  {
+    "city": "Chennai",
+    "lat": 13.0827,
+    "lon": 80.2707,
+    "pm25_predicted": 30.99666264220681,
+    "aqi": 70,
+    "category": "Good",
+    "date": "2025-11-26"
+  },
+  {
+    "city": "Chandigarh",
+    "lat": 30.7333,
+    "lon": 76.7794,
+    "pm25_predicted": 54.170085520009835,
+    "aqi": 114,
+    "category": "Satisfactory",
+    "date": "2025-11-26"
+  },
+  {
+    "city": "Bhubaneswar",
+    "lat": 20.2961,
+    "lon": 85.8245,
+    "pm25_predicted": 80.09993593253712,
+    "aqi": 164,
+    "category": "Satisfactory",
+    "date": "2025-11-26"
+  },
+  {
+    "city": "Bhopal",
+    "lat": 23.2599,
+    "lon": 77.4126,
+    "pm25_predicted": 47.12195641416205,
+    "aqi": 101,
+    "category": "Good",
+    "date": "2025-11-26"
+  },
+  {
+    "city": "Bengaluru",
+    "lat": 12.9716,
+    "lon": 77.5946,
+    "pm25_predicted": 30.206182892309574,
+    "aqi": 69,
+    "category": "Good",
+    "date": "2025-11-26"
+  },
+  {
+    "city": "Aizawl",
+    "lat": 23.7271,
+    "lon": 92.7176,
+    "pm25_predicted": 11.561492534981838,
+    "aqi": 33,
+    "category": "Good",
+    "date": "2025-11-26"
+  },
+  {
+    "city": "Ahmedabad",
+    "lat": 23.0225,
+    "lon": 72.5714,
+    "pm25_predicted": 59.644190407972765,
+    "aqi": 125,
+    "category": "Satisfactory",
+    "date": "2025-11-26"
+  },
+  {
+    "city": "Agartala",
+    "lat": 23.8315,
+    "lon": 91.2868,
+    "pm25_predicted": 56.22602245630911,
+    "aqi": 118,
+    "category": "Satisfactory",
+    "date": "2025-11-26"
+  },
+  {
+    "city": "Shillong",
+    "lat": 25.5788,
+    "lon": 91.8933,
+    "pm25_predicted": 10.604609346427704,
+    "aqi": 32,
+    "category": "Good",
+    "date": "2025-11-26"
+  },
+  {
+    "city": "thiruvananthapuram",
+    "lat": 8.5241,
+    "lon": 76.9366,
+    "pm25_predicted": 16.817996573518307,
+    "aqi": 43,
+    "category": "Good",
+    "date": "2025-11-26"
+  },
+  {
+    "city": "Shimla",
+    "lat": 31.1048,
+    "lon": 77.1734,
+    "pm25_predicted": 22.975349766680726,
+    "aqi": 55,
+    "category": "Good",
+    "date": "2025-11-26"
+  },
+  {
+    "city": "agartala",
+    "lat": 23.8315,
+    "lon": 91.2868,
+    "pm25_predicted": 49.37373640883397,
+    "aqi": 105,
+    "category": "Good",
+    "date": "2025-11-26"
+  },
+  {
+    "city": "shillong",
+    "lat": 25.5788,
+    "lon": 91.8933,
+    "pm25_predicted": 8.866977540277077,
+    "aqi": 28,
+    "category": "Good",
+    "date": "2025-11-26"
+  },
+  {
+    "city": "ranchi",
+    "lat": 23.3441,
+    "lon": 85.3096,
+    "pm25_predicted": 50.010220404574405,
+    "aqi": 107,
+    "category": "Satisfactory",
+    "date": "2025-11-26"
+  },
+  {
+    "city": "raipur",
+    "lat": 21.2514,
+    "lon": 81.6296,
+    "pm25_predicted": 75.86884422053976,
+    "aqi": 156,
+    "category": "Satisfactory",
+    "date": "2025-11-26"
+  },
+  {
+    "city": "patna",
+    "lat": 25.5941,
+    "lon": 85.1376,
+    "pm25_predicted": 92.60163568369657,
+    "aqi": 187,
+    "category": "Satisfactory",
+    "date": "2025-11-26"
+  },
+  {
+    "city": "panaji",
+    "lat": 15.4909,
+    "lon": 73.8278,
+    "pm25_predicted": 37.94773156207872,
+    "aqi": 84,
+    "category": "Good",
+    "date": "2025-11-26"
+  },
+  {
+    "city": "mumbai",
+    "lat": 19.076,
+    "lon": 72.8777,
+    "pm25_predicted": 75.5291817729719,
+    "aqi": 155,
+    "category": "Satisfactory",
+    "date": "2025-11-26"
+  },
+  {
+    "city": "lucknow",
+    "lat": 26.8467,
+    "lon": 80.9462,
+    "pm25_predicted": 74.92731677194014,
+    "aqi": 154,
+    "category": "Satisfactory",
+    "date": "2025-11-26"
+  },
+  {
+    "city": "kolkata",
+    "lat": 22.5726,
+    "lon": 88.3639,
+    "pm25_predicted": 94.39503197791768,
+    "aqi": 191,
+    "category": "Satisfactory",
+    "date": "2025-11-26"
+  },
+  {
+    "city": "kohima",
+    "lat": 25.6751,
+    "lon": 94.1086,
+    "pm25_predicted": 9.440736377711513,
+    "aqi": 29,
+    "category": "Good",
+    "date": "2025-11-26"
+  },
+  {
+    "city": "jaipur",
+    "lat": 26.9124,
+    "lon": 75.7873,
+    "pm25_predicted": 45.203583331015466,
+    "aqi": 97,
+    "category": "Good",
+    "date": "2025-11-26"
+  },
+  {
+    "city": "itanagar",
+    "lat": 27.0844,
+    "lon": 93.6053,
+    "pm25_predicted": 9.24546103213893,
+    "aqi": 29,
+    "category": "Good",
+    "date": "2025-11-26"
+  },
+  {
+    "city": "imphal",
+    "lat": 24.817,
+    "lon": 93.9368,
+    "pm25_predicted": 14.54161352818271,
+    "aqi": 39,
+    "category": "Good",
+    "date": "2025-11-26"
+  },
+  {
+    "city": "hyderabad",
+    "lat": 17.385,
+    "lon": 78.4867,
+    "pm25_predicted": 47.26250877804206,
+    "aqi": 101,
+    "category": "Good",
+    "date": "2025-11-26"
+  },
+  {
+    "city": "guwahati",
+    "lat": 26.1445,
+    "lon": 91.7362,
+    "pm25_predicted": 20.318186491215727,
+    "aqi": 50,
+    "category": "Good",
+    "date": "2025-11-26"
+  },
+  {
+    "city": "gurugram",
+    "lat": 28.4595,
+    "lon": 77.0266,
+    "pm25_predicted": 92.00811490364931,
+    "aqi": 186,
+    "category": "Satisfactory",
+    "date": "2025-11-26"
+  },
+  {
+    "city": "gangtok",
+    "lat": 27.3389,
+    "lon": 88.6065,
+    "pm25_predicted": 13.282182470786086,
+    "aqi": 37,
+    "category": "Good",
+    "date": "2025-11-26"
+  },
+  {
+    "city": "delhi",
+    "lat": 28.6139,
+    "lon": 77.209,
+    "pm25_predicted": 78.90143673992314,
+    "aqi": 161,
+    "category": "Satisfactory",
+    "date": "2025-11-26"
+  },
+  {
+    "city": "dehradun",
+    "lat": 30.3165,
+    "lon": 78.0322,
+    "pm25_predicted": 25.051714024858658,
+    "aqi": 59,
+    "category": "Good",
+    "date": "2025-11-26"
+  },
+  {
+    "city": "chennai",
+    "lat": 13.0827,
+    "lon": 80.2707,
+    "pm25_predicted": 30.713936458849858,
+    "aqi": 70,
+    "category": "Good",
+    "date": "2025-11-26"
+  },
+  {
+    "city": "chandigarh",
+    "lat": 30.7333,
+    "lon": 76.7794,
+    "pm25_predicted": 43.189829212323765,
+    "aqi": 94,
+    "category": "Good",
+    "date": "2025-11-26"
+  },
+  {
+    "city": "bhubaneswar",
+    "lat": 20.2961,
+    "lon": 85.8245,
+    "pm25_predicted": 73.11162407554865,
+    "aqi": 150,
+    "category": "Satisfactory",
+    "date": "2025-11-26"
+  },
+  {
+    "city": "bhopal",
+    "lat": 23.2599,
+    "lon": 77.4126,
+    "pm25_predicted": 45.627480980881394,
+    "aqi": 98,
+    "category": "Good",
+    "date": "2025-11-26"
+  },
+  {
+    "city": "bengaluru",
+    "lat": 12.9716,
+    "lon": 77.5946,
+    "pm25_predicted": 30.814086073396098,
+    "aqi": 70,
+    "category": "Good",
+    "date": "2025-11-26"
+  },
+  {
+    "city": "aizawl",
+    "lat": 23.7271,
+    "lon": 92.7176,
+    "pm25_predicted": 11.009015151765027,
+    "aqi": 32,
+    "category": "Good",
+    "date": "2025-11-26"
+  },
+  {
+    "city": "ahmedabad",
+    "lat": 23.0225,
+    "lon": 72.5714,
+    "pm25_predicted": 58.32581679395887,
+    "aqi": 122,
+    "category": "Satisfactory",
+    "date": "2025-11-26"
+  },
+  {
+    "city": "Thiruvananthapuram",
+    "lat": 8.5241,
+    "lon": 76.9366,
+    "pm25_predicted": 16.923900815626673,
+    "aqi": 44,
+    "category": "Good",
+    "date": "2025-11-26"
+  },
+  {
+    "city": "visakhapatnam",
+    "lat": 17.6868,
+    "lon": 83.2185,
+    "pm25_predicted": 60.85184289554367,
+    "aqi": 127,
+    "category": "Satisfactory",
+    "date": "2025-11-26"
+  }
+]

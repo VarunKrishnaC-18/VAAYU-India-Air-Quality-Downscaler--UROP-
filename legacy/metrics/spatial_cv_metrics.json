@@ -1,0 +1,132 @@
+{
+  "XGBoost": {
+    "best_params": {
+      "n_estimators": 450,
+      "learning_rate": 0.03,
+      "max_depth": 6,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "reg_lambda": 1.5,
+      "reg_alpha": 0.2
+    },
+    "spatial_cv": {
+      "model": "XGBoost",
+      "params": {
+        "n_estimators": 450,
+        "learning_rate": 0.03,
+        "max_depth": 6,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "reg_lambda": 1.5,
+        "reg_alpha": 0.2
+      },
+      "folds": [
+        {
+          "r2": 0.4933344792450871,
+          "rmse": 19.30684199105385,
+          "mae": 13.935319052323823,
+          "fold": 1
+        },
+        {
+          "r2": 0.6515560907929447,
+          "rmse": 17.060023306421854,
+          "mae": 10.575516890806272,
+          "fold": 2
+        },
+        {
+          "r2": 0.5197437716089657,
+          "rmse": 20.13373202465362,
+          "mae": 13.487105419883111,
+          "fold": 3
+        }
+      ],
+      "mean_r2": 0.5548781138823325,
+      "mean_rmse": 18.833532440709774,
+      "mean_mae": 12.665980454337737
+    }
+  },
+  "LightGBM": {
+    "best_params": {
+      "n_estimators": 700,
+      "learning_rate": 0.02,
+      "num_leaves": 63,
+      "feature_fraction": 0.8,
+      "bagging_fraction": 0.8,
+      "min_data_in_leaf": 5
+    },
+    "spatial_cv": {
+      "model": "LightGBM",
+      "params": {
+        "n_estimators": 700,
+        "learning_rate": 0.02,
+        "num_leaves": 63,
+        "feature_fraction": 0.8,
+        "bagging_fraction": 0.8,
+        "min_data_in_leaf": 5
+      },
+      "folds": [
+        {
+          "r2": 0.5923214237813463,
+          "rmse": 17.318469599335323,
+          "mae": 12.42339377585976,
+          "fold": 1
+        },
+        {
+          "r2": 0.5627011767305503,
+          "rmse": 19.111832730844135,
+          "mae": 11.782941487728715,
+          "fold": 2
+        },
+        {
+          "r2": 0.5709802091895265,
+          "rmse": 19.029459120850245,
+          "mae": 12.729996022572625,
+          "fold": 3
+        }
+      ],
+      "mean_r2": 0.5753342699004743,
+      "mean_rmse": 18.486587150343237,
+      "mean_mae": 12.312110428720366
+    }
+  },
+  "RandomForest": {
+    "best_params": {
+      "n_estimators": 300,
+      "max_depth": 16,
+      "min_samples_leaf": 4,
+      "max_features": 0.7
+    },
+    "spatial_cv": {
+      "model": "RandomForest",
+      "params": {
+        "n_estimators": 300,
+        "max_depth": 16,
+        "min_samples_leaf": 4,
+        "max_features": 0.7
+      },
+      "folds": [
+        {
+          "r2": 0.5965835554698893,
+          "rmse": 17.227702582001715,
+          "mae": 12.392478772659334,
+          "fold": 1
+        },
+        {
+          "r2": 0.5798440296957326,
+          "rmse": 18.73347956726868,
+          "mae": 11.764525739612106,
+          "fold": 2
+        },
+        {
+          "r2": 0.5414342076106566,
+          "rmse": 19.673816134531773,
+          "mae": 13.164565574493757,
+          "fold": 3
+        }
+      ],
+      "mean_r2": 0.5726205975920928,
+      "mean_rmse": 18.54499942793406,
+      "mean_mae": 12.440523362255066
+    }
+  }
+}

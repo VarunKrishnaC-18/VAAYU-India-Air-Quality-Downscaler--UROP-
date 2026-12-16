@@ -1,0 +1,51 @@
+{
+  "spatial_cv": {
+    "XGBoost": {
+      "mean_r2": 0.452904,
+      "std_r2": 0.137978,
+      "mean_rmse": 31.8798,
+      "std_rmse": 5.2006,
+      "mean_mae": 22.1112,
+      "std_mae": 4.2852,
+      "n_folds": 5
+    },
+    "LightGBM": {
+      "mean_r2": 0.46967,
+      "std_r2": 0.130836,
+      "mean_rmse": 31.4396,
+      "std_rmse": 5.4821,
+      "mean_mae": 22.0553,
+      "std_mae": 4.1977,
+      "n_folds": 5
+    },
+    "RandomForest": {
+      "mean_r2": 0.380815,
+      "std_r2": 0.214008,
+      "mean_rmse": 33.4585,
+      "std_rmse": 5.8154,
+      "mean_mae": 23.2915,
+      "std_mae": 4.824,
+      "n_folds": 5
+    }
+  },
+  "final_test": {
+    "XGBoost": {
+      "r2": 0.502331,
+      "rmse": 31.8676,
+      "mae": 19.5695,
+      "n": 173346
+    },
+    "LightGBM": {
+      "r2": 0.515438,
+      "rmse": 31.4452,
+      "mae": 19.0669,
+      "n": 173346
+    },
+    "RandomForest": {
+      "r2": 0.519302,
+      "rmse": 31.3195,
+      "mae": 18.9267,
+      "n": 173346
+    }
+  }
+}

@@ -1,0 +1,342 @@
+canonical_city,station_id,station_name,year,expected_hours,valid_pm25,pm25_coverage,threshold_75pct,passes_75pct,pm25_mean,pm25_median,duplicate_ts
+Visakhapatnam,site_260,"GVM Corporation, Visakhapatnam - APPCB",2023,8760,7986,0.9116,6570,True,52.9173,46.0,0
+Visakhapatnam,site_260,"GVM Corporation, Visakhapatnam - APPCB",2024,8784,8386,0.9547,6588,True,45.4197,39.0,0
+Itanagar,site_5446,"Naharlagun, Naharlagun - APSPCB",2023,8760,5135,0.5862,6570,False,22.9418,21.2375,0
+Itanagar,site_5446,"Naharlagun, Naharlagun - APSPCB",2024,8784,6229,0.7091,6588,False,30.6749,25.18,0
+Guwahati,site_5073,"Railway Colony, Guwahati - PCBA",2023,8760,7624,0.8703,6570,True,67.4246,43.96,0
+Guwahati,site_5073,"Railway Colony, Guwahati - PCBA",2024,8784,6435,0.7326,6588,False,70.9147,49.54,0
+Guwahati,site_5417,"Pan Bazaar, Guwahati - PCBA",2023,8760,7239,0.8264,6570,True,60.188,42.3325,0
+Guwahati,site_5417,"Pan Bazaar, Guwahati - PCBA",2024,8784,7894,0.8987,6588,True,47.3122,28.845,0
+Guwahati,site_5651,"IITG, Guwahati - PCBA",2023,8760,7412,0.8461,6570,True,55.2059,38.65,0
+Guwahati,site_5651,"IITG, Guwahati - PCBA",2024,8784,6950,0.7912,6588,True,55.9491,41.89,0
+Guwahati,site_5683,"LGBI Airport, Guwahati - PCBA",2023,8760,7908,0.9027,6570,True,57.1017,44.0,0
+Guwahati,site_5683,"LGBI Airport, Guwahati - PCBA",2024,8784,8171,0.9302,6588,True,68.5354,52.75,0
+Patna,site_157,"IGSC Planetarium Complex, Patna - BSPCB",2023,8760,8203,0.9364,6570,True,65.7634,44.5,0
+Patna,site_157,"IGSC Planetarium Complex, Patna - BSPCB",2024,8784,8237,0.9377,6588,True,71.3939,60.5,0
+Patna,site_5261,"Muradpur, Patna - BSPCB",2023,8760,7988,0.9119,6570,True,125.6768,106.5125,0
+Patna,site_5261,"Muradpur, Patna - BSPCB",2024,8784,8616,0.9809,6588,True,84.098,70.32,0
+Patna,site_5262,"Rajbansi Nagar, Patna - BSPCB",2023,8760,8550,0.976,6570,True,86.7982,70.45,0
+Patna,site_5262,"Rajbansi Nagar, Patna - BSPCB",2024,8784,8630,0.9825,6588,True,68.1525,60.125,0
+Patna,site_5263,"Samanpura, Patna - BSPCB",2023,8760,8028,0.9164,6570,True,105.7162,74.2125,0
+Patna,site_5263,"Samanpura, Patna - BSPCB",2024,8784,8031,0.9143,6588,True,99.11,76.3,0
+Patna,site_5335,"Govt. High School Shikarpur, Patna - BSPCB",2023,8760,8462,0.966,6570,True,64.7053,51.65,0
+Patna,site_5335,"Govt. High School Shikarpur, Patna - BSPCB",2024,8784,7634,0.8691,6588,True,61.5778,54.0,0
+Patna,site_5336,"DRM Office Danapur, Patna - BSPCB",2023,8760,8455,0.9652,6570,True,89.8923,73.4,0
+Patna,site_5336,"DRM Office Danapur, Patna - BSPCB",2024,8784,8312,0.9463,6588,True,77.5928,63.91,0
+Chandigarh,site_5127,"Sector-25, Chandigarh - CPCC",2023,8760,8516,0.9721,6570,True,59.2897,52.3012,0
+Chandigarh,site_5127,"Sector-25, Chandigarh - CPCC",2024,8784,8524,0.9704,6588,True,67.9905,65.925,0
+Chandigarh,site_5491,"Sector 22, Chandigarh - CPCC",2023,8760,7923,0.9045,6570,True,52.0904,41.0,0
+Chandigarh,site_5491,"Sector 22, Chandigarh - CPCC",2024,8784,8482,0.9656,6588,True,68.1735,52.0,0
+Chandigarh,site_5582,"Sector-53, Chandigarh - CPCC",2023,8760,8455,0.9652,6570,True,66.672,49.0,0
+Chandigarh,site_5582,"Sector-53, Chandigarh - CPCC",2024,8784,8478,0.9652,6588,True,75.3565,56.75,0
+Raipur,site_5652,"AIIMS, Raipur - CECB",2023,8760,8049,0.9188,6570,True,29.4993,23.0625,0
+Raipur,site_5652,"AIIMS, Raipur - CECB",2024,8784,7520,0.8561,6588,True,27.7067,23.825,0
+Raipur,site_5653,"Siltara Phase-II, Raipur - CECB",2023,8760,7258,0.8285,6570,True,41.8257,35.3312,0
+Raipur,site_5653,"Siltara Phase-II, Raipur - CECB",2024,8784,7512,0.8552,6588,True,43.8028,37.61,0
+Raipur,site_5654,"Krishak Nagar, Raipur - CECB",2023,8760,8026,0.9162,6570,True,22.7451,20.26,0
+Raipur,site_5654,"Krishak Nagar, Raipur - CECB",2024,8784,7944,0.9044,6588,True,23.0113,21.745,0
+Raipur,site_5655,"Bhatagaon New ISBT, Raipur - CECB",2023,8760,7490,0.855,6570,True,32.8655,27.8837,0
+Raipur,site_5655,"Bhatagaon New ISBT, Raipur - CECB",2024,8784,7778,0.8855,6588,True,25.7551,21.9,0
+Delhi,site_103,"CRRI Mathura Road, Delhi - IITM",2023,8760,8158,0.9313,6570,True,84.3688,54.2362,0
+Delhi,site_103,"CRRI Mathura Road, Delhi - IITM",2024,8784,6908,0.7864,6588,True,103.5903,76.025,0
+Delhi,site_104,"Burari Crossing, Delhi - IITM",2023,8760,8130,0.9281,6570,True,97.6997,61.6775,0
+Delhi,site_104,"Burari Crossing, Delhi - IITM",2024,8784,8438,0.9606,6588,True,108.6948,74.115,0
+Delhi,site_105,"North Campus, DU, Delhi - IITM",2023,8760,8250,0.9418,6570,True,99.4758,69.5662,0
+Delhi,site_105,"North Campus, DU, Delhi - IITM",2024,8784,8503,0.968,6588,True,104.3412,75.54,0
+Delhi,site_106,"IGI Airport (T3), Delhi - IITM",2023,8760,8642,0.9865,6570,True,87.1113,53.3713,0
+Delhi,site_106,"IGI Airport (T3), Delhi - IITM",2024,8784,8711,0.9917,6588,True,92.2318,61.46,0
+Delhi,site_107,"Pusa, Delhi - IITM",2023,8760,7453,0.8508,6570,True,85.9499,61.28,0
+Delhi,site_107,"Pusa, Delhi - IITM",2024,8784,8611,0.9803,6588,True,97.494,75.63,0
+Delhi,site_108,"Aya Nagar, Delhi - IITM",2023,8760,7883,0.8999,6570,True,80.1987,57.33,0
+Delhi,site_108,"Aya Nagar, Delhi - IITM",2024,8784,8558,0.9743,6588,True,88.8021,66.86,0
+Delhi,site_109,"IMD Lodhi Road, Delhi - IITM",2023,8760,8564,0.9776,6570,True,76.3001,53.545,0
+Delhi,site_109,"IMD Lodhi Road, Delhi - IITM",2024,8784,8673,0.9874,6588,True,78.9323,55.38,0
+Delhi,site_113,"Shadipur, Delhi - CPCB",2023,8760,8214,0.9377,6570,True,116.4917,93.75,0
+Delhi,site_113,"Shadipur, Delhi - CPCB",2024,8784,8501,0.9678,6588,True,125.8098,98.05,0
+Delhi,site_114,"IHBAS, Dilshad Garden, Delhi - CPCB",2023,8760,7958,0.9084,6570,True,80.5769,72.45,0
+Delhi,site_114,"IHBAS, Dilshad Garden, Delhi - CPCB",2024,8784,8376,0.9536,6588,True,76.4444,62.78,0
+Delhi,site_115,"NSIT Dwarka, Delhi - CPCB",2023,8760,8320,0.9498,6570,True,119.1065,96.5625,0
+Delhi,site_115,"NSIT Dwarka, Delhi - CPCB",2024,8784,8437,0.9605,6588,True,101.3451,81.98,0
+Delhi,site_117,"ITO, Delhi - CPCB",2023,8760,8158,0.9313,6570,True,108.3066,62.75,0
+Delhi,site_117,"ITO, Delhi - CPCB",2024,8784,8345,0.95,6588,True,100.565,72.75,0
+Delhi,site_118,"DTU, Delhi - CPCB",2023,8760,8054,0.9194,6570,True,71.9419,51.75,0
+Delhi,site_118,"DTU, Delhi - CPCB",2024,8784,8254,0.9397,6588,True,74.014,60.75,0
+Delhi,site_119,"Sirifort, Delhi - CPCB",2023,8760,8016,0.9151,6570,True,96.7365,61.4862,0
+Delhi,site_119,"Sirifort, Delhi - CPCB",2024,8784,6199,0.7057,6588,False,108.9579,67.7,0
+Delhi,site_122,"Mandir Marg, Delhi - DPCC",2023,8760,8323,0.9501,6570,True,93.3472,59.0,0
+Delhi,site_122,"Mandir Marg, Delhi - DPCC",2024,8784,7243,0.8246,6588,True,102.9775,67.25,0
+Delhi,site_124,"R K Puram, Delhi - DPCC",2023,8760,8361,0.9545,6570,True,120.2323,81.5,0
+Delhi,site_124,"R K Puram, Delhi - DPCC",2024,8784,8349,0.9505,6588,True,118.1045,80.5,0
+Delhi,site_125,"Punjabi Bagh, Delhi - DPCC",2023,8760,8354,0.9537,6570,True,119.2726,74.75,0
+Delhi,site_125,"Punjabi Bagh, Delhi - DPCC",2024,8784,8555,0.9739,6588,True,121.0008,81.0,0
+Delhi,site_1420,"Ashok Vihar, Delhi - DPCC",2023,8760,7888,0.9005,6570,True,96.5019,56.75,0
+Delhi,site_1420,"Ashok Vihar, Delhi - DPCC",2024,8784,8619,0.9812,6588,True,107.1374,68.0,0
+Delhi,site_1421,"Dr. Karni Singh Shooting Range, Delhi - DPCC",2023,8760,8455,0.9652,6570,True,98.0171,58.0,0
+Delhi,site_1421,"Dr. Karni Singh Shooting Range, Delhi - DPCC",2024,8784,8627,0.9821,6588,True,102.0548,67.0,0
+Delhi,site_1423,"Jahangirpuri, Delhi - DPCC",2023,8760,8308,0.9484,6570,True,125.2175,81.75,0
+Delhi,site_1423,"Jahangirpuri, Delhi - DPCC",2024,8784,8454,0.9624,6588,True,130.4215,90.75,0
+Delhi,site_1424,"Jawaharlal Nehru Stadium, Delhi - DPCC",2023,8760,8333,0.9513,6570,True,92.6065,55.5,0
+Delhi,site_1424,"Jawaharlal Nehru Stadium, Delhi - DPCC",2024,8784,8604,0.9795,6588,True,85.4713,51.0,0
+Delhi,site_1425,"Major Dhyan Chand National Stadium, Delhi - DPCC",2023,8760,8460,0.9658,6570,True,99.895,61.5,0
+Delhi,site_1425,"Major Dhyan Chand National Stadium, Delhi - DPCC",2024,8784,8350,0.9506,6588,True,106.3701,73.125,0
+Delhi,site_1426,"Narela, Delhi - DPCC",2023,8760,8550,0.976,6570,True,109.5876,69.25,0
+Delhi,site_1426,"Narela, Delhi - DPCC",2024,8784,8664,0.9863,6588,True,107.6368,72.0,0
+Delhi,site_1427,"Najafgarh, Delhi - DPCC",2023,8760,8316,0.9493,6570,True,84.468,56.25,0
+Delhi,site_1427,"Najafgarh, Delhi - DPCC",2024,8784,8260,0.9403,6588,True,87.2779,57.0,0
+Delhi,site_1428,"Okhla Phase-2, Delhi - DPCC",2023,8760,8485,0.9686,6570,True,101.8712,59.25,0
+Delhi,site_1428,"Okhla Phase-2, Delhi - DPCC",2024,8784,8681,0.9883,6588,True,101.0919,62.0,0
+Delhi,site_1429,"Nehru Nagar, Delhi - DPCC",2023,8760,8214,0.9377,6570,True,121.9966,73.25,0
+Delhi,site_1429,"Nehru Nagar, Delhi - DPCC",2024,8784,8583,0.9771,6588,True,119.9964,74.0,0
+Delhi,site_1430,"Rohini, Delhi - DPCC",2023,8760,8550,0.976,6570,True,114.5578,69.5833,0
+Delhi,site_1430,"Rohini, Delhi - DPCC",2024,8784,8522,0.9702,6588,True,117.71,73.0,0
+Delhi,site_1431,"Patparganj, Delhi - DPCC",2023,8760,8156,0.9311,6570,True,111.6134,70.5,0
+Delhi,site_1431,"Patparganj, Delhi - DPCC",2024,8784,8621,0.9814,6588,True,104.5471,63.0,0
+Delhi,site_1432,"Sonia Vihar, Delhi - DPCC",2023,8760,8420,0.9612,6570,True,110.0811,72.5,0
+Delhi,site_1432,"Sonia Vihar, Delhi - DPCC",2024,8784,8365,0.9523,6588,True,111.0756,75.75,0
+Delhi,site_1434,"Wazirpur, Delhi - DPCC",2023,8760,8373,0.9558,6570,True,124.244,77.0,0
+Delhi,site_1434,"Wazirpur, Delhi - DPCC",2024,8784,8570,0.9756,6588,True,125.7308,80.0,0
+Delhi,site_1435,"Vivek Vihar, Delhi - DPCC",2023,8760,8290,0.9463,6570,True,104.2188,67.25,0
+Delhi,site_1435,"Vivek Vihar, Delhi - DPCC",2024,8784,8479,0.9653,6588,True,118.8434,73.0,0
+Delhi,site_1560,"Bawana, Delhi - DPCC",2023,8760,8345,0.9526,6570,True,121.7747,77.75,0
+Delhi,site_1560,"Bawana, Delhi - DPCC",2024,8784,8606,0.9797,6588,True,125.0718,86.0,0
+Delhi,site_1561,"Mundka, Delhi - DPCC",2023,8760,8407,0.9597,6570,True,122.1287,76.5,0
+Delhi,site_1561,"Mundka, Delhi - DPCC",2024,8784,8486,0.9661,6588,True,124.4624,80.0,0
+Delhi,site_1562,"Sri Aurobindo Marg, Delhi - DPCC",2023,8760,8503,0.9707,6570,True,87.6642,53.0,0
+Delhi,site_1562,"Sri Aurobindo Marg, Delhi - DPCC",2024,8784,8633,0.9828,6588,True,85.0394,55.25,0
+Delhi,site_301,"Anand Vihar, Delhi - DPCC",2023,8760,8009,0.9143,6570,True,128.4725,84.75,0
+Delhi,site_301,"Anand Vihar, Delhi - DPCC",2024,8784,7250,0.8254,6588,True,141.8928,99.5,0
+Delhi,site_5024,"Alipur, Delhi - DPCC",2023,8760,8343,0.9524,6570,True,99.4397,63.0,0
+Delhi,site_5024,"Alipur, Delhi - DPCC",2024,8784,8559,0.9744,6588,True,101.0555,67.0,0
+Delhi,site_5393,"Chandni Chowk, Delhi - IITM",2023,8760,2387,0.2725,6570,False,54.7642,45.5,0
+Delhi,site_5393,"Chandni Chowk, Delhi - IITM",2024,8784,3434,0.3909,6588,False,100.8003,98.675,0
+Delhi,site_5395,"Lodhi Road, Delhi - IITM",2023,8760,1306,0.1491,6570,False,94.2472,54.0083,0
+Delhi,site_5395,"Lodhi Road, Delhi - IITM",2024,8784,5355,0.6096,6588,False,81.1752,62.88,0
+Ahmedabad,site_308,"Maninagar, Ahmedabad - GPCB",2023,8760,8124,0.9274,6570,True,49.9331,42.5088,0
+Ahmedabad,site_308,"Maninagar, Ahmedabad - GPCB",2024,8784,8128,0.9253,6588,True,42.6813,36.405,0
+Ahmedabad,site_5449,"Sardar Vallabhbhai Patel Stadium, Ahmedabad - IITM",2023,8760,7974,0.9103,6570,True,53.3414,47.6625,0
+Ahmedabad,site_5449,"Sardar Vallabhbhai Patel Stadium, Ahmedabad - IITM",2024,8784,8692,0.9895,6588,True,53.9559,49.28,0
+Ahmedabad,site_5450,"Gyaspur, Ahmedabad - IITM",2023,8760,2956,0.3374,6570,False,65.8876,61.1625,0
+Ahmedabad,site_5450,"Gyaspur, Ahmedabad - IITM",2024,8784,8368,0.9526,6588,True,67.4414,58.775,0
+Ahmedabad,site_5451,"Rakhial, Ahmedabad - IITM",2023,8760,8060,0.9201,6570,True,59.9482,51.325,0
+Ahmedabad,site_5451,"Rakhial, Ahmedabad - IITM",2024,8784,8199,0.9334,6588,True,54.6333,46.08,0
+Ahmedabad,site_5452,"Raikhad, Ahmedabad - IITM",2023,8760,5995,0.6844,6570,False,68.2988,42.225,0
+Ahmedabad,site_5452,"Raikhad, Ahmedabad - IITM",2024,8784,7783,0.886,6588,True,60.8625,52.48,0
+Ahmedabad,site_5453,"Chandkheda, Ahmedabad - IITM",2023,8760,7662,0.8747,6570,True,47.6162,41.7,0
+Ahmedabad,site_5453,"Chandkheda, Ahmedabad - IITM",2024,8784,8546,0.9729,6588,True,53.0018,47.22,0
+Ahmedabad,site_5454,"SAC ISRO Bopal, Ahmedabad - IITM",2023,8760,8600,0.9817,6570,True,51.5378,56.45,0
+Ahmedabad,site_5454,"SAC ISRO Bopal, Ahmedabad - IITM",2024,8784,3384,0.3852,6588,False,72.1173,65.35,0
+Ahmedabad,site_5455,"SAC ISRO Satellite, Ahmedabad - IITM",2023,8760,8148,0.9301,6570,True,44.3423,54.2325,0
+Ahmedabad,site_5455,"SAC ISRO Satellite, Ahmedabad - IITM",2024,8784,6304,0.7177,6588,False,52.2021,53.05,0
+Ahmedabad,site_5456,"SVPI Airport Hansol, Ahmedabad - IITM",2023,8760,5645,0.6444,6570,False,25.9861,23.35,0
+Ahmedabad,site_5456,"SVPI Airport Hansol, Ahmedabad - IITM",2024,8784,7842,0.8928,6588,True,53.2479,45.535,0
+Gurugram,site_146,"Vikas Sadan, Gurugram - HSPCB",2023,8760,8176,0.9333,6570,True,83.7772,67.06,0
+Gurugram,site_146,"Vikas Sadan, Gurugram - HSPCB",2024,8784,8330,0.9483,6588,True,81.5139,62.0,0
+Gurugram,site_5025,"NISE Gwal Pahari, Gurugram - IITM",2023,8760,7289,0.8321,6570,True,79.2615,55.17,0
+Gurugram,site_5025,"NISE Gwal Pahari, Gurugram - IITM",2024,8784,3234,0.3682,6588,False,117.3441,95.895,0
+Gurugram,site_5344,"Teri Gram, Gurugram - HSPCB",2023,8760,8476,0.9676,6570,True,87.494,69.2125,0
+Gurugram,site_5344,"Teri Gram, Gurugram - HSPCB",2024,8784,7884,0.8975,6588,True,89.8915,79.15,0
+Gurugram,site_5345,"Sector-51, Gurugram - HSPCB",2023,8760,8449,0.9645,6570,True,115.1825,96.3775,0
+Gurugram,site_5345,"Sector-51, Gurugram - HSPCB",2024,8784,7932,0.903,6588,True,105.7572,87.18,0
+Bengaluru,site_1553,"Bapuji Nagar, Bengaluru - KSPCB",2023,8760,7696,0.8785,6570,True,40.0712,27.0,0
+Bengaluru,site_1553,"Bapuji Nagar, Bengaluru - KSPCB",2024,8784,8345,0.95,6588,True,39.6528,34.75,0
+Bengaluru,site_1554,"Hebbal, Bengaluru - KSPCB",2023,8760,6919,0.7898,6570,True,31.5857,24.25,0
+Bengaluru,site_1554,"Hebbal, Bengaluru - KSPCB",2024,8784,8099,0.922,6588,True,31.0148,26.25,0
+Bengaluru,site_1555,"Hombegowda Nagar, Bengaluru - KSPCB",2023,8760,8094,0.924,6570,True,24.7057,22.5,0
+Bengaluru,site_1555,"Hombegowda Nagar, Bengaluru - KSPCB",2024,8784,8663,0.9862,6588,True,23.6956,20.25,0
+Bengaluru,site_1556,"Jayanagar 5th Block, Bengaluru - KSPCB",2023,8760,7793,0.8896,6570,True,43.3064,32.5,0
+Bengaluru,site_1556,"Jayanagar 5th Block, Bengaluru - KSPCB",2024,8784,8277,0.9423,6588,True,36.6409,30.25,0
+Bengaluru,site_1558,"Silk Board, Bengaluru - KSPCB",2023,8760,8020,0.9155,6570,True,38.2965,33.75,0
+Bengaluru,site_1558,"Silk Board, Bengaluru - KSPCB",2024,8784,8179,0.9311,6588,True,32.5029,25.5,0
+Bengaluru,site_162,"BTM Layout, Bengaluru - CPCB",2023,8760,7959,0.9086,6570,True,24.3951,21.945,0
+Bengaluru,site_162,"BTM Layout, Bengaluru - CPCB",2024,8784,7166,0.8158,6588,True,22.8754,20.645,0
+Bengaluru,site_163,"Peenya, Bengaluru - CPCB",2023,8760,6632,0.7571,6570,True,28.533,23.9988,0
+Bengaluru,site_163,"Peenya, Bengaluru - CPCB",2024,8784,7764,0.8839,6588,True,31.684,28.87,0
+Bengaluru,site_164,"BWSSB Kadabesanahalli, Bengaluru - CPCB",2023,8760,0,0.0,6570,False,,,0
+Bengaluru,site_165,"City Railway Station, Bengaluru - KSPCB",2023,8760,0,0.0,6570,False,,,0
+Bengaluru,site_165,"City Railway Station, Bengaluru - KSPCB",2024,8784,0,0.0,6588,False,,,0
+Bengaluru,site_166,"Sanegurava Halli, Bengaluru - KSPCB",2023,8760,0,0.0,6570,False,,,0
+Bengaluru,site_166,"Sanegurava Halli, Bengaluru - KSPCB",2024,8784,0,0.0,6588,False,,,0
+Bengaluru,site_5678,"RVCE-Mailasandra, Bengaluru - KSPCB",2023,8760,6562,0.7491,6570,False,48.0215,40.2525,0
+Bengaluru,site_5678,"RVCE-Mailasandra, Bengaluru - KSPCB",2024,8784,7004,0.7974,6588,True,46.0777,39.26,0
+Bengaluru,site_5681,"Kasturi Nagar, Bengaluru - KSPCB",2023,8760,5951,0.6793,6570,False,33.0985,28.2725,0
+Bengaluru,site_5681,"Kasturi Nagar, Bengaluru - KSPCB",2024,8784,8284,0.9431,6588,True,37.7687,30.37,0
+Bengaluru,site_5686,"Shivapura_Peenya, Bengaluru - KSPCB",2023,8760,6814,0.7779,6570,True,27.6308,23.0463,0
+Bengaluru,site_5686,"Shivapura_Peenya, Bengaluru - KSPCB",2024,8784,8010,0.9119,6588,True,28.521,25.245,0
+Bengaluru,site_5729,"Jigani, Bengaluru - KSPCB",2023,8760,5931,0.6771,6570,False,26.7641,21.855,0
+Bengaluru,site_5729,"Jigani, Bengaluru - KSPCB",2024,8784,6614,0.753,6588,True,33.6921,24.15,0
+Thiruvananthapuram,site_252,"Plammoodu, Thiruvananthapuram - Kerala PCB",2023,8760,7786,0.8888,6570,True,20.7486,14.0,0
+Thiruvananthapuram,site_252,"Plammoodu, Thiruvananthapuram - Kerala PCB",2024,8784,6721,0.7651,6588,True,20.9762,17.5,0
+Thiruvananthapuram,site_5331,"Kariavattom, Thiruvananthapuram - Kerala PCB",2023,8760,7165,0.8179,6570,True,26.42,23.0525,0
+Thiruvananthapuram,site_5331,"Kariavattom, Thiruvananthapuram - Kerala PCB",2024,8784,8778,0.9993,6588,True,32.8116,27.81,0
+Bhopal,site_5247,"T T Nagar, Bhopal - MPPCB",2023,8760,8521,0.9727,6570,True,47.2587,35.25,0
+Bhopal,site_5247,"T T Nagar, Bhopal - MPPCB",2024,8784,8666,0.9866,6588,True,43.4192,31.25,0
+Bhopal,site_5650,"Paryavaran Parisar, Bhopal - MPPCB",2023,8760,8117,0.9266,6570,True,51.2244,35.5,0
+Bhopal,site_5650,"Paryavaran Parisar, Bhopal - MPPCB",2024,8784,8449,0.9619,6588,True,49.2806,33.5,0
+Bhopal,site_5708,"Idgah Hills, Bhopal - MPPCB",2023,8760,6950,0.7934,6570,True,48.5607,37.25,0
+Bhopal,site_5708,"Idgah Hills, Bhopal - MPPCB",2024,8784,7924,0.9021,6588,True,45.326,33.25,0
+Mumbai,site_168,"Bandra, Mumbai - MPCB",2023,8760,0,0.0,6570,False,,,0
+Mumbai,site_168,"Bandra, Mumbai - MPCB",2024,8784,0,0.0,6588,False,,,0
+Mumbai,site_5102,"Vasai West, Mumbai - MPCB",2023,8760,6743,0.7697,6570,True,36.5288,29.0,0
+Mumbai,site_5102,"Vasai West, Mumbai - MPCB",2024,8784,7486,0.8522,6588,True,29.965,24.405,0
+Mumbai,site_5104,"Kurla, Mumbai - MPCB",2023,8760,8019,0.9154,6570,True,32.6286,25.3225,0
+Mumbai,site_5104,"Kurla, Mumbai - MPCB",2024,8784,8109,0.9232,6588,True,32.6591,26.49,0
+Mumbai,site_5106,"Vile Parle West, Mumbai - MPCB",2023,8760,6419,0.7328,6570,False,41.1331,27.3,0
+Mumbai,site_5106,"Vile Parle West, Mumbai - MPCB",2024,8784,7618,0.8673,6588,True,27.484,23.12,0
+Mumbai,site_5107,"Chhatrapati Shivaji Intl. Airport (T2), Mumbai - MPCB",2023,8760,8293,0.9467,6570,True,35.1591,28.535,0
+Mumbai,site_5107,"Chhatrapati Shivaji Intl. Airport (T2), Mumbai - MPCB",2024,8784,8422,0.9588,6588,True,24.51,23.0,0
+Mumbai,site_5112,"Powai, Mumbai - MPCB",2023,8760,8261,0.943,6570,True,40.4531,29.65,0
+Mumbai,site_5112,"Powai, Mumbai - MPCB",2024,8784,8396,0.9558,6588,True,25.3397,20.57,0
+Mumbai,site_5113,"Borivali East, Mumbai - MPCB",2023,8760,8421,0.9613,6570,True,29.6982,21.34,0
+Mumbai,site_5113,"Borivali East, Mumbai - MPCB",2024,8784,8097,0.9218,6588,True,20.8792,15.87,0
+Mumbai,site_5115,"Worli, Mumbai - MPCB",2023,8760,7075,0.8076,6570,True,40.1768,32.0,0
+Mumbai,site_5115,"Worli, Mumbai - MPCB",2024,8784,7968,0.9071,6588,True,27.5601,23.92,0
+Mumbai,site_5119,"Sion, Mumbai - MPCB",2023,8760,8319,0.9497,6570,True,47.6313,33.0675,0
+Mumbai,site_5119,"Sion, Mumbai - MPCB",2024,8784,8383,0.9543,6588,True,34.05,28.08,0
+Mumbai,site_5120,"Colaba, Mumbai - MPCB",2023,8760,7119,0.8127,6570,True,41.5719,28.0,0
+Mumbai,site_5120,"Colaba, Mumbai - MPCB",2024,8784,7899,0.8992,6588,True,27.7542,23.4,0
+Mumbai,site_5392,"Bandra Kurla Complex, Mumbai - IITM",2023,8760,6298,0.7189,6570,False,87.9652,83.6312,0
+Mumbai,site_5392,"Bandra Kurla Complex, Mumbai - IITM",2024,8784,0,0.0,6588,False,,,0
+Mumbai,site_5394,"Mazgaon, Mumbai - IITM",2023,8760,7824,0.8932,6570,True,54.6304,35.05,0
+Mumbai,site_5394,"Mazgaon, Mumbai - IITM",2024,8784,4302,0.4898,6588,False,65.2358,63.93,0
+Mumbai,site_5396,"Deonar, Mumbai - IITM",2023,8760,7075,0.8076,6570,True,77.6907,59.82,0
+Mumbai,site_5396,"Deonar, Mumbai - IITM",2024,8784,5186,0.5904,6588,False,41.4501,24.58,0
+Mumbai,site_5397,"Khindipada-Bhandup West, Mumbai - IITM",2023,8760,4745,0.5417,6570,False,67.4827,58.2375,0
+Mumbai,site_5397,"Khindipada-Bhandup West, Mumbai - IITM",2024,8784,8140,0.9267,6588,True,29.8368,27.415,0
+Mumbai,site_5398,"Navy Nagar-Colaba, Mumbai - IITM",2023,8760,4532,0.5174,6570,False,75.4013,67.5238,0
+Mumbai,site_5398,"Navy Nagar-Colaba, Mumbai - IITM",2024,8784,7871,0.8961,6588,True,39.5636,28.03,0
+Mumbai,site_5399,"Chakala-Andheri East, Mumbai - IITM",2023,8760,6881,0.7855,6570,True,54.1913,39.0175,0
+Mumbai,site_5399,"Chakala-Andheri East, Mumbai - IITM",2024,8784,4101,0.4669,6588,False,44.4735,37.57,0
+Mumbai,site_5400,"Borivali East, Mumbai - IITM",2023,8760,7929,0.9051,6570,True,41.9255,28.7525,0
+Mumbai,site_5400,"Borivali East, Mumbai - IITM",2024,8784,7387,0.841,6588,True,43.0463,34.99,0
+Mumbai,site_5402,"Malad West, Mumbai - IITM",2023,8760,3274,0.3737,6570,False,70.8686,69.1813,0
+Mumbai,site_5402,"Malad West, Mumbai - IITM",2024,8784,5982,0.681,6588,False,46.8696,33.23,0
+Mumbai,site_5403,"Siddharth Nagar-Worli, Mumbai - IITM",2023,8760,6692,0.7639,6570,True,75.8225,41.7625,0
+Mumbai,site_5403,"Siddharth Nagar-Worli, Mumbai - IITM",2024,8784,5135,0.5846,6588,False,59.7638,57.52,0
+Mumbai,site_5412,"Kandivali East, Mumbai - MPCB",2023,8760,8043,0.9182,6570,True,36.0859,26.0475,0
+Mumbai,site_5412,"Kandivali East, Mumbai - MPCB",2024,8784,7870,0.8959,6588,True,27.7737,18.67,0
+Mumbai,site_5413,"Mulund West, Mumbai - MPCB",2023,8760,7659,0.8743,6570,True,50.138,40.26,0
+Mumbai,site_5413,"Mulund West, Mumbai - MPCB",2024,8784,8171,0.9302,6588,True,29.1305,23.13,0
+Mumbai,site_5807,"Mindspace-Malad West, Mumbai - MPCB",2023,8760,3793,0.433,6570,False,38.8765,25.3025,0
+Mumbai,site_5807,"Mindspace-Malad West, Mumbai - MPCB",2024,8784,8120,0.9244,6588,True,36.7344,28.585,0
+Mumbai,site_5810,"Bandra Kurla Complex, Mumbai - MPCB",2023,8760,4476,0.511,6570,False,40.2797,24.9438,0
+Mumbai,site_5810,"Bandra Kurla Complex, Mumbai - MPCB",2024,8784,8371,0.953,6588,True,44.417,37.42,0
+Mumbai,site_5811,"Chembur, Mumbai - MPCB",2023,8760,4367,0.4985,6570,False,42.476,28.8825,0
+Mumbai,site_5811,"Chembur, Mumbai - MPCB",2024,8784,8275,0.9421,6588,True,40.6883,33.15,0
+Mumbai,site_5814,"Kherwadi_Bandra East, Mumbai - MPCB",2023,8760,4496,0.5132,6570,False,41.3059,23.8038,0
+Mumbai,site_5814,"Kherwadi_Bandra East, Mumbai - MPCB",2024,8784,8501,0.9678,6588,True,39.0072,30.27,0
+Mumbai,site_5960,"Byculla, Mumbai - BMC",2023,8760,1230,0.1404,6570,False,67.1887,64.1275,0
+Mumbai,site_5960,"Byculla, Mumbai - BMC",2024,8784,8456,0.9627,6588,True,30.8082,18.08,0
+Mumbai,site_5961,"Shivaji Nagar, Mumbai - BMC",2023,8760,1104,0.126,6570,False,89.8072,88.7775,0
+Mumbai,site_5961,"Shivaji Nagar, Mumbai - BMC",2024,8784,5856,0.6667,6588,False,41.7575,33.13,0
+Mumbai,site_5962,"Kandivali West, Mumbai - BMC",2023,8760,1009,0.1152,6570,False,72.0158,70.545,0
+Mumbai,site_5962,"Kandivali West, Mumbai - BMC",2024,8784,8019,0.9129,6588,True,34.4501,20.05,0
+Mumbai,site_5963,"Sewri, Mumbai - BMC",2023,8760,945,0.1079,6570,False,82.3198,80.7775,0
+Mumbai,site_5963,"Sewri, Mumbai - BMC",2024,8784,7623,0.8678,6588,True,36.1532,24.69,0
+Mumbai,site_5964,"Ghatkopar, Mumbai - BMC",2023,8760,1045,0.1193,6570,False,69.9534,71.2625,0
+Mumbai,site_5964,"Ghatkopar, Mumbai - BMC",2024,8784,8299,0.9448,6588,True,32.0178,21.34,0
+Imphal,site_5591,"Manipur University, Imphal - Manipur PCB",2023,8760,4238,0.4838,6570,False,64.4007,53.5562,0
+Imphal,site_5591,"Manipur University, Imphal - Manipur PCB",2024,8784,4237,0.4824,6588,False,82.9462,38.03,0
+Imphal,site_5592,"DM College of Science, Imphal - Manipur PCB",2023,8760,4539,0.5182,6570,False,21.3838,17.08,0
+Imphal,site_5592,"DM College of Science, Imphal - Manipur PCB",2024,8784,6197,0.7055,6588,False,14.7785,11.64,0
+Shillong,site_5131,"Lumpyngngad, Shillong - Meghalaya PCB",2023,8760,7231,0.8255,6570,True,32.2542,23.0,0
+Shillong,site_5131,"Lumpyngngad, Shillong - Meghalaya PCB",2024,8784,5340,0.6079,6588,False,32.521,26.06,0
+Shillong,site_5593,"JN Stadium, Shillong - Meghalaya PCB",2023,8760,2832,0.3233,6570,False,29.9373,20.1388,0
+Shillong,site_5593,"JN Stadium, Shillong - Meghalaya PCB",2024,8784,670,0.0763,6588,False,56.2494,40.66,0
+Aizawl,site_5346,"Sikulpuikawn, Aizawl - Mizoram PCB",2023,8760,5484,0.626,6570,False,11.5893,9.2112,0
+Aizawl,site_5346,"Sikulpuikawn, Aizawl - Mizoram PCB",2024,8784,6282,0.7152,6588,False,17.3683,11.0,0
+Bhubaneswar,site_5940,"Lingraj Mandir, Bhubaneswar - OSPCB",2023,8760,1536,0.1753,6570,False,98.7091,96.75,0
+Bhubaneswar,site_5940,"Lingraj Mandir, Bhubaneswar - OSPCB",2024,8784,8088,0.9208,6588,True,50.6949,38.5,0
+Bhubaneswar,site_5943,"Patia, Bhubaneswar - OSPCB",2023,8760,1557,0.1777,6570,False,87.8208,84.75,0
+Bhubaneswar,site_5943,"Patia, Bhubaneswar - OSPCB",2024,8784,8287,0.9434,6588,True,42.3885,29.75,0
+Jaipur,site_134,"Police Commissionerate, Jaipur - RSPCB",2023,8760,7423,0.8474,6570,True,62.8658,52.755,0
+Jaipur,site_134,"Police Commissionerate, Jaipur - RSPCB",2024,8784,8358,0.9515,6588,True,56.7945,48.47,0
+Jaipur,site_1393,"Adarsh Nagar, Jaipur - RSPCB",2023,8760,8317,0.9494,6570,True,51.4982,44.1,0
+Jaipur,site_1393,"Adarsh Nagar, Jaipur - RSPCB",2024,8784,8547,0.973,6588,True,49.2992,43.22,0
+Jaipur,site_1396,"Shastri Nagar, Jaipur - RSPCB",2023,8760,8448,0.9644,6570,True,55.9735,46.95,0
+Jaipur,site_1396,"Shastri Nagar, Jaipur - RSPCB",2024,8784,8580,0.9768,6588,True,59.7574,52.14,0
+Jaipur,site_5725,"Mansarovar Sector-12, Jaipur - RSPCB",2023,8760,6375,0.7277,6570,False,46.6821,31.0,0
+Jaipur,site_5725,"Mansarovar Sector-12, Jaipur - RSPCB",2024,8784,8283,0.943,6588,True,56.7377,38.5,0
+Jaipur,site_5727,"Sector-2 Murlipura, Jaipur - RSPCB",2023,8760,6467,0.7382,6570,False,54.765,35.25,0
+Jaipur,site_5727,"Sector-2 Murlipura, Jaipur - RSPCB",2024,8784,8231,0.937,6588,True,55.5446,36.75,0
+Jaipur,site_5728,"RIICO Sitapura, Jaipur - RSPCB",2023,8760,4681,0.5344,6570,False,66.7397,40.5,0
+Jaipur,site_5728,"RIICO Sitapura, Jaipur - RSPCB",2024,8784,8402,0.9565,6588,True,62.4934,41.5,0
+Gangtok,site_5590,"Zero Point GICI, Gangtok - SSPCB",2023,8760,6797,0.7759,6570,True,15.1626,7.3225,0
+Gangtok,site_5590,"Zero Point GICI, Gangtok - SSPCB",2024,8784,5352,0.6093,6588,False,13.2708,10.38,0
+Chennai,site_288,"Velachery Res. Area, Chennai - CPCB",2023,8760,7973,0.9102,6570,True,27.3788,25.69,0
+Chennai,site_288,"Velachery Res. Area, Chennai - CPCB",2024,8784,8217,0.9355,6588,True,28.0903,24.12,0
+Chennai,site_293,"Alandur Bus Depot, Chennai - CPCB",2023,8760,7497,0.8558,6570,True,47.0121,40.26,0
+Chennai,site_293,"Alandur Bus Depot, Chennai - CPCB",2024,8784,8404,0.9567,6588,True,45.8557,26.305,0
+Chennai,site_306,"Manali, Chennai - CPCB",2023,8760,7318,0.8354,6570,True,32.1385,25.93,0
+Chennai,site_306,"Manali, Chennai - CPCB",2024,8784,7764,0.8839,6588,True,31.9911,26.885,0
+Chennai,site_5092,"Manali Village, Chennai - TNPCB",2023,8760,0,0.0,6570,False,,,0
+Chennai,site_5092,"Manali Village, Chennai - TNPCB",2024,8784,2793,0.318,6588,False,34.177,28.33,0
+Chennai,site_5361,"Arumbakkam, Chennai - TNPCB",2023,8760,8328,0.9507,6570,True,31.5306,27.5,0
+Chennai,site_5361,"Arumbakkam, Chennai - TNPCB",2024,8784,8227,0.9366,6588,True,24.8006,17.75,0
+Chennai,site_5363,"Perungudi, Chennai - TNPCB",2023,8760,8310,0.9486,6570,True,27.9545,20.75,0
+Chennai,site_5363,"Perungudi, Chennai - TNPCB",2024,8784,8161,0.9291,6588,True,26.3474,18.75,0
+Chennai,site_5364,"Royapuram, Chennai - TNPCB",2023,8760,8029,0.9166,6570,True,27.633,22.0,0
+Chennai,site_5364,"Royapuram, Chennai - TNPCB",2024,8784,7649,0.8708,6588,True,23.9615,17.75,0
+Chennai,site_5365,"Kodungaiyur, Chennai - TNPCB",2023,8760,7668,0.8753,6570,True,16.9945,15.25,0
+Chennai,site_5365,"Kodungaiyur, Chennai - TNPCB",2024,8784,8673,0.9874,6588,True,12.8355,11.25,0
+Chennai,site_5618,"Gandhi Nagar_Ennore, Chennai - TNPCB",2023,8760,5719,0.6529,6570,False,34.1645,29.0,0
+Chennai,site_5618,"Gandhi Nagar_Ennore, Chennai - TNPCB",2024,8784,1088,0.1239,6588,False,40.818,36.0,0
+Hyderabad,site_199,"Bollaram Industrial Area, Hyderabad - TSPCB",2023,8760,6831,0.7798,6570,True,48.0238,46.75,0
+Hyderabad,site_199,"Bollaram Industrial Area, Hyderabad - TSPCB",2024,8784,7464,0.8497,6588,True,32.8062,30.5,0
+Hyderabad,site_251,"ICRISAT Patancheru, Hyderabad - TSPCB",2023,8760,7785,0.8887,6570,True,39.4804,35.0,0
+Hyderabad,site_251,"ICRISAT Patancheru, Hyderabad - TSPCB",2024,8784,8224,0.9362,6588,True,33.7845,28.0,0
+Hyderabad,site_262,"Central University, Hyderabad - TSPCB",2023,8760,7874,0.8989,6570,True,30.6887,29.25,0
+Hyderabad,site_262,"Central University, Hyderabad - TSPCB",2024,8784,8103,0.9225,6588,True,22.4185,19.25,0
+Hyderabad,site_275,"IDA Pashamylaram, Hyderabad - TSPCB",2023,8760,6305,0.7197,6570,False,44.0448,42.25,0
+Hyderabad,site_275,"IDA Pashamylaram, Hyderabad - TSPCB",2024,8784,4216,0.48,6588,False,37.1147,25.75,0
+Hyderabad,site_294,"Sanathnagar, Hyderabad - TSPCB",2023,8760,8271,0.9442,6570,True,44.3816,31.25,0
+Hyderabad,site_294,"Sanathnagar, Hyderabad - TSPCB",2024,8784,8748,0.9959,6588,True,53.5925,33.5,0
+Hyderabad,site_298,"Zoo Park, Hyderabad - TSPCB",2023,8760,7290,0.8322,6570,True,47.3186,47.0,0
+Hyderabad,site_298,"Zoo Park, Hyderabad - TSPCB",2024,8784,8092,0.9212,6588,True,34.9984,32.0,0
+Hyderabad,site_5595,"New Malakpet, Hyderabad - TSPCB",2023,8760,7352,0.8393,6570,True,33.05,29.5425,0
+Hyderabad,site_5595,"New Malakpet, Hyderabad - TSPCB",2024,8784,7884,0.8975,6588,True,26.6212,23.74,0
+Hyderabad,site_5596,"ECIL Kapra, Hyderabad - TSPCB",2023,8760,7755,0.8853,6570,True,34.1545,33.3375,0
+Hyderabad,site_5596,"ECIL Kapra, Hyderabad - TSPCB",2024,8784,7078,0.8058,6588,True,30.5062,29.12,0
+Hyderabad,site_5597,"IITH Kandi, Hyderabad - TSPCB",2023,8760,6699,0.7647,6570,True,35.9606,35.4575,0
+Hyderabad,site_5597,"IITH Kandi, Hyderabad - TSPCB",2024,8784,5890,0.6705,6588,False,25.8217,24.6,0
+Hyderabad,site_5598,"Somajiguda, Hyderabad - TSPCB",2023,8760,7217,0.8239,6570,True,36.617,34.56,0
+Hyderabad,site_5598,"Somajiguda, Hyderabad - TSPCB",2024,8784,5387,0.6133,6588,False,36.4147,34.47,0
+Hyderabad,site_5599,"Kompally Municipal Office, Hyderabad - TSPCB",2023,8760,6876,0.7849,6570,True,33.2544,30.1013,0
+Hyderabad,site_5599,"Kompally Municipal Office, Hyderabad - TSPCB",2024,8784,6820,0.7764,6588,True,31.1574,29.965,0
+Hyderabad,site_5600,"Nacharam_TSIIC IALA, Hyderabad - TSPCB",2023,8760,7411,0.846,6570,True,38.1993,34.32,0
+Hyderabad,site_5600,"Nacharam_TSIIC IALA, Hyderabad - TSPCB",2024,8784,7568,0.8616,6588,True,31.758,31.075,0
+Hyderabad,site_5602,"Ramachandrapuram, Hyderabad - TSPCB",2023,8760,6372,0.7274,6570,False,32.9804,28.535,0
+Hyderabad,site_5602,"Ramachandrapuram, Hyderabad - TSPCB",2024,8784,6215,0.7075,6588,False,23.5868,23.48,0
+Hyderabad,site_5604,"Kokapet, Hyderabad - TSPCB",2023,8760,6900,0.7877,6570,True,46.2954,43.0538,0
+Hyderabad,site_5604,"Kokapet, Hyderabad - TSPCB",2024,8784,6888,0.7842,6588,True,35.708,33.02,0
+Agartala,site_5377,"Kunjaban, Agartala - Tripura SPCB",2023,8760,1949,0.2225,6570,False,70.4264,70.5925,0
+Agartala,site_5377,"Kunjaban, Agartala - Tripura SPCB",2024,8784,0,0.0,6588,False,,,0
+Agartala,site_5587,"Bardowali, Agartala - Tripura SPCB",2023,8760,7138,0.8148,6570,True,83.808,68.9125,0
+Agartala,site_5587,"Bardowali, Agartala - Tripura SPCB",2024,8784,7628,0.8684,6588,True,64.4217,50.85,0
+Lucknow,site_272,"Kendriya Vidyalaya, Lucknow - CPCB",2023,8760,8388,0.9575,6570,True,56.2688,47.675,0
+Lucknow,site_272,"Kendriya Vidyalaya, Lucknow - CPCB",2024,8784,8573,0.976,6588,True,62.5538,51.4,0
+Lucknow,site_277,"Lalbagh, Lucknow - CPCB",2023,8760,8496,0.9699,6570,True,76.1936,66.1125,0
+Lucknow,site_277,"Lalbagh, Lucknow - CPCB",2024,8784,8364,0.9522,6588,True,73.019,58.41,0
+Lucknow,site_297,"Talkatora District Industries Center, Lucknow - CPCB",2023,8760,8261,0.943,6570,True,80.4024,68.3075,0
+Lucknow,site_297,"Talkatora District Industries Center, Lucknow - CPCB",2024,8784,8452,0.9622,6588,True,71.3544,57.56,0
+Lucknow,site_5128,"Gomti Nagar, Lucknow - UPPCB",2023,8760,8319,0.9497,6570,True,47.9554,41.25,0
+Lucknow,site_5128,"Gomti Nagar, Lucknow - UPPCB",2024,8784,8509,0.9687,6588,True,51.3046,44.75,0
+Lucknow,site_5460,"B R Ambedkar University, Lucknow - UPPCB",2023,8760,8306,0.9482,6570,True,47.8114,40.8538,0
+Lucknow,site_5460,"B R Ambedkar University, Lucknow - UPPCB",2024,8784,8230,0.9369,6588,True,50.5904,41.915,0
+Lucknow,site_5462,"Kukrail Picnic Spot-1, Lucknow - UPPCB",2023,8760,8362,0.9546,6570,True,39.7965,33.56,0
+Lucknow,site_5462,"Kukrail Picnic Spot-1, Lucknow - UPPCB",2024,8784,8398,0.9561,6588,True,44.8533,38.16,0
+Dehradun,site_5594,"Doon University, Dehradun - UKPCB",2023,8760,7177,0.8193,6570,True,34.8887,28.535,0
+Dehradun,site_5594,"Doon University, Dehradun - UKPCB",2024,8784,8280,0.9426,6588,True,47.0661,38.645,0
+Kolkata,site_296,"Rabindra Bharati University, Kolkata - WBPCB",2023,8760,8388,0.9575,6570,True,44.5092,36.1812,0
+Kolkata,site_296,"Rabindra Bharati University, Kolkata - WBPCB",2024,8784,8520,0.9699,6588,True,38.2252,28.625,0
+Kolkata,site_309,"Victoria, Kolkata - WBPCB",2023,8760,8500,0.9703,6570,True,53.8022,42.2625,0
+Kolkata,site_309,"Victoria, Kolkata - WBPCB",2024,8784,8330,0.9483,6588,True,46.2739,33.975,0
+Kolkata,site_5110,"Fort William, Kolkata - WBPCB",2023,8760,8424,0.9616,6570,True,43.0982,30.22,0
+Kolkata,site_5110,"Fort William, Kolkata - WBPCB",2024,8784,8530,0.9711,6588,True,49.059,40.115,0
+Kolkata,site_5111,"Jadavpur, Kolkata - WBPCB",2023,8760,8577,0.9791,6570,True,51.6221,42.1375,0
+Kolkata,site_5111,"Jadavpur, Kolkata - WBPCB",2024,8784,8594,0.9784,6588,True,45.088,34.075,0
+Kolkata,site_5126,"Rabindra Sarobar, Kolkata - WBPCB",2023,8760,8380,0.9566,6570,True,38.9154,29.075,0
+Kolkata,site_5126,"Rabindra Sarobar, Kolkata - WBPCB",2024,8784,8637,0.9833,6588,True,38.6809,29.56,0
+Kolkata,site_5129,"Bidhannagar, Kolkata - WBPCB",2023,8760,8325,0.9503,6570,True,48.6207,39.0425,0
+Kolkata,site_5129,"Bidhannagar, Kolkata - WBPCB",2024,8784,8353,0.9509,6588,True,45.8907,36.09,0
+Kolkata,site_5238,"Ballygunge, Kolkata - WBPCB",2023,8760,8434,0.9628,6570,True,51.7475,42.2125,0
+Kolkata,site_5238,"Ballygunge, Kolkata - WBPCB",2024,8784,8660,0.9859,6588,True,50.6002,38.5,0

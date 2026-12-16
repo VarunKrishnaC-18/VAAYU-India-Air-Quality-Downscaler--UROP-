@@ -1,0 +1,452 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "title": "VAAYU D5 2024 City Diagnostic Evaluation",
+    "evaluation_period": "2024-01-01 to 2024-12-31",
+    "purpose": "Post-hoc scientific validation; zero model tuning",
+    "model_version": "D4.2-LightGBM",
+    "model_hash": "9fcfe538253eda41626a5153c5fdb84eaaef3e93520d045ea3ce59b08536d2cb"
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.2868,
+          23.8315
+        ]
+      },
+      "properties": {
+        "city": "Agartala",
+        "latitude": 23.8315,
+        "longitude": 91.2868,
+        "observed_mean": 64.42,
+        "predicted_mean": 92.15,
+        "bias": 27.72,
+        "RMSE": 44.52,
+        "MAE": 33.2,
+        "R2": 0.0684,
+        "N": 7628
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.5714,
+          23.0225
+        ]
+      },
+      "properties": {
+        "city": "Ahmedabad",
+        "latitude": 23.0225,
+        "longitude": 72.5714,
+        "observed_mean": 54.88,
+        "predicted_mean": 51.68,
+        "bias": -3.2,
+        "RMSE": 22.23,
+        "MAE": 14.38,
+        "R2": 0.3532,
+        "N": 8778
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5946,
+          12.9716
+        ]
+      },
+      "properties": {
+        "city": "Bengaluru",
+        "latitude": 12.9716,
+        "longitude": 77.5946,
+        "observed_mean": 32.75,
+        "predicted_mean": 31.23,
+        "bias": -1.52,
+        "RMSE": 15.26,
+        "MAE": 9.34,
+        "R2": 0.2236,
+        "N": 8778
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.4126,
+          23.2599
+        ]
+      },
+      "properties": {
+        "city": "Bhopal",
+        "latitude": 23.2599,
+        "longitude": 77.4126,
+        "observed_mean": 45.36,
+        "predicted_mean": 49.38,
+        "bias": 4.02,
+        "RMSE": 23.25,
+        "MAE": 15.32,
+        "R2": 0.6147,
+        "N": 8761
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.8245,
+          20.2961
+        ]
+      },
+      "properties": {
+        "city": "Bhubaneswar",
+        "latitude": 20.2961,
+        "longitude": 85.8245,
+        "observed_mean": 45.65,
+        "predicted_mean": 55.81,
+        "bias": 10.16,
+        "RMSE": 31.19,
+        "MAE": 22.25,
+        "R2": 0.4027,
+        "N": 8698
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.7794,
+          30.7333
+        ]
+      },
+      "properties": {
+        "city": "Chandigarh",
+        "latitude": 30.7333,
+        "longitude": 76.7794,
+        "observed_mean": 70.33,
+        "predicted_mean": 62.66,
+        "bias": -7.67,
+        "RMSE": 36.74,
+        "MAE": 22.88,
+        "R2": 0.4952,
+        "N": 8766
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2707,
+          13.0827
+        ]
+      },
+      "properties": {
+        "city": "Chennai",
+        "latitude": 13.0827,
+        "longitude": 80.2707,
+        "observed_mean": 27.26,
+        "predicted_mean": 28.63,
+        "bias": 1.36,
+        "RMSE": 16.38,
+        "MAE": 10.64,
+        "R2": 0.2307,
+        "N": 8778
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0322,
+          30.3165
+        ]
+      },
+      "properties": {
+        "city": "Dehradun",
+        "latitude": 30.3165,
+        "longitude": 78.0322,
+        "observed_mean": 47.02,
+        "predicted_mean": 35.97,
+        "bias": -11.05,
+        "RMSE": 32.2,
+        "MAE": 20.18,
+        "R2": 0.286,
+        "N": 8274
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.209,
+          28.6139
+        ]
+      },
+      "properties": {
+        "city": "Delhi",
+        "latitude": 28.6139,
+        "longitude": 77.209,
+        "observed_mean": 104.48,
+        "predicted_mean": 98.9,
+        "bias": -5.58,
+        "RMSE": 56.98,
+        "MAE": 33.67,
+        "R2": 0.6,
+        "N": 8778
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.0266,
+          28.4595
+        ]
+      },
+      "properties": {
+        "city": "Gurugram",
+        "latitude": 28.4595,
+        "longitude": 77.0266,
+        "observed_mean": 91.45,
+        "predicted_mean": 90.79,
+        "bias": -0.66,
+        "RMSE": 50.05,
+        "MAE": 33.18,
+        "R2": 0.1756,
+        "N": 8763
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.7362,
+          26.1445
+        ]
+      },
+      "properties": {
+        "city": "Guwahati",
+        "latitude": 26.1445,
+        "longitude": 91.7362,
+        "observed_mean": 56.77,
+        "predicted_mean": 58.02,
+        "bias": 1.24,
+        "RMSE": 35.8,
+        "MAE": 22.39,
+        "R2": 0.403,
+        "N": 8761
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.4867,
+          17.385
+        ]
+      },
+      "properties": {
+        "city": "Hyderabad",
+        "latitude": 17.385,
+        "longitude": 78.4867,
+        "observed_mean": 33.47,
+        "predicted_mean": 37.19,
+        "bias": 3.72,
+        "RMSE": 17.54,
+        "MAE": 9.85,
+        "R2": 0.1052,
+        "N": 8778
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.7873,
+          26.9124
+        ]
+      },
+      "properties": {
+        "city": "Jaipur",
+        "latitude": 26.9124,
+        "longitude": 75.7873,
+        "observed_mean": 56.23,
+        "predicted_mean": 56.48,
+        "bias": 0.25,
+        "RMSE": 26.88,
+        "MAE": 16.94,
+        "R2": 0.5237,
+        "N": 8778
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.3639,
+          22.5726
+        ]
+      },
+      "properties": {
+        "city": "Kolkata",
+        "latitude": 22.5726,
+        "longitude": 88.3639,
+        "observed_mean": 44.69,
+        "predicted_mean": 47.69,
+        "bias": 3.0,
+        "RMSE": 18.35,
+        "MAE": 12.55,
+        "R2": 0.6785,
+        "N": 8778
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.9462,
+          26.8467
+        ]
+      },
+      "properties": {
+        "city": "Lucknow",
+        "latitude": 26.8467,
+        "longitude": 80.9462,
+        "observed_mean": 58.67,
+        "predicted_mean": 58.83,
+        "bias": 0.16,
+        "RMSE": 25.58,
+        "MAE": 17.51,
+        "R2": 0.5089,
+        "N": 8778
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8777,
+          19.076
+        ]
+      },
+      "properties": {
+        "city": "Mumbai",
+        "latitude": 19.076,
+        "longitude": 72.8777,
+        "observed_mean": 32.07,
+        "predicted_mean": 46.03,
+        "bias": 13.96,
+        "RMSE": 23.25,
+        "MAE": 17.62,
+        "R2": -0.2977,
+        "N": 8778
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.1376,
+          25.5941
+        ]
+      },
+      "properties": {
+        "city": "Patna",
+        "latitude": 25.5941,
+        "longitude": 85.1376,
+        "observed_mean": 76.99,
+        "predicted_mean": 87.75,
+        "bias": 10.75,
+        "RMSE": 38.8,
+        "MAE": 26.2,
+        "R2": 0.2669,
+        "N": 8778
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          81.6296,
+          21.2514
+        ]
+      },
+      "properties": {
+        "city": "Raipur",
+        "latitude": 21.2514,
+        "longitude": 81.6296,
+        "observed_mean": 29.66,
+        "predicted_mean": 31.46,
+        "bias": 1.8,
+        "RMSE": 14.25,
+        "MAE": 10.3,
+        "R2": 0.2045,
+        "N": 8760
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9366,
+          8.5241
+        ]
+      },
+      "properties": {
+        "city": "Thiruvananthapuram",
+        "latitude": 8.5241,
+        "longitude": 76.9366,
+        "observed_mean": 27.54,
+        "predicted_mean": 22.83,
+        "bias": -4.71,
+        "RMSE": 20.36,
+        "MAE": 9.77,
+        "R2": -0.0943,
+        "N": 8775
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.2185,
+          17.6868
+        ]
+      },
+      "properties": {
+        "city": "Visakhapatnam",
+        "latitude": 17.6868,
+        "longitude": 83.2185,
+        "observed_mean": 45.38,
+        "predicted_mean": 49.39,
+        "bias": 4.02,
+        "RMSE": 25.54,
+        "MAE": 17.86,
+        "R2": 0.2473,
+        "N": 8380
+      }
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "r2": 0.531475,
+  "rmse": 30.9204,
+  "mae": 18.702,
+  "median_absolute_error": 11.6509,
+  "mean_bias_error": 2.2535,
+  "pearson_r": 0.7453,
+  "spearman_rho": 0.7766,
+  "n_samples": 173346
+}

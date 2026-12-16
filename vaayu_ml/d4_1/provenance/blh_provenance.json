@@ -1,0 +1,213 @@
+{
+  "source": "Open-Meteo Archive API (ERA5)",
+  "endpoint": "https://archive-api.open-meteo.com/v1/archive",
+  "variable": "boundary_layer_height",
+  "unit": "metres",
+  "start_date": "2023-01-01",
+  "end_date": "2024-12-31",
+  "timezone": "UTC",
+  "retrieval_utc": "2026-09-25T17:57:51.049776+00:00",
+  "cities": {
+    "Agartala": {
+      "lat": 23.8315,
+      "lon": 91.2868,
+      "rows": 17544,
+      "null_blh": 4368,
+      "min_blh": 10.0,
+      "max_blh": 3305.0,
+      "mean_blh": 453.5784760170006
+    },
+    "Ahmedabad": {
+      "lat": 23.0225,
+      "lon": 72.5714,
+      "rows": 17544,
+      "null_blh": 4368,
+      "min_blh": 10.0,
+      "max_blh": 4300.0,
+      "mean_blh": 562.5265634486946
+    },
+    "Bengaluru": {
+      "lat": 12.9716,
+      "lon": 77.5946,
+      "rows": 17544,
+      "null_blh": 4368,
+      "min_blh": 10.0,
+      "max_blh": 3345.0,
+      "mean_blh": 680.5039465695204
+    },
+    "Bhopal": {
+      "lat": 23.2599,
+      "lon": 77.4126,
+      "rows": 17544,
+      "null_blh": 4368,
+      "min_blh": 10.0,
+      "max_blh": 4915.0,
+      "mean_blh": 583.8615664845173
+    },
+    "Bhubaneswar": {
+      "lat": 20.2961,
+      "lon": 85.8245,
+      "rows": 17544,
+      "null_blh": 4368,
+      "min_blh": 10.0,
+      "max_blh": 3780.0,
+      "mean_blh": 467.58955676988467
+    },
+    "Chandigarh": {
+      "lat": 30.7333,
+      "lon": 76.7794,
+      "rows": 17544,
+      "null_blh": 4368,
+      "min_blh": 10.0,
+      "max_blh": 4570.0,
+      "mean_blh": 422.2400576806314
+    },
+    "Chennai": {
+      "lat": 13.0827,
+      "lon": 80.2707,
+      "rows": 17544,
+      "null_blh": 4368,
+      "min_blh": 10.0,
+      "max_blh": 2285.0,
+      "mean_blh": 557.3277170613236
+    },
+    "Dehradun": {
+      "lat": 30.3165,
+      "lon": 78.0322,
+      "rows": 17544,
+      "null_blh": 4368,
+      "min_blh": 10.0,
+      "max_blh": 3530.0,
+      "mean_blh": 316.6253035822708
+    },
+    "Delhi": {
+      "lat": 28.6139,
+      "lon": 77.209,
+      "rows": 17544,
+      "null_blh": 4368,
+      "min_blh": 10.0,
+      "max_blh": 4525.0,
+      "mean_blh": 465.09373102610806
+    },
+    "Gangtok": {
+      "lat": 27.3389,
+      "lon": 88.6065,
+      "rows": 17544,
+      "null_blh": 4368,
+      "min_blh": 10.0,
+      "max_blh": 2110.0,
+      "mean_blh": 218.68662720097146
+    },
+    "Gurugram": {
+      "lat": 28.4595,
+      "lon": 77.0266,
+      "rows": 17544,
+      "null_blh": 4368,
+      "min_blh": 10.0,
+      "max_blh": 4655.0,
+      "mean_blh": 471.0443230115361
+    },
+    "Guwahati": {
+      "lat": 26.1445,
+      "lon": 91.7362,
+      "rows": 17544,
+      "null_blh": 4368,
+      "min_blh": 10.0,
+      "max_blh": 3450.0,
+      "mean_blh": 352.958409228901
+    },
+    "Hyderabad": {
+      "lat": 17.385,
+      "lon": 78.4867,
+      "rows": 17544,
+      "null_blh": 4368,
+      "min_blh": 10.0,
+      "max_blh": 3945.0,
+      "mean_blh": 654.9438372799028
+    },
+    "Jaipur": {
+      "lat": 26.9124,
+      "lon": 75.7873,
+      "rows": 17544,
+      "null_blh": 4368,
+      "min_blh": 10.0,
+      "max_blh": 5150.0,
+      "mean_blh": 562.828627808136
+    },
+    "Kolkata": {
+      "lat": 22.5726,
+      "lon": 88.3639,
+      "rows": 17544,
+      "null_blh": 4368,
+      "min_blh": 10.0,
+      "max_blh": 3115.0,
+      "mean_blh": 455.8242258652095
+    },
+    "Lucknow": {
+      "lat": 26.8467,
+      "lon": 80.9462,
+      "rows": 17544,
+      "null_blh": 4368,
+      "min_blh": 10.0,
+      "max_blh": 3995.0,
+      "mean_blh": 470.17455980570736
+    },
+    "Mumbai": {
+      "lat": 19.076,
+      "lon": 72.8777,
+      "rows": 17544,
+      "null_blh": 4368,
+      "min_blh": 10.0,
+      "max_blh": 2595.0,
+      "mean_blh": 453.40505464480873
+    },
+    "Patna": {
+      "lat": 25.5941,
+      "lon": 85.1376,
+      "rows": 17544,
+      "null_blh": 4368,
+      "min_blh": 10.0,
+      "max_blh": 4085.0,
+      "mean_blh": 487.77967516697026
+    },
+    "Raipur": {
+      "lat": 21.2514,
+      "lon": 81.6296,
+      "rows": 17544,
+      "null_blh": 4368,
+      "min_blh": 10.0,
+      "max_blh": 4210.0,
+      "mean_blh": 553.0183667273831
+    },
+    "Shillong": {
+      "lat": 25.5788,
+      "lon": 91.8933,
+      "rows": 17544,
+      "null_blh": 4368,
+      "min_blh": 10.0,
+      "max_blh": 2340.0,
+      "mean_blh": 333.0923649058895
+    },
+    "Thiruvananthapuram": {
+      "lat": 8.5241,
+      "lon": 76.9366,
+      "rows": 17544,
+      "null_blh": 4368,
+      "min_blh": 10.0,
+      "max_blh": 1680.0,
+      "mean_blh": 438.386080752884
+    },
+    "Visakhapatnam": {
+      "lat": 17.6868,
+      "lon": 83.2185,
+      "rows": 17544,
+      "null_blh": 4368,
+      "min_blh": 10.0,
+      "max_blh": 2285.0,
+      "mean_blh": 466.2943989071038
+    }
+  },
+  "missing_cities": [],
+  "total_rows": 385968,
+  "file_sha256": "8bc40f394ac88be75de6de5954acc69e901313e370db475bc58772dfba57a1e8"
+}

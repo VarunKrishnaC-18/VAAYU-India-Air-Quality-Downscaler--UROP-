@@ -1,0 +1,235 @@
+{
+  "schema_version": "1.0",
+  "environment": {
+    "python_version": "3.14.2 (v3.14.2:df793163d58, Dec  5 2025, 12:18:06) [Clang 16.0.0 (clang-1600.0.26.6)]",
+    "python_executable": "/Users/varunkrishnac/Downloads/VAAYU-India-Air-Quality-Downscaler--main/.venv/bin/python",
+    "platform": "macOS-15.5-arm64-arm-64bit-Mach-O",
+    "packages": {
+      "pandas": "3.0.2",
+      "numpy": "2.4.4",
+      "requests": "unavailable",
+      "pytest": "9.0.3"
+    },
+    "manifest_generated_utc": "2026-09-20T19:19:24.408990+00:00"
+  },
+  "methodology": {
+    "project": "VAAYU \u2013 AI-Powered High-Resolution PM2.5 Estimation and Air Quality Mapping Using Ensemble Machine Learning",
+    "data_phase": "D3 \u2013 Authoritative Data Pipeline",
+    "temporal_scope": {
+      "start_date": "2023-01-01",
+      "end_date": "2024-12-31",
+      "timezone": "UTC",
+      "expected_hours_2023": 8760,
+      "expected_hours_2024": 8784,
+      "total_expected_hours": 17544
+    },
+    "pm25_quality_filter": {
+      "rule": "retain observations where PM25_MIN_VALID < PM2.5 <= PM25_MAX_VALID",
+      "pm25_min_valid_exclusive": 0.0,
+      "pm25_max_valid_inclusive": 1000.0,
+      "note": "Zero and negative values rejected as instrument error; >1000 \u00b5g/m\u00b3 rejected as implausible."
+    },
+    "city_inclusion_rule": {
+      "rule": "VAAYU empirical hourly ML inclusion rule \u2014 NOT an official CPCB/EPA standard",
+      "min_valid_hours_per_year": 4000,
+      "applies_to_2023": true,
+      "applies_to_2024": true,
+      "description": "A city must have >= 4,000 valid observed PM2.5 hours in 2023 AND >= 4,000 valid observed PM2.5 hours in 2024 to participate in ML training. Cities that fail in either year are excluded."
+    },
+    "aod_exclusion": {
+      "decision": "AOD entirely excluded from D3 dataset",
+      "rationale": "MODIS MCD19A2 v6.1 product exhibits persistent retrieval gaps during monsoon season (June\u2013September) and over bright surfaces in India. The correlation between satellite AOD and surface PM2.5 is highly variable with season and geography. No AOD proxy or reconstruction is used in VAAYU D3."
+    },
+    "imputation_policy": {
+      "pm25": "NO imputation of any kind \u2014 not KNN, not forward-fill, not cross-city",
+      "meteorology": "Open-Meteo ERA5-Seamless provides complete hourly coverage; no imputation needed"
+    },
+    "provider_policy": {
+      "primary_include": [
+        "cpcb",
+        "spcb",
+        "pcc",
+        "delhi pollution control committee",
+        "maharashtra pollution control board",
+        "karnataka state pollution control board",
+        "tamil nadu pollution control board",
+        "west bengal pollution control board",
+        "rajasthan state pollution control board",
+        "gujarat pollution control board",
+        "uttar pradesh pollution control board",
+        "bihar state pollution control board",
+        "telangana state pollution control board",
+        "andhra pradesh pollution control board",
+        "madhya pradesh pollution control board",
+        "odisha state pollution control board",
+        "chandigarh pollution control committee",
+        "uttarakhand environment protection and pollution control board",
+        "kerala state pollution control board",
+        "chhattisgarh environment conservation board",
+        "jharkhand state pollution control board",
+        "pollution control board assam",
+        "tripura state pollution control board",
+        "mizoram pollution control board",
+        "sikkim state pollution control board",
+        "manipur state pollution control board",
+        "goa state pollution control board",
+        "himachal pradesh state pollution control board"
+      ],
+      "exclude": [
+        "us department of state",
+        "airnow",
+        "purpleair",
+        "clarity",
+        "airvisual",
+        "iqair"
+      ],
+      "track_separately_exclude_from_primary": [
+        "iitm",
+        "safar"
+      ],
+      "source": "D2 frozen decision \u2014 CPCB/SPCB/PCC regulatory network only"
+    },
+    "canonical_cities_count": 29,
+    "cities_without_openaq_coverage": [
+      "Itanagar",
+      "Kohima",
+      "Shillong"
+    ]
+  },
+  "data_sources": {
+    "pm25_ground_truth": {
+      "name": "OpenAQ API v3 / OpenAQ AWS S3 Archive",
+      "api_endpoint": "https://api.openaq.org/v3",
+      "s3_bucket": "s3://openaq-data-archive/",
+      "license": "Government Open Data License \u2013 India (GODL India)",
+      "authentication": "X-API-Key header (OpenAQ API v3 only)",
+      "rate_limit": "60 requests per minute",
+      "parameter_queried": "pm25",
+      "unit": "\u00b5g/m\u00b3",
+      "station_selection": "Government regulatory monitors (CPCB/SPCB/PCC) only"
+    },
+    "meteorology": {
+      "name": "Open-Meteo Historical Weather API",
+      "api_endpoint": "https://archive-api.open-meteo.com/v1/archive",
+      "model": "era5_seamless",
+      "model_note": "ERA5-Seamless combines ERA5T (near-real-time preliminary) and final ERA5 reanalysis. Near-real-time data (ERA5T) may be revised retroactively. This pipeline treats data as authoritative at fetch time.",
+      "frozen_query_parameters": {
+        "models": "era5_seamless",
+        "timezone": "UTC",
+        "temperature_unit": "celsius",
+        "wind_speed_unit": "kmh",
+        "precipitation_unit": "mm"
+      },
+      "hourly_variables": [
+        "temperature_2m",
+        "relative_humidity_2m",
+        "dew_point_2m",
+        "wind_speed_10m",
+        "wind_direction_10m",
+        "surface_pressure",
+        "precipitation",
+        "cloud_cover",
+        "shortwave_radiation"
+      ],
+      "temporal_resolution": "hourly",
+      "license": "CC BY 4.0 (Copernicus CDS data)"
+    },
+    "legacy_kaggle_datasets": {
+      "status": "QUARANTINED \u2014 non-authoritative",
+      "files": [
+        "vaayu_ml/raw_kaggle/vaayu_kaggle_air_quality/INDIA_AQI_COMPLETE_20251126.csv",
+        "vaayu_ml/raw_kaggle/vaayu_kaggle_air_quality/aqi_india_38cols_knn_final.csv"
+      ],
+      "reason": "Forensic audit (D1\u2013D1.6) revealed unknown provenance, KNN-imputed PM2.5 values, non-null AOD proxy values inconsistent with satellite retrieval physics, and ambiguous station attribution. These datasets must NOT be used for model training, validation, or publication."
+    }
+  },
+  "output_files": {
+    "station_catalog.csv": {
+      "exists": true,
+      "size_bytes": 9674,
+      "mtime_utc": "2026-09-20T12:10:54.890340+00:00",
+      "sha256": "bd98465e3a0977e6f04d0f829e6289c619db16deb601fa7167628f28922b5024"
+    },
+    "authoritative_pm25_raw.csv": {
+      "exists": false,
+      "size_bytes": null,
+      "mtime_utc": null,
+      "sha256": null
+    },
+    "authoritative_meteorology.csv": {
+      "exists": false,
+      "size_bytes": null,
+      "mtime_utc": null,
+      "sha256": null
+    },
+    "authoritative_training_dataset.csv": {
+      "exists": false,
+      "size_bytes": null,
+      "mtime_utc": null,
+      "sha256": null
+    },
+    "city_coverage_report.json": {
+      "exists": false,
+      "size_bytes": null,
+      "mtime_utc": null,
+      "sha256": null
+    },
+    "data_quality_report.json": {
+      "exists": false,
+      "size_bytes": null,
+      "mtime_utc": null,
+      "sha256": null
+    },
+    "provenance_manifest.json": {
+      "exists": false,
+      "size_bytes": null,
+      "mtime_utc": null,
+      "sha256": null
+    }
+  },
+  "actual_output_files": {
+    "station_catalog.csv": {
+      "exists": true,
+      "size_bytes": 9674,
+      "mtime_utc": "2026-09-20T12:10:54.890340+00:00",
+      "sha256": "bd98465e3a0977e6f04d0f829e6289c619db16deb601fa7167628f28922b5024"
+    },
+    "authoritative_meteorology_hourly.csv": {
+      "exists": true,
+      "size_bytes": 42996077,
+      "mtime_utc": "2026-09-20T12:21:10.244302+00:00",
+      "sha256": "1bc3ece3fd80b26671da923927e840c5a42860f59b0f9e371e31962e76de8d60"
+    },
+    "D3_BLOCKER_REPORT.md": {
+      "exists": true,
+      "size_bytes": 12370,
+      "mtime_utc": "2026-09-20T19:18:15.080993+00:00",
+      "sha256": "46bee2fc600b7a692f7b1198e619ca13ed1b436333df970eb2f796665f61fd1f"
+    },
+    "D3_EVIDENCE_SUMMARY.md": {
+      "exists": true,
+      "size_bytes": 6667,
+      "mtime_utc": "2026-09-20T19:19:06.264353+00:00",
+      "sha256": "2f3cd8fef068d88c659184753de2ca57c6ca679b25ba10d29d271811a8bdf624"
+    },
+    "provenance_manifest.json": {
+      "exists": true,
+      "size_bytes": 7344,
+      "mtime_utc": "2026-09-20T19:19:24.447329+00:00",
+      "sha256": "23bed22ed2c1257f55c46a199d09d389daebc373e472ed2b339056f52754a6bc"
+    }
+  },
+  "d3_investigation_status": {
+    "pm25_acquisition": "BLOCKED",
+    "pm25_blocker_1": "All 56 location IDs in station_catalog.csv resolve to non-Indian stations in OpenAQ S3 archive",
+    "pm25_blocker_2": "OpenAQ S3 archive has no 2023-2024 data for any of 221 Indian government monitoring stations",
+    "meteorology_acquisition": "COMPLETE",
+    "meteorology_rows": 508776,
+    "meteorology_cities": 29,
+    "meteorology_null_values": 0,
+    "stations_scanned_in_s3": 221,
+    "stations_with_2023_data": 0,
+    "stations_with_2024_data": 0,
+    "investigation_date_utc": "2026-09-20"
+  }
+}

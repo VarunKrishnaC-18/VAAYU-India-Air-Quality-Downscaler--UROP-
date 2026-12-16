@@ -1,0 +1,289 @@
+{
+  "city_errors": {
+    "Agartala": {
+      "r2": 0.0563,
+      "rmse": 44.805,
+      "mae": 33.178,
+      "bias": 27.678,
+      "mean_true": 64.42,
+      "mean_pred": 92.1,
+      "n": 7628
+    },
+    "Ahmedabad": {
+      "r2": 0.3562,
+      "rmse": 22.181,
+      "mae": 14.283,
+      "bias": -3.547,
+      "mean_true": 54.88,
+      "mean_pred": 51.34,
+      "n": 8778
+    },
+    "Bengaluru": {
+      "r2": 0.2347,
+      "rmse": 15.155,
+      "mae": 9.221,
+      "bias": -1.743,
+      "mean_true": 32.75,
+      "mean_pred": 31.01,
+      "n": 8778
+    },
+    "Bhopal": {
+      "r2": 0.6109,
+      "rmse": 23.367,
+      "mae": 15.452,
+      "bias": 3.811,
+      "mean_true": 45.36,
+      "mean_pred": 49.17,
+      "n": 8761
+    },
+    "Bhubaneswar": {
+      "r2": 0.4357,
+      "rmse": 30.317,
+      "mae": 21.92,
+      "bias": 10.12,
+      "mean_true": 45.65,
+      "mean_pred": 55.77,
+      "n": 8698
+    },
+    "Chandigarh": {
+      "r2": 0.4953,
+      "rmse": 36.742,
+      "mae": 22.995,
+      "bias": -8.121,
+      "mean_true": 70.33,
+      "mean_pred": 62.21,
+      "n": 8766
+    },
+    "Chennai": {
+      "r2": 0.2302,
+      "rmse": 16.389,
+      "mae": 10.886,
+      "bias": 1.89,
+      "mean_true": 27.26,
+      "mean_pred": 29.15,
+      "n": 8778
+    },
+    "Dehradun": {
+      "r2": 0.2811,
+      "rmse": 32.313,
+      "mae": 20.422,
+      "bias": -11.285,
+      "mean_true": 47.02,
+      "mean_pred": 35.74,
+      "n": 8274
+    },
+    "Delhi": {
+      "r2": 0.5985,
+      "rmse": 57.089,
+      "mae": 34.107,
+      "bias": -5.181,
+      "mean_true": 104.48,
+      "mean_pred": 99.3,
+      "n": 8778
+    },
+    "Gurugram": {
+      "r2": 0.1818,
+      "rmse": 49.864,
+      "mae": 33.149,
+      "bias": -0.959,
+      "mean_true": 91.45,
+      "mean_pred": 90.5,
+      "n": 8763
+    },
+    "Guwahati": {
+      "r2": 0.3943,
+      "rmse": 36.057,
+      "mae": 22.837,
+      "bias": 1.912,
+      "mean_true": 56.77,
+      "mean_pred": 58.69,
+      "n": 8761
+    },
+    "Hyderabad": {
+      "r2": 0.119,
+      "rmse": 17.401,
+      "mae": 9.688,
+      "bias": 3.759,
+      "mean_true": 33.47,
+      "mean_pred": 37.23,
+      "n": 8778
+    },
+    "Jaipur": {
+      "r2": 0.5513,
+      "rmse": 26.09,
+      "mae": 16.474,
+      "bias": -0.295,
+      "mean_true": 56.23,
+      "mean_pred": 55.94,
+      "n": 8778
+    },
+    "Kolkata": {
+      "r2": 0.6858,
+      "rmse": 18.145,
+      "mae": 12.61,
+      "bias": 3.683,
+      "mean_true": 44.69,
+      "mean_pred": 48.38,
+      "n": 8778
+    },
+    "Lucknow": {
+      "r2": 0.5067,
+      "rmse": 25.639,
+      "mae": 17.583,
+      "bias": -0.223,
+      "mean_true": 58.67,
+      "mean_pred": 58.44,
+      "n": 8778
+    },
+    "Mumbai": {
+      "r2": -0.1573,
+      "rmse": 21.954,
+      "mae": 16.871,
+      "bias": 13.417,
+      "mean_true": 32.07,
+      "mean_pred": 45.49,
+      "n": 8778
+    },
+    "Patna": {
+      "r2": 0.2975,
+      "rmse": 37.983,
+      "mae": 26.273,
+      "bias": 10.722,
+      "mean_true": 76.99,
+      "mean_pred": 87.72,
+      "n": 8778
+    },
+    "Raipur": {
+      "r2": 0.216,
+      "rmse": 14.147,
+      "mae": 10.195,
+      "bias": 1.889,
+      "mean_true": 29.66,
+      "mean_pred": 31.55,
+      "n": 8760
+    },
+    "Thiruvananthapuram": {
+      "r2": -0.0656,
+      "rmse": 20.088,
+      "mae": 9.656,
+      "bias": -4.734,
+      "mean_true": 27.54,
+      "mean_pred": 22.8,
+      "n": 8775
+    },
+    "Visakhapatnam": {
+      "r2": 0.2885,
+      "rmse": 24.831,
+      "mae": 17.212,
+      "bias": 3.645,
+      "mean_true": 45.38,
+      "mean_pred": 49.02,
+      "n": 8380
+    }
+  },
+  "season_errors": {
+    "Winter": {
+      "r2": 0.4047,
+      "rmse": 39.585,
+      "mae": 27.182,
+      "bias": 7.949,
+      "mean_true": 77.55,
+      "mean_pred": 85.5,
+      "n": 43131
+    },
+    "Pre-monsoon": {
+      "r2": 0.4362,
+      "rmse": 24.635,
+      "mae": 16.366,
+      "bias": -0.881,
+      "mean_true": 49.13,
+      "mean_pred": 48.25,
+      "n": 43726
+    },
+    "Monsoon": {
+      "r2": 0.2549,
+      "rmse": 18.67,
+      "mae": 11.335,
+      "bias": 1.739,
+      "mean_true": 27.95,
+      "mean_pred": 29.69,
+      "n": 57562
+    },
+    "Post-monsoon": {
+      "r2": 0.4927,
+      "rmse": 41.369,
+      "mae": 23.947,
+      "bias": -0.871,
+      "mean_true": 67.35,
+      "mean_pred": 66.48,
+      "n": 28927
+    }
+  },
+  "range_errors": {
+    "Good (0-30)": {
+      "r2": -5.0254,
+      "rmse": 16.154,
+      "mae": 11.941,
+      "bias": 10.125,
+      "mean_true": 19.08,
+      "mean_pred": 29.21,
+      "n": 62791
+    },
+    "Satisfactory (30-60)": {
+      "r2": -4.2269,
+      "rmse": 19.235,
+      "mae": 13.312,
+      "bias": 4.468,
+      "mean_true": 42.99,
+      "mean_pred": 47.45,
+      "n": 61080
+    },
+    "Moderate (60-90)": {
+      "r2": -11.0984,
+      "rmse": 29.862,
+      "mae": 21.809,
+      "bias": 0.206,
+      "mean_true": 73.04,
+      "mean_pred": 73.24,
+      "n": 24350
+    },
+    "Poor (90-120)": {
+      "r2": -21.8856,
+      "rmse": 41.005,
+      "mae": 31.763,
+      "bias": -5.834,
+      "mean_true": 103.44,
+      "mean_pred": 97.61,
+      "n": 12374
+    },
+    "Very Poor (120-250)": {
+      "r2": -2.9273,
+      "rmse": 61.428,
+      "mae": 50.307,
+      "bias": -26.597,
+      "mean_true": 155.69,
+      "mean_pred": 129.09,
+      "n": 11718
+    },
+    "Severe (>250)": {
+      "r2": -3.1737,
+      "rmse": 191.727,
+      "mae": 151.718,
+      "bias": -145.814,
+      "mean_true": 332.24,
+      "mean_pred": 186.43,
+      "n": 1033
+    }
+  },
+  "extreme_event_analysis": {
+    "n_samples": 20153,
+    "pct_of_test_set": 11.63,
+    "mean_true": 147.69,
+    "mean_pred": 122.05,
+    "mean_bias": -25.64,
+    "rmse": 68.84,
+    "mae": 49.25,
+    "pct_underpredicted": 70.4,
+    "mean_underprediction_gap": 25.64
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "model": "LightGBM_D4.1-A",
+  "n_samples": 5000,
+  "feature_importance_ranking": [
+    {
+      "rank": 1,
+      "feature": "day_of_year_cos",
+      "mean_abs_shap": 10.7228
+    },
+    {
+      "rank": 2,
+      "feature": "latitude",
+      "mean_abs_shap": 8.2507
+    },
+    {
+      "rank": 3,
+      "feature": "surface_pressure_hpa",
+      "mean_abs_shap": 6.9424
+    },
+    {
+      "rank": 4,
+      "feature": "dew_point_c",
+      "mean_abs_shap": 6.2671
+    },
+    {
+      "rank": 5,
+      "feature": "longitude",
+      "mean_abs_shap": 4.954
+    },
+    {
+      "rank": 6,
+      "feature": "day_of_year",
+      "mean_abs_shap": 3.2431
+    },
+    {
+      "rank": 7,
+      "feature": "wind_speed_kmh",
+      "mean_abs_shap": 3.1852
+    },
+    {
+      "rank": 8,
+      "feature": "day_of_year_sin",
+      "mean_abs_shap": 1.9856
+    },
+    {
+      "rank": 9,
+      "feature": "cloud_cover_pct",
+      "mean_abs_shap": 1.9758
+    },
+    {
+      "rank": 10,
+      "feature": "hour",
+      "mean_abs_shap": 1.7788
+    },
+    {
+      "rank": 11,
+      "feature": "solar_radiation_wm2",
+      "mean_abs_shap": 1.7643
+    },
+    {
+      "rank": 12,
+      "feature": "temp_2m_c",
+      "mean_abs_shap": 1.6948
+    },
+    {
+      "rank": 13,
+      "feature": "hour_sin",
+      "mean_abs_shap": 1.4052
+    },
+    {
+      "rank": 14,
+      "feature": "dew_point_depression",
+      "mean_abs_shap": 1.3846
+    },
+    {
+      "rank": 15,
+      "feature": "precipitation_mm",
+      "mean_abs_shap": 0.9752
+    },
+    {
+      "rank": 16,
+      "feature": "humidity_pct",
+      "mean_abs_shap": 0.8189
+    },
+    {
+      "rank": 17,
+      "feature": "hour_cos",
+      "mean_abs_shap": 0.6355
+    },
+    {
+      "rank": 18,
+      "feature": "season",
+      "mean_abs_shap": 0.5465
+    },
+    {
+      "rank": 19,
+      "feature": "wind_dir_sin",
+      "mean_abs_shap": 0.4782
+    },
+    {
+      "rank": 20,
+      "feature": "month",
+      "mean_abs_shap": 0.4608
+    },
+    {
+      "rank": 21,
+      "feature": "wind_dir_cos",
+      "mean_abs_shap": 0.4068
+    },
+    {
+      "rank": 22,
+      "feature": "day_of_week",
+      "mean_abs_shap": 0.3983
+    },
+    {
+      "rank": 23,
+      "feature": "is_weekend",
+      "mean_abs_shap": 0.0249
+    }
+  ]
+}

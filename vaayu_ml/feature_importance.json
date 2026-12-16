@@ -1,114 +1,241 @@
-[
-  {
-    "feature": "lat",
-    "importance": 0.06108750402927399
-  },
-  {
-    "feature": "dist_igp",
-    "importance": 0.0607013925909996
-  },
-  {
-    "feature": "aod",
-    "importance": 0.056337159126996994
-  },
-  {
-    "feature": "lon",
-    "importance": 0.05561694875359535
-  },
-  {
-    "feature": "ventilation",
-    "importance": 0.052906010299921036
-  },
-  {
-    "feature": "precipitation",
-    "importance": 0.05191081017255783
-  },
-  {
-    "feature": "radiation",
-    "importance": 0.05160843953490257
-  },
-  {
-    "feature": "aod_humidity",
-    "importance": 0.05155535787343979
-  },
-  {
-    "feature": "wind_dir",
-    "importance": 0.04992889612913132
-  },
-  {
-    "feature": "cloud_cover",
-    "importance": 0.049927521497011185
-  },
-  {
-    "feature": "temp",
-    "importance": 0.049701105803251266
-  },
-  {
-    "feature": "doy_sin",
-    "importance": 0.04886987805366516
-  },
-  {
-    "feature": "aod_clear",
-    "importance": 0.048703305423259735
-  },
-  {
-    "feature": "day_of_year",
-    "importance": 0.04867047816514969
-  },
-  {
-    "feature": "pressure",
-    "importance": 0.04751788452267647
-  },
-  {
-    "feature": "zone_code",
-    "importance": 0.04625483229756355
-  },
-  {
-    "feature": "wind_speed",
-    "importance": 0.043769367039203644
-  },
-  {
-    "feature": "aod_wind_interact",
-    "importance": 0.04349545016884804
-  },
-  {
-    "feature": "humidity",
-    "importance": 0.04247796908020973
-  },
-  {
-    "feature": "dew_depression",
-    "importance": 0.03895966708660126
-  },
-  {
-    "feature": "visibility",
-    "importance": 0.0
-  },
-  {
-    "feature": "inversion_risk",
-    "importance": 0.0
-  },
-  {
-    "feature": "rain_washout",
-    "importance": 0.0
-  },
-  {
-    "feature": "month",
-    "importance": 0.0
-  },
-  {
-    "feature": "season",
-    "importance": 0.0
-  },
-  {
-    "feature": "month_sin",
-    "importance": 0.0
-  },
-  {
-    "feature": "month_cos",
-    "importance": 0.0
-  },
-  {
-    "feature": "doy_cos",
-    "importance": 0.0
+{
+  "model": "LightGBM (D4.2 Frozen)",
+  "model_version": "D4.2-LightGBM",
+  "n_features": 23,
+  "sample_size": 5000,
+  "causality_disclaimer": "SHAP values describe statistical model attribution and relative predictive contribution, not physical atmospheric causation.",
+  "features": [
+    {
+      "rank": 1,
+      "feature": "day_of_year_cos",
+      "mean_abs_shap": 10.7386,
+      "importance": 10.7386
+    },
+    {
+      "rank": 2,
+      "feature": "latitude",
+      "mean_abs_shap": 7.6184,
+      "importance": 7.6184
+    },
+    {
+      "rank": 3,
+      "feature": "surface_pressure_hpa",
+      "mean_abs_shap": 6.2665,
+      "importance": 6.2665
+    },
+    {
+      "rank": 4,
+      "feature": "dew_point_c",
+      "mean_abs_shap": 5.8234,
+      "importance": 5.8234
+    },
+    {
+      "rank": 5,
+      "feature": "longitude",
+      "mean_abs_shap": 5.4875,
+      "importance": 5.4875
+    },
+    {
+      "rank": 6,
+      "feature": "day_of_year",
+      "mean_abs_shap": 3.2002,
+      "importance": 3.2002
+    },
+    {
+      "rank": 7,
+      "feature": "wind_speed_kmh",
+      "mean_abs_shap": 2.9645,
+      "importance": 2.9645
+    },
+    {
+      "rank": 8,
+      "feature": "cloud_cover_pct",
+      "mean_abs_shap": 2.0973,
+      "importance": 2.0973
+    },
+    {
+      "rank": 9,
+      "feature": "day_of_year_sin",
+      "mean_abs_shap": 1.9535,
+      "importance": 1.9535
+    },
+    {
+      "rank": 10,
+      "feature": "hour",
+      "mean_abs_shap": 1.8415,
+      "importance": 1.8415
+    },
+    {
+      "rank": 11,
+      "feature": "solar_radiation_wm2",
+      "mean_abs_shap": 1.7483,
+      "importance": 1.7483
+    },
+    {
+      "rank": 12,
+      "feature": "dew_point_depression",
+      "mean_abs_shap": 1.5961,
+      "importance": 1.5961
+    },
+    {
+      "rank": 13,
+      "feature": "temp_2m_c",
+      "mean_abs_shap": 1.3542,
+      "importance": 1.3542
+    },
+    {
+      "rank": 14,
+      "feature": "hour_sin",
+      "mean_abs_shap": 1.2755,
+      "importance": 1.2755
+    },
+    {
+      "rank": 15,
+      "feature": "precipitation_mm",
+      "mean_abs_shap": 1.0438,
+      "importance": 1.0438
+    },
+    {
+      "rank": 16,
+      "feature": "humidity_pct",
+      "mean_abs_shap": 0.6298,
+      "importance": 0.6298
+    },
+    {
+      "rank": 17,
+      "feature": "hour_cos",
+      "mean_abs_shap": 0.6248,
+      "importance": 0.6248
+    },
+    {
+      "rank": 18,
+      "feature": "season",
+      "mean_abs_shap": 0.5786,
+      "importance": 0.5786
+    },
+    {
+      "rank": 19,
+      "feature": "wind_dir_sin",
+      "mean_abs_shap": 0.4875,
+      "importance": 0.4875
+    },
+    {
+      "rank": 20,
+      "feature": "day_of_week",
+      "mean_abs_shap": 0.4775,
+      "importance": 0.4775
+    },
+    {
+      "rank": 21,
+      "feature": "wind_dir_cos",
+      "mean_abs_shap": 0.465,
+      "importance": 0.465
+    },
+    {
+      "rank": 22,
+      "feature": "month",
+      "mean_abs_shap": 0.2937,
+      "importance": 0.2937
+    },
+    {
+      "rank": 23,
+      "feature": "is_weekend",
+      "mean_abs_shap": 0.026,
+      "importance": 0.026
+    }
+  ],
+  "feature_importance": {
+    "day_of_year_cos": {
+      "rank": 1,
+      "importance": 10.7386
+    },
+    "latitude": {
+      "rank": 2,
+      "importance": 7.6184
+    },
+    "surface_pressure_hpa": {
+      "rank": 3,
+      "importance": 6.2665
+    },
+    "dew_point_c": {
+      "rank": 4,
+      "importance": 5.8234
+    },
+    "longitude": {
+      "rank": 5,
+      "importance": 5.4875
+    },
+    "day_of_year": {
+      "rank": 6,
+      "importance": 3.2002
+    },
+    "wind_speed_kmh": {
+      "rank": 7,
+      "importance": 2.9645
+    },
+    "cloud_cover_pct": {
+      "rank": 8,
+      "importance": 2.0973
+    },
+    "day_of_year_sin": {
+      "rank": 9,
+      "importance": 1.9535
+    },
+    "hour": {
+      "rank": 10,
+      "importance": 1.8415
+    },
+    "solar_radiation_wm2": {
+      "rank": 11,
+      "importance": 1.7483
+    },
+    "dew_point_depression": {
+      "rank": 12,
+      "importance": 1.5961
+    },
+    "temp_2m_c": {
+      "rank": 13,
+      "importance": 1.3542
+    },
+    "hour_sin": {
+      "rank": 14,
+      "importance": 1.2755
+    },
+    "precipitation_mm": {
+      "rank": 15,
+      "importance": 1.0438
+    },
+    "humidity_pct": {
+      "rank": 16,
+      "importance": 0.6298
+    },
+    "hour_cos": {
+      "rank": 17,
+      "importance": 0.6248
+    },
+    "season": {
+      "rank": 18,
+      "importance": 0.5786
+    },
+    "wind_dir_sin": {
+      "rank": 19,
+      "importance": 0.4875
+    },
+    "day_of_week": {
+      "rank": 20,
+      "importance": 0.4775
+    },
+    "wind_dir_cos": {
+      "rank": 21,
+      "importance": 0.465
+    },
+    "month": {
+      "rank": 22,
+      "importance": 0.2937
+    },
+    "is_weekend": {
+      "rank": 23,
+      "importance": 0.026
+    }
   }
-]
+}

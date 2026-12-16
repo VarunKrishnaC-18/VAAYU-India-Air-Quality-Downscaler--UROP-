@@ -1,0 +1,542 @@
+[
+  {
+    "config_id": 21,
+    "params": {
+      "learning_rate": 0.08,
+      "num_leaves": 31,
+      "max_depth": 9,
+      "min_child_samples": 20,
+      "subsample": 0.9,
+      "colsample_bytree": 0.7,
+      "reg_alpha": 0.0,
+      "reg_lambda": 1.0,
+      "n_estimators": 800
+    },
+    "spatial_cv_r2": 0.486425,
+    "spatial_cv_rmse": 31.0863,
+    "spatial_cv_mae": 21.6937,
+    "median_best_iteration": 280
+  },
+  {
+    "config_id": 8,
+    "params": {
+      "learning_rate": 0.08,
+      "num_leaves": 31,
+      "max_depth": 9,
+      "min_child_samples": 30,
+      "subsample": 0.7,
+      "colsample_bytree": 0.7,
+      "reg_alpha": 0.1,
+      "reg_lambda": 1.0,
+      "n_estimators": 300
+    },
+    "spatial_cv_r2": 0.483278,
+    "spatial_cv_rmse": 31.1209,
+    "spatial_cv_mae": 21.7059,
+    "median_best_iteration": 144
+  },
+  {
+    "config_id": 29,
+    "params": {
+      "learning_rate": 0.08,
+      "num_leaves": 95,
+      "max_depth": 7,
+      "min_child_samples": 50,
+      "subsample": 0.9,
+      "colsample_bytree": 0.7,
+      "reg_alpha": 0.05,
+      "reg_lambda": 0.1,
+      "n_estimators": 300
+    },
+    "spatial_cv_r2": 0.483256,
+    "spatial_cv_rmse": 31.1426,
+    "spatial_cv_mae": 21.7069,
+    "median_best_iteration": 56
+  },
+  {
+    "config_id": 12,
+    "params": {
+      "learning_rate": 0.1,
+      "num_leaves": 63,
+      "max_depth": -1,
+      "min_child_samples": 30,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "reg_alpha": 1.0,
+      "reg_lambda": 1.0,
+      "n_estimators": 500
+    },
+    "spatial_cv_r2": 0.477776,
+    "spatial_cv_rmse": 31.4227,
+    "spatial_cv_mae": 21.9009,
+    "median_best_iteration": 92
+  },
+  {
+    "config_id": 11,
+    "params": {
+      "learning_rate": 0.1,
+      "num_leaves": 63,
+      "max_depth": 12,
+      "min_child_samples": 50,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "reg_alpha": 0.05,
+      "reg_lambda": 1.0,
+      "n_estimators": 500
+    },
+    "spatial_cv_r2": 0.476825,
+    "spatial_cv_rmse": 31.3823,
+    "spatial_cv_mae": 22.0536,
+    "median_best_iteration": 51
+  },
+  {
+    "config_id": 1,
+    "params": {
+      "learning_rate": 0.05,
+      "num_leaves": 63,
+      "max_depth": -1,
+      "min_child_samples": 20,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "reg_alpha": 0.1,
+      "reg_lambda": 1.0,
+      "n_estimators": 500
+    },
+    "spatial_cv_r2": 0.47506,
+    "spatial_cv_rmse": 31.4133,
+    "spatial_cv_mae": 21.9537,
+    "median_best_iteration": 111
+  },
+  {
+    "config_id": 9,
+    "params": {
+      "learning_rate": 0.1,
+      "num_leaves": 63,
+      "max_depth": 7,
+      "min_child_samples": 20,
+      "subsample": 0.7,
+      "colsample_bytree": 0.8,
+      "reg_alpha": 0.0,
+      "reg_lambda": 1.0,
+      "n_estimators": 800
+    },
+    "spatial_cv_r2": 0.473189,
+    "spatial_cv_rmse": 31.5097,
+    "spatial_cv_mae": 22.1308,
+    "median_best_iteration": 80
+  },
+  {
+    "config_id": 20,
+    "params": {
+      "learning_rate": 0.1,
+      "num_leaves": 31,
+      "max_depth": 9,
+      "min_child_samples": 50,
+      "subsample": 1.0,
+      "colsample_bytree": 0.8,
+      "reg_alpha": 0.1,
+      "reg_lambda": 5.0,
+      "n_estimators": 300
+    },
+    "spatial_cv_r2": 0.461097,
+    "spatial_cv_rmse": 31.8462,
+    "spatial_cv_mae": 22.1852,
+    "median_best_iteration": 128
+  },
+  {
+    "config_id": 28,
+    "params": {
+      "learning_rate": 0.03,
+      "num_leaves": 31,
+      "max_depth": -1,
+      "min_child_samples": 30,
+      "subsample": 0.8,
+      "colsample_bytree": 0.7,
+      "reg_alpha": 1.0,
+      "reg_lambda": 0.1,
+      "n_estimators": 300
+    },
+    "spatial_cv_r2": 0.458101,
+    "spatial_cv_rmse": 31.8415,
+    "spatial_cv_mae": 22.1281,
+    "median_best_iteration": 283
+  },
+  {
+    "config_id": 26,
+    "params": {
+      "learning_rate": 0.05,
+      "num_leaves": 31,
+      "max_depth": 7,
+      "min_child_samples": 10,
+      "subsample": 0.7,
+      "colsample_bytree": 0.8,
+      "reg_alpha": 1.0,
+      "reg_lambda": 10.0,
+      "n_estimators": 500
+    },
+    "spatial_cv_r2": 0.457599,
+    "spatial_cv_rmse": 31.9758,
+    "spatial_cv_mae": 22.3748,
+    "median_best_iteration": 249
+  },
+  {
+    "config_id": 4,
+    "params": {
+      "learning_rate": 0.05,
+      "num_leaves": 31,
+      "max_depth": 7,
+      "min_child_samples": 50,
+      "subsample": 1.0,
+      "colsample_bytree": 0.8,
+      "reg_alpha": 0.05,
+      "reg_lambda": 1.0,
+      "n_estimators": 300
+    },
+    "spatial_cv_r2": 0.448209,
+    "spatial_cv_rmse": 32.2126,
+    "spatial_cv_mae": 22.4696,
+    "median_best_iteration": 113
+  },
+  {
+    "config_id": 24,
+    "params": {
+      "learning_rate": 0.1,
+      "num_leaves": 127,
+      "max_depth": 7,
+      "min_child_samples": 10,
+      "subsample": 0.9,
+      "colsample_bytree": 0.9,
+      "reg_alpha": 0.0,
+      "reg_lambda": 5.0,
+      "n_estimators": 800
+    },
+    "spatial_cv_r2": 0.444113,
+    "spatial_cv_rmse": 32.1685,
+    "spatial_cv_mae": 22.5065,
+    "median_best_iteration": 61
+  },
+  {
+    "config_id": 25,
+    "params": {
+      "learning_rate": 0.03,
+      "num_leaves": 127,
+      "max_depth": -1,
+      "min_child_samples": 50,
+      "subsample": 0.9,
+      "colsample_bytree": 0.9,
+      "reg_alpha": 0.1,
+      "reg_lambda": 1.0,
+      "n_estimators": 500
+    },
+    "spatial_cv_r2": 0.443807,
+    "spatial_cv_rmse": 32.1301,
+    "spatial_cv_mae": 22.4327,
+    "median_best_iteration": 171
+  },
+  {
+    "config_id": 17,
+    "params": {
+      "learning_rate": 0.1,
+      "num_leaves": 127,
+      "max_depth": 12,
+      "min_child_samples": 30,
+      "subsample": 0.9,
+      "colsample_bytree": 0.9,
+      "reg_alpha": 0.0,
+      "reg_lambda": 10.0,
+      "n_estimators": 800
+    },
+    "spatial_cv_r2": 0.443509,
+    "spatial_cv_rmse": 32.1451,
+    "spatial_cv_mae": 22.5687,
+    "median_best_iteration": 74
+  },
+  {
+    "config_id": 30,
+    "params": {
+      "learning_rate": 0.08,
+      "num_leaves": 63,
+      "max_depth": 12,
+      "min_child_samples": 50,
+      "subsample": 0.9,
+      "colsample_bytree": 0.9,
+      "reg_alpha": 0.05,
+      "reg_lambda": 10.0,
+      "n_estimators": 300
+    },
+    "spatial_cv_r2": 0.441778,
+    "spatial_cv_rmse": 32.2551,
+    "spatial_cv_mae": 22.4886,
+    "median_best_iteration": 61
+  },
+  {
+    "config_id": 16,
+    "params": {
+      "learning_rate": 0.03,
+      "num_leaves": 95,
+      "max_depth": -1,
+      "min_child_samples": 10,
+      "subsample": 0.7,
+      "colsample_bytree": 0.9,
+      "reg_alpha": 0.0,
+      "reg_lambda": 10.0,
+      "n_estimators": 300
+    },
+    "spatial_cv_r2": 0.441501,
+    "spatial_cv_rmse": 32.2334,
+    "spatial_cv_mae": 22.4602,
+    "median_best_iteration": 148
+  },
+  {
+    "config_id": 13,
+    "params": {
+      "learning_rate": 0.05,
+      "num_leaves": 127,
+      "max_depth": 7,
+      "min_child_samples": 30,
+      "subsample": 1.0,
+      "colsample_bytree": 0.9,
+      "reg_alpha": 1.0,
+      "reg_lambda": 1.0,
+      "n_estimators": 800
+    },
+    "spatial_cv_r2": 0.441071,
+    "spatial_cv_rmse": 32.2286,
+    "spatial_cv_mae": 22.5314,
+    "median_best_iteration": 150
+  },
+  {
+    "config_id": 23,
+    "params": {
+      "learning_rate": 0.1,
+      "num_leaves": 31,
+      "max_depth": 9,
+      "min_child_samples": 30,
+      "subsample": 1.0,
+      "colsample_bytree": 0.9,
+      "reg_alpha": 0.0,
+      "reg_lambda": 10.0,
+      "n_estimators": 300
+    },
+    "spatial_cv_r2": 0.436177,
+    "spatial_cv_rmse": 32.4456,
+    "spatial_cv_mae": 22.6681,
+    "median_best_iteration": 100
+  },
+  {
+    "config_id": 22,
+    "params": {
+      "learning_rate": 0.08,
+      "num_leaves": 63,
+      "max_depth": 9,
+      "min_child_samples": 30,
+      "subsample": 0.7,
+      "colsample_bytree": 0.9,
+      "reg_alpha": 0.1,
+      "reg_lambda": 1.0,
+      "n_estimators": 500
+    },
+    "spatial_cv_r2": 0.435888,
+    "spatial_cv_rmse": 32.4864,
+    "spatial_cv_mae": 22.6066,
+    "median_best_iteration": 70
+  },
+  {
+    "config_id": 10,
+    "params": {
+      "learning_rate": 0.1,
+      "num_leaves": 95,
+      "max_depth": 12,
+      "min_child_samples": 10,
+      "subsample": 1.0,
+      "colsample_bytree": 0.9,
+      "reg_alpha": 0.1,
+      "reg_lambda": 1.0,
+      "n_estimators": 300
+    },
+    "spatial_cv_r2": 0.43576,
+    "spatial_cv_rmse": 32.4634,
+    "spatial_cv_mae": 22.67,
+    "median_best_iteration": 47
+  },
+  {
+    "config_id": 7,
+    "params": {
+      "learning_rate": 0.05,
+      "num_leaves": 95,
+      "max_depth": 7,
+      "min_child_samples": 30,
+      "subsample": 1.0,
+      "colsample_bytree": 0.9,
+      "reg_alpha": 1.0,
+      "reg_lambda": 10.0,
+      "n_estimators": 300
+    },
+    "spatial_cv_r2": 0.432373,
+    "spatial_cv_rmse": 32.519,
+    "spatial_cv_mae": 22.7438,
+    "median_best_iteration": 118
+  },
+  {
+    "config_id": 18,
+    "params": {
+      "learning_rate": 0.08,
+      "num_leaves": 31,
+      "max_depth": 9,
+      "min_child_samples": 10,
+      "subsample": 0.8,
+      "colsample_bytree": 0.9,
+      "reg_alpha": 0.05,
+      "reg_lambda": 0.1,
+      "n_estimators": 800
+    },
+    "spatial_cv_r2": 0.430945,
+    "spatial_cv_rmse": 32.5453,
+    "spatial_cv_mae": 22.75,
+    "median_best_iteration": 132
+  },
+  {
+    "config_id": 6,
+    "params": {
+      "learning_rate": 0.08,
+      "num_leaves": 95,
+      "max_depth": 7,
+      "min_child_samples": 50,
+      "subsample": 1.0,
+      "colsample_bytree": 1.0,
+      "reg_alpha": 1.0,
+      "reg_lambda": 5.0,
+      "n_estimators": 500
+    },
+    "spatial_cv_r2": 0.422333,
+    "spatial_cv_rmse": 32.6501,
+    "spatial_cv_mae": 22.7237,
+    "median_best_iteration": 92
+  },
+  {
+    "config_id": 5,
+    "params": {
+      "learning_rate": 0.03,
+      "num_leaves": 127,
+      "max_depth": 7,
+      "min_child_samples": 20,
+      "subsample": 0.7,
+      "colsample_bytree": 1.0,
+      "reg_alpha": 0.0,
+      "reg_lambda": 0.1,
+      "n_estimators": 800
+    },
+    "spatial_cv_r2": 0.417708,
+    "spatial_cv_rmse": 32.8018,
+    "spatial_cv_mae": 22.9003,
+    "median_best_iteration": 163
+  },
+  {
+    "config_id": 15,
+    "params": {
+      "learning_rate": 0.03,
+      "num_leaves": 127,
+      "max_depth": 7,
+      "min_child_samples": 10,
+      "subsample": 1.0,
+      "colsample_bytree": 1.0,
+      "reg_alpha": 1.0,
+      "reg_lambda": 0.1,
+      "n_estimators": 300
+    },
+    "spatial_cv_r2": 0.414992,
+    "spatial_cv_rmse": 32.9271,
+    "spatial_cv_mae": 22.8243,
+    "median_best_iteration": 157
+  },
+  {
+    "config_id": 3,
+    "params": {
+      "learning_rate": 0.05,
+      "num_leaves": 95,
+      "max_depth": 9,
+      "min_child_samples": 30,
+      "subsample": 0.9,
+      "colsample_bytree": 1.0,
+      "reg_alpha": 0.0,
+      "reg_lambda": 10.0,
+      "n_estimators": 800
+    },
+    "spatial_cv_r2": 0.414494,
+    "spatial_cv_rmse": 32.9062,
+    "spatial_cv_mae": 22.9285,
+    "median_best_iteration": 120
+  },
+  {
+    "config_id": 14,
+    "params": {
+      "learning_rate": 0.1,
+      "num_leaves": 31,
+      "max_depth": 7,
+      "min_child_samples": 50,
+      "subsample": 0.7,
+      "colsample_bytree": 1.0,
+      "reg_alpha": 0.0,
+      "reg_lambda": 1.0,
+      "n_estimators": 800
+    },
+    "spatial_cv_r2": 0.414398,
+    "spatial_cv_rmse": 33.0088,
+    "spatial_cv_mae": 23.0244,
+    "median_best_iteration": 49
+  },
+  {
+    "config_id": 2,
+    "params": {
+      "learning_rate": 0.08,
+      "num_leaves": 127,
+      "max_depth": -1,
+      "min_child_samples": 30,
+      "subsample": 0.9,
+      "colsample_bytree": 1.0,
+      "reg_alpha": 0.0,
+      "reg_lambda": 0.1,
+      "n_estimators": 800
+    },
+    "spatial_cv_r2": 0.412504,
+    "spatial_cv_rmse": 32.9573,
+    "spatial_cv_mae": 22.9909,
+    "median_best_iteration": 55
+  },
+  {
+    "config_id": 19,
+    "params": {
+      "learning_rate": 0.03,
+      "num_leaves": 127,
+      "max_depth": 12,
+      "min_child_samples": 20,
+      "subsample": 0.7,
+      "colsample_bytree": 1.0,
+      "reg_alpha": 0.1,
+      "reg_lambda": 5.0,
+      "n_estimators": 500
+    },
+    "spatial_cv_r2": 0.410399,
+    "spatial_cv_rmse": 33.0144,
+    "spatial_cv_mae": 23.0219,
+    "median_best_iteration": 234
+  },
+  {
+    "config_id": 27,
+    "params": {
+      "learning_rate": 0.05,
+      "num_leaves": 95,
+      "max_depth": 12,
+      "min_child_samples": 20,
+      "subsample": 0.9,
+      "colsample_bytree": 1.0,
+      "reg_alpha": 0.0,
+      "reg_lambda": 5.0,
+      "n_estimators": 500
+    },
+    "spatial_cv_r2": 0.404903,
+    "spatial_cv_rmse": 33.2051,
+    "spatial_cv_mae": 23.0633,
+    "median_best_iteration": 96
+  }
+]

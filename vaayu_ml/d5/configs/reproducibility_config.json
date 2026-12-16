@@ -1,0 +1,54 @@
+{
+  "schema_version": "D5.0",
+  "project": "VAAYU – AI-Powered High-Resolution PM2.5 Estimation and Air Quality Mapping Using Ensemble Machine Learning",
+  "experiment_stage": "D5",
+  "purpose": "Frozen-model spatial inference and scientific air-quality mapping. NO RETRAINING.",
+  "frozen_model": {
+    "path": "vaayu_ml/d4_2/models/final_model.pkl",
+    "algorithm": "LightGBM (LGBMRegressor)",
+    "sha256": "9fcfe538253eda41626a5153c5fdb84eaaef3e93520d045ea3ce59b08536d2cb",
+    "n_estimators": 162,
+    "feature_count": 23,
+    "features": [
+      "temp_2m_c", "humidity_pct", "dew_point_c", "wind_speed_kmh",
+      "surface_pressure_hpa", "precipitation_mm", "cloud_cover_pct",
+      "solar_radiation_wm2", "wind_dir_sin", "wind_dir_cos",
+      "dew_point_depression", "latitude", "longitude",
+      "hour", "day_of_week", "month", "day_of_year", "is_weekend", "season",
+      "hour_sin", "hour_cos", "day_of_year_sin", "day_of_year_cos"
+    ]
+  },
+  "authoritative_data": {
+    "path": "vaayu_ml/authoritative_data/vaayu_authoritative_joined_dataset.csv",
+    "sha256": "98fb8d606b7695c52e713c54493523182596bee81f1271ace1fc6389654281d1"
+  },
+  "inference": {
+    "synoptic_timestamp_utc": "2024-11-15T06:30:00Z",
+    "meteorological_source": "ECMWF ERA5 via Open-Meteo Archive API (https://archive-api.open-meteo.com/)",
+    "met_native_resolution_deg": 0.25,
+    "prediction_grid_resolution_deg": 0.5,
+    "india_land_mask": "Natural Earth 110m countries TopoJSON (public/vaayu_ml/india-countries-110m.json)",
+    "total_cells": 1095,
+    "idw_blending": false,
+    "synthetic_weather": false,
+    "post_processing_smoothing": false
+  },
+  "environment": {
+    "python_version": "3.14.2",
+    "platform": "macOS-15.5-arm64",
+    "packages": {
+      "lightgbm": "pinned to D4.2 training environment",
+      "pandas": "2.x",
+      "numpy": "2.x",
+      "joblib": "1.x",
+      "matplotlib": "3.10.8",
+      "scipy": "1.x"
+    }
+  },
+  "reproducibility": {
+    "model_hash_verified": true,
+    "data_hash_verified": true,
+    "no_random_seed_needed_for_inference": true,
+    "era5_cache_file": "vaayu_ml/d5/spatial_outputs/era5_grid_meteo_20241115_0630.csv"
+  }
+}

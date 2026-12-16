@@ -1,0 +1,33 @@
+name: vaayu-air-quality
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - numpy=1.24.3
+  - pandas=2.1.0
+  - scikit-learn=1.5.0
+  - scipy=1.11.4
+  - matplotlib=3.8.2
+  - seaborn=0.13.0
+  - pip
+  - pip:
+    - fastapi==0.115.0
+    - uvicorn[standard]==0.30.1
+    - pydantic==2.5.0
+    - pydantic-settings==2.1.0
+    - python-dotenv==1.0.0
+    - xgboost==2.1.0
+    - lightgbm==4.5.0
+    - shap==0.45.0
+    - joblib==1.3.2
+    - requests==2.31.0
+    - aiohttp==3.9.1
+    - httpx==0.25.1
+    - pytest==7.4.3
+    - pytest-cov==4.1.0
+    - pytest-asyncio==0.21.1
+    - black==23.12.0
+    - pylint==3.0.3
+    - mypy==1.7.1
+    - types-requests==2.31.0.10

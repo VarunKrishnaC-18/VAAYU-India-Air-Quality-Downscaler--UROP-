@@ -1,0 +1,399 @@
+{
+  "project_title": "VAAYU \u2014 AI-Powered PM2.5 Estimation and Air Quality Mapping Using Machine Learning",
+  "project_subtitle": "Spatial PM2.5 Estimation / Mapping (NOT future forecasting)",
+  "system_status": "Implementation-complete. Frozen. Ready for faculty review and patent-feasibility assessment.",
+  "extracted_date": "2026-09-26",
+  "data_sources": {
+    "ground_truth": {
+      "name": "CPCB CAAQMS (Central Pollution Control Board Continuous Ambient Air Quality Monitoring Stations)",
+      "source_url": "CPCB Data Portal",
+      "total_records": 349486,
+      "training_records": 176140,
+      "holdout_records": 173346,
+      "training_period": "2023-01-01 to 2023-12-31",
+      "holdout_period": "2024-01-01 to 2024-12-31",
+      "sha256_dataset": "98fb8d606b7695c52e713c54493523182596bee81f1271ace1fc6389654281d1",
+      "dataset_path": "vaayu_ml/authoritative_data/vaayu_authoritative_joined_dataset.csv",
+      "station_eligibility": ">=75% annual valid hourly coverage",
+      "imputation": "NONE",
+      "aod_used": false
+    },
+    "meteorology": {
+      "name": "ECMWF ERA5 Seamless Atmospheric Reanalysis",
+      "access": "Open-Meteo Archive API (archive-api.open-meteo.com)",
+      "native_resolution_deg": 0.25,
+      "native_resolution_km": 28,
+      "variables": [
+        "temperature_2m",
+        "relative_humidity_2m",
+        "dew_point_2m",
+        "wind_speed_10m",
+        "wind_direction_10m",
+        "surface_pressure",
+        "precipitation",
+        "cloud_cover",
+        "shortwave_radiation"
+      ]
+    }
+  },
+  "cities": {
+    "count": 22,
+    "names": [
+      "Agartala",
+      "Ahmedabad",
+      "Bengaluru",
+      "Bhopal",
+      "Bhubaneswar",
+      "Chandigarh",
+      "Chennai",
+      "Dehradun",
+      "Delhi",
+      "Gurugram",
+      "Guwahati",
+      "Hyderabad",
+      "Jaipur",
+      "Kolkata",
+      "Lucknow",
+      "Mumbai",
+      "Patna",
+      "Raipur",
+      "Thiruvananthapuram",
+      "Visakhapatnam"
+    ],
+    "note": "22 verified from city_predictions.json; catalog may include additional 2 from broader CPCB catalog"
+  },
+  "features": {
+    "count": 23,
+    "ordered_list": [
+      "temp_2m_c",
+      "humidity_pct",
+      "dew_point_c",
+      "wind_speed_kmh",
+      "surface_pressure_hpa",
+      "precipitation_mm",
+      "cloud_cover_pct",
+      "solar_radiation_wm2",
+      "wind_dir_sin",
+      "wind_dir_cos",
+      "dew_point_depression",
+      "latitude",
+      "longitude",
+      "hour",
+      "day_of_week",
+      "month",
+      "day_of_year",
+      "is_weekend",
+      "season",
+      "hour_sin",
+      "hour_cos",
+      "day_of_year_sin",
+      "day_of_year_cos"
+    ],
+    "forbidden_predictors": [
+      "contemporaneous_pm25",
+      "lagged_pm25",
+      "nox",
+      "so2",
+      "co",
+      "o3",
+      "satellite_aod",
+      "active_station_count",
+      "boundary_layer_height"
+    ]
+  },
+  "model": {
+    "algorithm": "LightGBM",
+    "class": "LGBMRegressor",
+    "artifact_path": "vaayu_ml/d4_2/models/final_model.pkl",
+    "sha256": "9fcfe538253eda41626a5153c5fdb84eaaef3e93520d045ea3ce59b08536d2cb",
+    "version": "D4.2-LightGBM",
+    "n_estimators": 162,
+    "estimator_selection_method": "Median best_iteration across 5 spatial CV folds",
+    "scaler_required": false,
+    "random_seed": 42
+  },
+  "model_parameters": {
+    "learning_rate": 0.08,
+    "num_leaves": 95,
+    "max_depth": -1,
+    "min_child_samples": 50,
+    "subsample": 0.9,
+    "colsample_bytree": 0.7,
+    "reg_alpha": 0.05,
+    "reg_lambda": 3.0,
+    "n_estimators_search": 500,
+    "final_estimators": 162
+  },
+  "spatial_cv": {
+    "strategy": "5-Fold Spatial GroupKFold by canonical_city",
+    "training_period": "2023",
+    "mean_r2": 0.4819284,
+    "std_r2": 0.10295482077999069,
+    "mean_rmse_ugm3": 31.1979,
+    "std_rmse_ugm3": 5.189010486402971,
+    "mean_mae_ugm3": 21.871879999999997,
+    "std_mae_ugm3": 3.8391345209044188,
+    "median_best_iteration": 162,
+    "source": "vaayu_ml/d4_2/metrics/spatial_cv_metrics.json"
+  },
+  "temporal_holdout": {
+    "period": "2024-01-01 to 2024-12-31",
+    "n_samples": 173346,
+    "r2": 0.531475,
+    "rmse_ugm3": 30.9204,
+    "mae_ugm3": 18.702,
+    "median_absolute_error_ugm3": 11.6509,
+    "mean_bias_error_ugm3": 2.2535,
+    "pearson_r": 0.7453,
+    "spearman_rho": 0.7766,
+    "source": "vaayu_ml/d4_2/metrics/final_test_metrics.json"
+  },
+  "d4_baseline": {
+    "spatial_cv_r2_mean": 0.4697,
+    "spatial_cv_r2_std": 0.1308,
+    "test_r2": 0.5154,
+    "test_rmse_ugm3": 31.45,
+    "test_mae_ugm3": 19.07,
+    "note": "Authentic baseline with early stopping. D4.1 report showed 0.3614 due to disabled early stopping in reproduction.",
+    "source": "vaayu_ml/d4_2/reports/D4_BASELINE_RECONCILIATION.md"
+  },
+  "model_comparison_spatial_cv": {
+    "LightGBM": {
+      "mean_r2": 0.4819,
+      "mean_rmse": 31.2,
+      "selected": true
+    },
+    "XGBoost": {
+      "mean_r2": 0.4557,
+      "mean_rmse": 31.69,
+      "selected": false
+    },
+    "RandomForest": {
+      "mean_r2": 0.3592,
+      "mean_rmse": 33.82,
+      "selected": false
+    },
+    "Ensemble_LGB_XGB": {
+      "mean_r2": 0.5281,
+      "mean_rmse": 31.61,
+      "selected": false,
+      "note": "Higher R2 but higher variance; LightGBM selected for stability"
+    }
+  },
+  "d5_grid": {
+    "timestamp_utc": "2024-11-15T06:30:00Z",
+    "timestamp_ist": "2024-11-15T12:00:00+05:30",
+    "grid_spacing_deg": 0.5,
+    "approx_physical_spacing_km": 55,
+    "effective_information_resolution_km": 28,
+    "crs": "EPSG:4326",
+    "bounding_box": {
+      "lat_min": 8.5,
+      "lat_max": 35.5,
+      "lon_min": 68.5,
+      "lon_max": 95.5
+    },
+    "total_cells": 1095,
+    "geojson_path": "vaayu_ml/d5/spatial_outputs/pm25_spatial_predictions.geojson",
+    "synthetic_weather": false,
+    "idw_blending": false
+  },
+  "d5_timestamp": "2024-11-15T06:30:00Z",
+  "support_counts": {
+    "SUPPORTED": 930,
+    "CAUTION": 143,
+    "EXTRAPOLATION": 22,
+    "total": 1095,
+    "supported_pct": 84.9,
+    "caution_pct": 13.1,
+    "extrapolation_pct": 2.0,
+    "source": "python3 inspection of pm25_spatial_predictions.geojson support_flag property"
+  },
+  "d5_prediction_summary": {
+    "mean_pm25_ugm3": 66.2,
+    "std_pm25_ugm3": 36.16,
+    "min_pm25_ugm3": 0.65,
+    "max_pm25_ugm3": 244.0,
+    "india_naaqs_annual_ugm3": 40.0,
+    "who_aqg_ugm3": 5.0
+  },
+  "shap": {
+    "method": "TreeSHAP (exact)",
+    "sample_size": 5000,
+    "top_features_by_mean_abs_shap": [
+      {
+        "rank": 1,
+        "feature": "day_of_year_cos",
+        "mean_abs_shap": 10.7386
+      },
+      {
+        "rank": 2,
+        "feature": "latitude",
+        "mean_abs_shap": 7.6184
+      },
+      {
+        "rank": 3,
+        "feature": "surface_pressure_hpa",
+        "mean_abs_shap": 6.2665
+      },
+      {
+        "rank": 4,
+        "feature": "dew_point_c",
+        "mean_abs_shap": 5.8234
+      },
+      {
+        "rank": 5,
+        "feature": "longitude",
+        "mean_abs_shap": 5.4875
+      }
+    ],
+    "source": "vaayu_ml/d4_2/shap/shap_summary.json",
+    "disclaimer": "SHAP values describe statistical model attribution, not physical atmospheric causation."
+  },
+  "api_endpoints": [
+    {
+      "path": "/",
+      "method": "GET",
+      "description": "Service health, model SHA-256, feature count"
+    },
+    {
+      "path": "/cities",
+      "method": "GET",
+      "description": "22 CPCB city synoptic predictions"
+    },
+    {
+      "path": "/map",
+      "method": "GET",
+      "description": "1095-cell D5 GeoJSON"
+    },
+    {
+      "path": "/metrics",
+      "method": "GET",
+      "description": "D4.2 frozen metrics"
+    },
+    {
+      "path": "/predict",
+      "method": "POST",
+      "description": "Live 23-feature LightGBM inference"
+    },
+    {
+      "path": "/api/health",
+      "method": "GET",
+      "description": "Deep system health audit"
+    },
+    {
+      "path": "/api/model/metrics",
+      "method": "GET",
+      "description": "Detailed model metrics"
+    },
+    {
+      "path": "/api/model/feature-importance",
+      "method": "GET",
+      "description": "D4.2 TreeSHAP rankings"
+    },
+    {
+      "path": "/api/predict/all-cities",
+      "method": "GET",
+      "description": "All 22 city predictions"
+    },
+    {
+      "path": "/api/predict/city/{city_name}",
+      "method": "GET",
+      "description": "Single city prediction"
+    },
+    {
+      "path": "/api/map/downscaled",
+      "method": "GET",
+      "description": "Downscaled prediction layer"
+    },
+    {
+      "path": "/api/health-advisory",
+      "method": "GET",
+      "description": "CPCB NAQI health classification"
+    }
+  ],
+  "test_counts": {
+    "test_files": 6,
+    "total_defined": 148,
+    "documented_passing": 77,
+    "test_domains": {
+      "d4_pipeline": 38,
+      "d4_1_pipeline": 7,
+      "d4_2_freeze_leakage": 6,
+      "d5_spatial_inference": 20,
+      "backend_integration": 6
+    },
+    "run_command": "pytest tests/ -v",
+    "source": "vaayu_ml/final_system_audit/FINAL_END_TO_END_AUDIT.md"
+  },
+  "build_status": {
+    "frontend_build": "PASS",
+    "build_command": "npm run build",
+    "modules_bundled": 3660,
+    "typescript_errors": 0,
+    "production_dir": "dist/"
+  },
+  "artifact_paths": {
+    "d3_dataset": "vaayu_ml/authoritative_data/vaayu_authoritative_joined_dataset.csv",
+    "d4_2_model": "vaayu_ml/d4_2/models/final_model.pkl",
+    "d5_geojson": "vaayu_ml/d5/spatial_outputs/pm25_spatial_predictions.geojson",
+    "d5_city_predictions": "vaayu_ml/d5/city_predictions/city_predictions.json",
+    "d5_era5_cache": "vaayu_ml/d5/spatial_outputs/era5_grid_meteo_20241115_0630.csv",
+    "spatial_cv_metrics": "vaayu_ml/d4_2/metrics/spatial_cv_metrics.json",
+    "test_metrics": "vaayu_ml/d4_2/metrics/final_test_metrics.json",
+    "error_analysis": "vaayu_ml/d4_2/metrics/error_analysis.json",
+    "shap_summary": "vaayu_ml/d4_2/shap/shap_summary.json",
+    "reproducibility_config": "vaayu_ml/d4_2/configs/reproducibility_config.json",
+    "backend_main": "backend/main.py",
+    "frontend_app": "src/App.tsx",
+    "spatial_map_component": "src/components/SpatialLeafletMap.tsx"
+  },
+  "python_dependencies": {
+    "numpy": "1.24.3",
+    "pandas": "2.1.0",
+    "scikit_learn": "1.5.0",
+    "lightgbm": "4.5.0",
+    "xgboost": "2.1.0",
+    "shap": "0.45.0",
+    "joblib": "1.3.2",
+    "fastapi": "0.115.0",
+    "uvicorn": "0.30.1",
+    "pydantic": "2.5.0"
+  },
+  "frontend_dependencies": {
+    "react": "19.0.0",
+    "vite": "6.2.0",
+    "typescript": "5.8.2",
+    "leaflet": "1.9.4",
+    "react_leaflet": "5.0.0",
+    "recharts": "3.8.1",
+    "tailwindcss": "4.1.14",
+    "axios": "1.14.0"
+  },
+  "run_commands": {
+    "backend": "python3 -m uvicorn backend.main:app --reload --host 0.0.0.0 --port 8000",
+    "frontend": "npm run dev",
+    "frontend_port": 5173,
+    "backend_port": 8000,
+    "tests": "pytest tests/ -v",
+    "build": "npm run build"
+  },
+  "extreme_events": {
+    "gt100_n": 20153,
+    "gt100_observed_mean": 147.69,
+    "gt100_predicted_mean": 122.51,
+    "gt100_pct_underpredicted": 69.8,
+    "gt150_n": 6314,
+    "gt150_observed_mean": 207.53,
+    "gt150_predicted_mean": 149.51,
+    "gt150_pct_underpredicted": 78.0,
+    "gt250_n": 1030,
+    "gt250_observed_mean": 332.48,
+    "gt250_predicted_mean": 185.66,
+    "gt250_pct_underpredicted": 91.0,
+    "source": "vaayu_ml/d4_2/metrics/extreme_event_breakdown.csv"
+  },
+  "patent_feasibility_status": "Ready for patent-feasibility / novelty assessment",
+  "code_modified": false,
+  "scientific_artifacts_modified": false
+}

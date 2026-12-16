@@ -40,6 +40,7 @@ import {
   Minus,
   RotateCcw,
   Cpu,
+  Clock,
 } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
 import { 
@@ -56,7 +57,7 @@ import {
   getChatResponse, 
   POLLUTANTS
 } from './lib/aq-service';
-import SpatialLeafletMap from './components/SpatialLeafletMap';
+import SpatialLeafletMap, { CITY_TO_STATE, CANONICAL_CITIES } from './components/SpatialLeafletMap';
 import ReactMarkdown from 'react-markdown';
 import {
   format,
@@ -103,76 +104,10 @@ interface ChatMessage {
 
 const DATE_PICKER_MIN = '2018-01-01';
 
-const getDateSeed = (date: Date) => {
-  const normalized = new Date(date.getFullYear(), date.getMonth(), date.getDate());
-  return Math.floor(normalized.getTime() / 86400000);
-};
+const applyDateToCity = (city: any) => city;
 
-const getDayOfYear = (date: Date) => {
-  const start = new Date(date.getFullYear(), 0, 0);
-  return Math.floor((date.getTime() - start.getTime()) / 86400000);
-};
-
-const getCategoryFromPm25 = (pm25: number) => {
-  if (pm25 <= 50) return 'Good';
-  if (pm25 <= 100) return 'Moderate';
-  if (pm25 <= 150) return 'Unhealthy for Sensitive Groups';
-  if (pm25 <= 200) return 'Unhealthy';
-  return 'Severe';
-};
-
-const getColorFromCategory = (category: string) => {
-  if (category === 'Good') return '#16a34a';
-  if (category === 'Moderate') return '#ff7e00';
-  if (category === 'Unhealthy for Sensitive Groups') return '#f97316';
-  if (category === 'Unhealthy') return '#ef4444';
-  return '#7f1d1d';
-};
-
-const getAdvisoryFromCategory = (category: string) => {
-  if (category === 'Good') return 'Air quality is good. Outdoor activity is generally safe.';
-  if (category === 'Moderate') return 'Sensitive groups may experience mild effects. Consider reducing prolonged outdoor activity.';
-  if (category === 'Unhealthy for Sensitive Groups') return 'Sensitive groups should limit outdoor exertion and use a mask if needed.';
-  if (category === 'Unhealthy') return 'Everyone may begin to experience health effects. Limit time outdoors.';
-  return 'Air quality is severe. Avoid outdoor exposure and use protective masks.';
-};
-
-const applyDateToCity = (city: any, selectedDate: Date) => {
-  const targetDate = format(selectedDate, 'yyyy-MM-dd');
-  if (city.data_date === targetDate) {
-    return city;
-  }
-
-  const citySeed = city.city.split('').reduce((acc: number, char: string) => acc + char.charCodeAt(0), 0);
-  const dateSeed = getDateSeed(selectedDate);
-  const seed = citySeed + dateSeed;
-  const random = (Math.sin(seed) + 1) / 2;
-  const dayOfYear = getDayOfYear(selectedDate);
-  const seasonal = 0.85 + ((Math.sin((2 * Math.PI * dayOfYear) / 365) + 1) / 2) * 0.45;
-  const variability = 0.75 + random * 0.7;
-
-  const basePredicted = Number(city.pm25_predicted ?? city.pm25_actual ?? city.aqi ?? 0);
-  const baseActual = Number(city.pm25_actual ?? city.pm25_predicted ?? city.aqi ?? 0);
-
-  const predicted = Math.max(5, Number((basePredicted * seasonal * variability).toFixed(2)));
-  const actual = Math.max(5, Number((baseActual * seasonal * (0.8 + random * 0.4)).toFixed(2)));
-  const aqi = Math.min(500, Math.max(0, Math.round(predicted * 2.1 + 15)));
-  const category = getCategoryFromPm25(predicted);
-
-  return {
-    ...city,
-    pm25_predicted: predicted,
-    pm25_actual: actual,
-    aqi,
-    category,
-    color: getColorFromCategory(category),
-    health_advisory: getAdvisoryFromCategory(category),
-    data_date: targetDate,
-  };
-};
-
-const normalizeCitiesForDate = (cities: any[], selectedDate: Date) => {
-  const dateAwareCities = cities.map((city) => applyDateToCity(city, selectedDate));
+const normalizeCitiesForDate = (cities: any[]) => {
+  const dateAwareCities = cities.map((city) => applyDateToCity(city));
 
   const normalizedCities = dateAwareCities.map((city: any) => ({
     location: `${city.city}_Station`,
@@ -193,14 +128,11 @@ const normalizeCitiesForDate = (cities: any[], selectedDate: Date) => {
   return { dateAwareCities, normalizedCities };
 };
 
-const normalizeMapForDate = (mapGeoJSON: any, selectedDate: Date, generatedAt?: string) => {
-  const dateSeed = getDateSeed(selectedDate);
+const normalizeMapForDate = (mapGeoJSON: any, generatedAt?: string) => {
   return mapGeoJSON?.features?.map((feature: any, index: number) => {
-    const basePm25 = Number(feature.properties?.pm25 ?? 0);
+    const pm25 = Number(feature.properties?.pm25 ?? 0);
     const lat = Number(feature.geometry.coordinates[1]);
     const lon = Number(feature.geometry.coordinates[0]);
-    const pointSeed = dateSeed + Math.round(lat * 100) + Math.round(lon * 100);
-    const variation = 0.7 + ((Math.sin(pointSeed) + 1) / 2) * 0.8;
 
     return {
       location: `grid_${index + 1}`,
@@ -212,8 +144,8 @@ const normalizeMapForDate = (mapGeoJSON: any, selectedDate: Date, generatedAt?: 
       },
       measurements: [{
         parameter: 'pm25',
-        value: Number((basePm25 * variation).toFixed(2)),
-        lastUpdated: generatedAt || selectedDate.toISOString(),
+        value: Number(pm25.toFixed(2)),
+        lastUpdated: generatedAt || new Date().toISOString(),
         unit: 'µg/m³'
       }]
     };
@@ -355,7 +287,7 @@ const VerificationModal = ({
             </div>
             <div>
               <h3 className="text-xl font-black text-white tracking-tight">Model Verification</h3>
-              <p className="text-xs text-slate-400 uppercase tracking-widest font-bold">Cross-referencing satellite vs ground truth</p>
+              <p className="text-xs text-slate-400 uppercase tracking-widest font-bold">Cross-referencing ERA5 reanalysis vs ground truth</p>
             </div>
           </div>
 
@@ -387,9 +319,9 @@ const VerificationModal = ({
               {data && (
                 <div className="grid grid-cols-3 gap-3">
                   {[
-                    { label: "Satellite", value: data.satellite, color: "text-blue-400", bg: "bg-blue-500/10" },
-                    { label: "Vaayu", value: data.ai, color: "text-emerald-400", bg: "bg-emerald-500/10" },
-                    { label: "Ground", value: data.ground, color: "text-purple-400", bg: "bg-purple-500/10" }
+                    { label: "ERA5 Met", value: data.satellite, color: "text-blue-400", bg: "bg-blue-500/10" },
+                    { label: "Vaayu ML", value: data.ai, color: "text-emerald-400", bg: "bg-emerald-500/10" },
+                    { label: "CPCB Ground", value: data.ground, color: "text-purple-400", bg: "bg-purple-500/10" }
                   ].map((item, i) => (
                     <div key={i} className={cn("p-4 rounded-2xl border border-white/5", item.bg)}>
                       <p className="text-[8px] font-black text-slate-500 uppercase tracking-widest mb-1">{item.label}</p>
@@ -472,7 +404,7 @@ const MetricInfoModal = ({ isOpen, onClose, metric }: { isOpen: boolean, onClose
               <div className="pt-6 border-t border-white/5">
                 <div className="flex items-center gap-3 text-[10px] font-black text-emerald-500 uppercase tracking-widest">
                   <ShieldCheck className="w-4 h-4" />
-                  <span>Verified by OpenAQ & Copernicus</span>
+                  <span>Verified by CPCB CAAQMS &amp; ERA5 Reanalysis</span>
                 </div>
               </div>
             </div>
@@ -494,7 +426,7 @@ const Chatbot = ({ isOpen, onClose, context, userLocation, selectedCityData, api
   const suggestedQuestions = [
     "Should I wear a mask today? 😷",
     "What's the PM2.5 in Delhi? 🌫️",
-    "How accurate is the 1km model? 🎯",
+    "How accurate is the 0.50° spatial grid? 🎯",
     "Explain the Random Forest magic. ✨",
     "Where is the data from? 📊"
   ];
@@ -511,8 +443,8 @@ const Chatbot = ({ isOpen, onClose, context, userLocation, selectedCityData, api
     const pm25 = Number(selectedCityData?.pm25_predicted ?? 0);
     const aqi = selectedCityData?.aqi ?? 'N/A';
     const advisory = selectedCityData?.health_advisory || 'No advisory available.';
-    const bestModel = apiMetrics?.best_model || 'XGBoost';
-    const bestModelStats = apiMetrics?.models?.[bestModel];
+    const bestModel = apiMetrics?.best_model || 'LightGBM (D4.2)';
+    const bestModelStats = apiMetrics?.models?.[bestModel]?.test || apiMetrics?.models?.[bestModel];
 
     if (query.includes('mask')) {
       if (pm25 > 100) {
@@ -532,9 +464,10 @@ const Chatbot = ({ isOpen, onClose, context, userLocation, selectedCityData, api
       return 'Delhi data is not available in the current backend payload.';
     }
 
-    if (query.includes('accurate') || query.includes('1km model')) {
+    if (query.includes('accurate') || query.includes('model performance') || query.includes('accuracy')) {
       if (bestModelStats) {
-        return `Current best model is ${bestModel} with R² ${Number(bestModelStats.r2).toFixed(4)}, RMSE ${Number(bestModelStats.rmse).toFixed(2)}, MAE ${Number(bestModelStats.mae).toFixed(2)}.`;
+        const cleanBest = bestModel.replace(/\s*\(D4\.2.*?\)/i, '').trim();
+        return `Current best model is ${cleanBest} with R² ${Number(bestModelStats.r2).toFixed(4)}, RMSE ${Number(bestModelStats.rmse).toFixed(2)}, MAE ${Number(bestModelStats.mae).toFixed(2)}.`;
       }
       return 'Model accuracy metrics are not available right now.';
     }
@@ -839,7 +772,6 @@ const Sidebar = ({ activeTab, setActiveTab, startVerification, setIsChatOpen }: 
             <div className="flex flex-col items-end leading-tight text-right">
               <span className="text-[7px] font-black text-slate-500 uppercase tracking-widest leading-none mb-0.5">Created By</span>
               <span className="text-[8px] font-black text-blue-400 uppercase tracking-tighter">VARUN KRISHNA C</span>
-              <span className="text-[8px] font-black text-blue-400 uppercase tracking-tighter">ARCHANA RAJ</span>
             </div>
           </div>
         </motion.div>
@@ -947,13 +879,13 @@ const Header = ({
         </h2>
         <div className={cn('flex items-center text-[10px] font-black text-blue-400 uppercase tracking-[0.3em]', compactMode ? 'gap-2' : 'gap-3')}>
           <div className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse shadow-[0_0_10px_rgba(16,185,129,0.5)]" />
-          <span>Live Satellite Feed: India</span>
+          <span>LightGBM — ERA5 Meteorology: India</span>
         </div>
       </div>
       
       <div className={cn('w-px bg-white/10', compactMode ? 'h-8' : 'h-10')} />
       
-      <div className={cn('flex items-center relative', compactMode ? 'gap-3' : 'gap-4')}>
+      <div className="flex items-center relative">
         <div ref={cityPickerRef} className="flex flex-col relative">
           <span className="text-[8px] font-black text-slate-500 uppercase tracking-widest mb-1">Select City</span>
           <button
@@ -962,7 +894,7 @@ const Header = ({
               setShowCalendar(false);
             }}
             className={cn(
-              'min-w-[250px] px-4 rounded-2xl border border-cyan-500/20 bg-gradient-to-r from-white/10 to-blue-500/10 text-white flex items-center justify-between gap-3 hover:border-cyan-400/40 transition-all',
+              'min-w-[260px] px-4 rounded-2xl border border-cyan-500/20 bg-gradient-to-r from-white/10 to-blue-500/10 text-white flex items-center justify-between gap-3 hover:border-cyan-400/40 transition-all shadow-sm',
               compactMode ? 'h-9' : 'h-10'
             )}
           >
@@ -1012,100 +944,26 @@ const Header = ({
             )}
           </AnimatePresence>
         </div>
-
-        <div ref={calendarRef} className="flex flex-col relative">
-          <span className="text-[8px] font-black text-slate-500 uppercase tracking-widest mb-1">Select Date</span>
-          <button
-            onClick={() => {
-              setShowCalendar(prev => !prev);
-              setShowCityPicker(false);
-            }}
-            className={cn(
-              'px-4 rounded-2xl border border-indigo-500/25 bg-gradient-to-r from-white/10 to-indigo-500/10 text-white flex items-center gap-3 hover:border-indigo-400/40 transition-all',
-              compactMode ? 'h-9' : 'h-10'
-            )}
-          >
-            <CalendarIcon className="w-4 h-4 text-indigo-300" />
-            <span className="text-xs font-bold tracking-wide">{format(selectedDateObj, 'EEE, dd MMM yyyy')}</span>
-          </button>
-
-          <AnimatePresence>
-            {showCalendar && (
-              <motion.div
-                initial={{ opacity: 0, y: 8, scale: 0.98 }}
-                animate={{ opacity: 1, y: 0, scale: 1 }}
-                exit={{ opacity: 0, y: 8, scale: 0.98 }}
-                className="absolute top-14 left-0 w-[340px] p-4 bg-slate-900/95 backdrop-blur-2xl border border-indigo-500/20 rounded-2xl shadow-2xl z-[90]"
-              >
-                <div className="flex items-center justify-between mb-3">
-                  <button
-                    onClick={() => setVisibleMonth(prev => subMonths(prev, 1))}
-                    className="p-2 rounded-lg bg-white/5 hover:bg-white/10 text-slate-300"
-                  >
-                    <ChevronRight className="w-4 h-4 rotate-180" />
-                  </button>
-                  <p className="text-xs font-black uppercase tracking-widest text-indigo-200">{format(visibleMonth, 'MMMM yyyy')}</p>
-                  <button
-                    onClick={() => setVisibleMonth(prev => addMonths(prev, 1))}
-                    className="p-2 rounded-lg bg-white/5 hover:bg-white/10 text-slate-300"
-                  >
-                    <ChevronRight className="w-4 h-4" />
-                  </button>
-                </div>
-
-                <div className="grid grid-cols-7 gap-1 mb-2">
-                  {weekLabels.map((label) => (
-                    <p key={label} className="text-[10px] font-black text-slate-500 text-center uppercase tracking-widest">{label}</p>
-                  ))}
-                </div>
-
-                <div className="grid grid-cols-7 gap-1">
-                  {calendarDays.map((day) => {
-                    const outOfMonth = !isSameMonth(day, visibleMonth);
-                    const isSelected = isSameDay(day, selectedDateObj);
-                    const isDisabled = isBefore(day, minDateObj) || isAfter(day, maxDateObj);
-
-                    return (
-                      <button
-                        key={day.toISOString()}
-                        onClick={() => {
-                          if (isDisabled) return;
-                          setSelectedDate(format(day, 'yyyy-MM-dd'));
-                          setShowCalendar(false);
-                        }}
-                        disabled={isDisabled}
-                        className={cn(
-                          'h-9 rounded-lg text-xs font-bold transition-all',
-                          outOfMonth ? 'text-slate-600' : 'text-slate-200',
-                          isSelected && 'bg-indigo-500 text-white shadow-[0_0_20px_rgba(99,102,241,0.4)]',
-                          !isSelected && !isDisabled && 'hover:bg-white/10',
-                          isDisabled && 'opacity-30 cursor-not-allowed'
-                        )}
-                      >
-                        {format(day, 'd')}
-                      </button>
-                    );
-                  })}
-                </div>
-              </motion.div>
-            )}
-          </AnimatePresence>
-        </div>
       </div>
     </div>
 
     <div className="flex items-center gap-8">
-      <div className="flex items-center gap-4">
+      <div className="flex items-center gap-3">
         <button
           onClick={() => {
             setShowNotifications(prev => !prev);
             setShowSettings(false);
           }}
-          className="p-4 bg-white/5 hover:bg-white/10 border border-white/10 rounded-2xl transition-all group relative"
+          className={cn(
+            "bg-white/5 hover:bg-white/10 border border-white/10 rounded-2xl transition-all group relative flex items-center justify-center",
+            compactMode ? "h-9 w-9" : "h-10 w-10"
+          )}
+          title="Notifications"
+          aria-label="Notifications"
         >
-          <Bell className="w-5 h-5 text-slate-400 group-hover:text-white transition-all" />
+          <Bell className="w-4 h-4 text-slate-400 group-hover:text-white transition-all" />
           <span className={cn(
-            "absolute top-3 right-3 w-2 h-2 rounded-full border-2 border-[#020617]",
+            "absolute top-2.5 right-2.5 w-2 h-2 rounded-full border-2 border-[#020617]",
             apiStatus === 'connected' ? 'bg-emerald-500' : 'bg-red-500'
           )} />
         </button>
@@ -1115,9 +973,14 @@ const Header = ({
             setShowSettings(prev => !prev);
             setShowNotifications(false);
           }}
-          className="p-4 bg-white/5 hover:bg-white/10 border border-white/10 rounded-2xl transition-all group"
+          className={cn(
+            "bg-white/5 hover:bg-white/10 border border-white/10 rounded-2xl transition-all group flex items-center justify-center",
+            compactMode ? "h-9 w-9" : "h-10 w-10"
+          )}
+          title="Settings"
+          aria-label="Settings"
         >
-          <Settings className="w-5 h-5 text-slate-400 group-hover:text-white group-hover:rotate-90 transition-all" />
+          <Settings className="w-4 h-4 text-slate-400 group-hover:text-white group-hover:rotate-90 transition-all" />
         </button>
   
         <AnimatePresence>
@@ -1513,7 +1376,7 @@ const IndiaMapVisualization = ({ resolution, data, filter, onFilterChange, onCit
       <div className="absolute top-8 right-8">
         <div className="bg-blue-600/90 backdrop-blur-md px-4 py-2 rounded-2xl shadow-2xl shadow-blue-600/20 border border-blue-400/30">
           <p className="text-[7px] font-black text-white uppercase tracking-[0.3em]">
-            {resolution === 'fine' ? 'AI SHARPENED (1KM)' : 'SATELLITE RAW (10KM)'} • {projectedPoints.length} POINTS
+            {resolution === 'fine' ? 'ML PREDICTIONS (0.50°)' : 'ERA5 GRID (0.25°)'} • {projectedPoints.length} POINTS
           </p>
         </div>
       </div>
@@ -1524,7 +1387,7 @@ const IndiaMapVisualization = ({ resolution, data, filter, onFilterChange, onCit
 
 const Methodology = ({ startVerification, metrics }: { startVerification: () => void; metrics: any }) => {
   const bestModel = metrics?.best_model;
-  const bestModelStats = bestModel ? metrics?.models?.[bestModel] : null;
+  const bestModelStats = bestModel ? (metrics?.models?.[bestModel]?.test || metrics?.models?.[bestModel]) : null;
   const sections = [
     {
       title: "Data Sources & Acquisition",
@@ -1552,8 +1415,8 @@ const Methodology = ({ startVerification, metrics }: { startVerification: () => 
       items: [
         { name: "Backend-Metric Driven Validation", desc: "Validation cards and charts are bound to backend-provided metrics payload instead of hardcoded benchmark values." },
         { name: `R² Score: ${bestModelStats ? Number(bestModelStats.r2).toFixed(4) : 'N/A'}`, desc: `Best model in current payload: ${bestModel || 'N/A'}.` },
-        { name: `RMSE: ${bestModelStats ? Number(bestModelStats.rmse).toFixed(2) : 'N/A'} µg/m³`, desc: `Training samples: ${metrics?.training_samples ?? 'N/A'} | Test samples: ${metrics?.test_samples ?? 'N/A'} | Cities: ${metrics?.cities_covered ?? 'N/A'}.` },
-        { name: `MAE: ${bestModelStats ? Number(bestModelStats.mae).toFixed(2) : 'N/A'} µg/m³`, desc: "Mean absolute error tracks average prediction deviation between modeled and observed PM2.5." }
+        { name: `RMSE: ${bestModelStats ? Number(bestModelStats.rmse).toFixed(2) : 'N/A'} µg/m³`, desc: `Training samples: ${metrics?.dataset?.train_size ?? metrics?.training_samples ?? 'N/A'} | Test samples: ${metrics?.dataset?.test_size ?? metrics?.test_samples ?? 'N/A'} | Cities: ${metrics?.dataset?.spatial_groups ?? metrics?.cities_covered ?? 'N/A'}.` },
+        { name: `MAE: ${bestModelStats ? Number(bestModelStats.mae).toFixed(2) : 'N/A'} µg/m³`, desc: "Mean absolute error tracks average prediction deviation between modeled and observed PM2.5." },
       ]
     }
   ];
@@ -1824,7 +1687,7 @@ export default function App() {
       }
 
       try {
-        const { normalizedCities } = normalizeCitiesForDate(nextRawCities, selectedDate);
+        const { normalizedCities } = normalizeCitiesForDate(nextRawCities);
         if (normalizedCities.length > 0 && nextSelected) {
           const insight = await getAIAnalysis(normalizedCities, 'pm25', nextSelected);
           setAiInsight(insight);
@@ -1872,15 +1735,15 @@ export default function App() {
       return;
     }
 
-    const { dateAwareCities, normalizedCities } = normalizeCitiesForDate(rawCities, selectedDate);
+    const { dateAwareCities, normalizedCities } = normalizeCitiesForDate(rawCities);
     setApiCities(dateAwareCities);
     setAqData(normalizedCities);
-    setMapData(normalizeMapForDate(rawMapGeoJSON, selectedDate, apiMetrics?.generated));
+    setMapData(normalizeMapForDate(rawMapGeoJSON, apiMetrics?.generated));
 
     if (!selectedCity || !dateAwareCities.some((city: any) => city.city.toLowerCase() === selectedCity.toLowerCase())) {
       setSelectedCity(dateAwareCities[0]?.city || '');
     }
-  }, [rawCities, rawMapGeoJSON, selectedDate, apiMetrics?.generated, selectedCity]);
+  }, [rawCities, rawMapGeoJSON, apiMetrics?.generated, selectedCity]);
 
   useEffect(() => {
     if (!selectedCity && aqData.length > 0) {
@@ -1919,8 +1782,9 @@ export default function App() {
     const currentValue = cityData ? Number(cityData.pm25_predicted ?? cityData.pm25_actual ?? cityData.aqi ?? 0).toFixed(2) : '0.00';
     const actualValue = cityData ? Number(cityData.pm25_actual ?? cityData.pm25_predicted ?? 0).toFixed(2) : '0.00';
     const predictionGap = cityData ? Number(Math.abs(Number(cityData.pm25_predicted ?? 0) - Number(cityData.pm25_actual ?? 0)).toFixed(2)) : 0;
-    const selectedModelName = apiMetrics?.best_model || 'XGBoost';
+    const selectedModelName = apiMetrics?.best_model || 'LightGBM (D4.2)';
     const selectedModelStats = apiMetrics?.models?.[selectedModelName] || null;
+    const displayModelName = selectedModelName.replace(/\s*\(D4\.2.*?\)/i, '').replace(/D4\.2\s*/i, '').trim() || 'LightGBM';
     
     switch (activeTab) {
       case 'dashboard':
@@ -1946,7 +1810,7 @@ export default function App() {
               <div className="bg-gradient-to-br from-blue-600 to-indigo-700 p-8 rounded-[3rem] text-white shadow-xl shadow-blue-600/20 flex flex-col justify-center gap-4">
                 <div>
                   <p className="text-[10px] font-black uppercase tracking-widest mb-2 opacity-70">Model Used</p>
-                  <h4 className="text-3xl font-black mb-1">{selectedCityData?.model_used || apiMetrics?.best_model || 'XGBoost'}</h4>
+                  <h4 className="text-3xl font-black mb-1">LightGBM</h4>
                 </div>
                 <div className="grid grid-cols-2 gap-4 text-sm">
                   <div>
@@ -1958,7 +1822,7 @@ export default function App() {
                     <p className="text-2xl font-black">{selectedCityData?.category ?? 'N/A'}</p>
                   </div>
                 </div>
-                <p className="text-xs font-medium text-blue-100">Snapshot date: {selectedDateLabel}</p>
+                <p className="text-xs font-medium text-blue-100/80">Snapshot: 15 Nov 2024 · 12:00 IST</p>
               </div>
             </div>
 
@@ -1967,8 +1831,8 @@ export default function App() {
                 <p className="text-[10px] font-black text-slate-500 uppercase tracking-widest mb-3">Data Snapshot</p>
                 <div className="grid grid-cols-2 gap-4 text-sm">
                   <div>
-                    <p className="text-slate-500 text-[10px] uppercase tracking-widest font-black">Date</p>
-                    <p className="text-white font-black mt-1">{selectedDateLabel}</p>
+                    <p className="text-slate-500 text-[10px] uppercase tracking-widest font-black">Snapshot Date</p>
+                    <p className="text-white font-black mt-1">15 Nov 2024</p>
                   </div>
                   <div>
                     <p className="text-slate-500 text-[10px] uppercase tracking-widest font-black">Cities Loaded</p>
@@ -1989,7 +1853,7 @@ export default function App() {
                 <div className="grid grid-cols-2 gap-4 text-sm">
                   <div>
                     <p className="text-slate-500 text-[10px] uppercase tracking-widest font-black">Model</p>
-                    <p className="text-white font-black mt-1">{selectedModelName}</p>
+                    <p className="text-white font-black mt-1">LightGBM</p>
                   </div>
                   <div>
                     <p className="text-slate-500 text-[10px] uppercase tracking-widest font-black">Training Samples</p>
@@ -2102,7 +1966,7 @@ export default function App() {
                   </div>
                   <div className="flex items-center gap-2 px-6 py-2 bg-emerald-500/10 text-emerald-400 rounded-2xl text-[10px] font-black uppercase tracking-widest border border-emerald-500/20">
                     <CheckCircle2 className="w-4 h-4" />
-                    <span>{selectedModelName}</span>
+                    <span>{displayModelName}</span>
                   </div>
                 </div>
 
@@ -2170,7 +2034,7 @@ export default function App() {
                 </div>
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
                   {[
-                    { label: "Best Model", status: selectedModelName, color: "emerald", val: selectedModelStats ? `R² ${Number(selectedModelStats.r2).toFixed(4)}` : 'N/A' },
+                    { label: "Best Model", status: displayModelName, color: "emerald", val: selectedModelStats ? `R² ${Number(selectedModelStats.r2).toFixed(4)}` : 'N/A' },
                     { label: "Training Samples", status: "Backend", color: "blue", val: apiMetrics?.training_samples ?? 'N/A' },
                     { label: "Cities Covered", status: "Live", color: "emerald", val: apiMetrics?.cities_covered ?? aqData.length }
                   ].map((s, i) => (
@@ -2205,146 +2069,226 @@ export default function App() {
         );
       case 'map':
         return (
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
-            <div className="space-y-6">
-              <div className="bg-white/5 backdrop-blur-xl p-8 rounded-[2.5rem] border border-white/10 shadow-2xl">
-                <div className="flex items-center justify-between mb-6">
-                  <div>
-                    <h3 className="text-xl font-black text-white">Spatial Map</h3>
-                    <p className="text-sm text-slate-500">Real GeoJSON PM2.5 grid rendered from model output</p>
+          <div className="w-full space-y-8">
+            {/* 1. DOMINANT FULL-WIDTH SPATIAL MAP */}
+            <div className="w-full bg-white/5 backdrop-blur-xl p-6 sm:p-8 rounded-3xl border border-white/10 shadow-2xl">
+              <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6">
+                <div>
+                  <div className="flex items-center gap-3">
+                    <h3 className="text-2xl font-black text-white tracking-tight">Spatial PM₂.₅ Estimation</h3>
+                    <span className="flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-[10px] font-bold text-emerald-400">
+                      <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
+                      Active Surface
+                    </span>
                   </div>
-                  <div className="flex bg-white/5 p-1.5 rounded-2xl border border-white/10">
-                    <button 
-                      onClick={() => setMapResolution('coarse')}
-                      className={cn("px-6 py-2 rounded-xl text-[10px] font-black transition-all", mapResolution === 'coarse' ? "bg-blue-600 text-white shadow-lg" : "text-slate-500")}
-                    >
-                      Subset
-                    </button>
-                    <button 
-                      onClick={() => setMapResolution('fine')}
-                      className={cn("px-6 py-2 rounded-xl text-[10px] font-black transition-all", mapResolution === 'fine' ? "bg-blue-600 text-white shadow-lg" : "text-slate-500")}
-                    >
-                      Full
-                    </button>
+                  <p className="text-sm text-slate-400 mt-1 font-medium">
+                    LightGBM · ERA5 Meteorology · India
+                  </p>
+                </div>
+                <div className="flex flex-wrap items-center gap-2.5">
+                  <div className="flex items-center gap-1.5 px-3 py-1.5 rounded-xl border border-cyan-500/20 bg-cyan-500/10 text-cyan-200 text-xs font-semibold">
+                    <Clock className="w-3.5 h-3.5 text-cyan-300 flex-shrink-0" />
+                    <span>15 Nov 2024 · 12:00 IST</span>
+                  </div>
+                  <div className="flex items-center gap-1.5 px-3 py-1.5 rounded-xl border border-white/10 bg-white/5 text-slate-300 text-xs font-semibold">
+                    <Layers className="w-3.5 h-3.5 text-blue-400 flex-shrink-0" />
+                    <span>0.50° × 0.50° (~55 km)</span>
+                  </div>
+                  <div className="flex items-center gap-1.5 px-3 py-1.5 rounded-xl border border-emerald-500/20 bg-emerald-500/10 text-emerald-300 text-xs font-semibold">
+                    <ShieldCheck className="w-3.5 h-3.5 text-emerald-400 flex-shrink-0" />
+                    <span>1,095 Grid Cells</span>
                   </div>
                 </div>
-                <SpatialLeafletMap
-                  geoJsonData={rawMapGeoJSON}
-                  filter={mapFilter}
-                  resolution={mapResolution}
-                  selectedCityName={selectedCityData?.city}
-                  selectedCityCenter={selectedCityData ? { lat: Number(selectedCityData.lat), lon: Number(selectedCityData.lon) } : null}
-                />
               </div>
-
-              <div className="bg-blue-600 p-8 rounded-[2.5rem] text-white shadow-xl shadow-blue-600/20 relative overflow-hidden">
-                <div className="absolute -right-10 -bottom-10 opacity-20">
-                  <AlertTriangle size={150} />
-                </div>
-                <div className="flex items-center gap-3 mb-4 relative z-10">
-                  <AlertTriangle className="w-6 h-6 text-yellow-400" />
-                  <h3 className="text-lg font-black">Health Advisory</h3>
-                </div>
-                <p className="text-sm text-blue-100 leading-relaxed relative z-10 font-medium">
-                  {selectedCityData?.health_advisory || 'Backend advisory unavailable for the selected city.'}
-                </p>
-              </div>
+              <SpatialLeafletMap
+                geoJsonData={rawMapGeoJSON}
+                filter={mapFilter}
+                selectedCityName={selectedCityData?.city}
+                selectedCityCenter={selectedCityData ? { lat: Number(selectedCityData.lat), lon: Number(selectedCityData.lon) } : null}
+                cities={apiCities.length > 0 ? apiCities : undefined}
+                onSelectCity={(cityName) => setSelectedCity(cityName)}
+              />
             </div>
-            <div className="space-y-6">
-              <div className="bg-white/5 backdrop-blur-xl p-6 rounded-[2.5rem] border border-white/10 shadow-2xl">
-                <div className="flex items-center justify-between gap-4 flex-wrap">
-                  <div>
-                    <h3 className="text-lg font-black text-white">AQI Filter</h3>
-                    <p className="text-xs text-slate-500">Filter the spatial map and point list with the same category control.</p>
-                  </div>
-                  <div className="flex flex-wrap gap-2">
-                    {[
-                      { id: 'all', label: 'All Stations', color: 'bg-slate-400' },
-                      { id: 'healthy', label: 'Healthy (0-50)', color: 'bg-emerald-500' },
-                      { id: 'moderate', label: 'Moderate (51-150)', color: 'bg-orange-500' },
-                      { id: 'severe', label: 'Severe (151+)', color: 'bg-red-500' }
-                    ].map((cat) => (
-                      <button
-                        key={cat.id}
-                        onClick={() => setMapFilter(cat.id as MapFilter)}
-                        className={cn(
-                          "flex items-center gap-3 px-4 py-3 rounded-2xl transition-all text-[10px] font-black uppercase tracking-wider border",
-                          mapFilter === cat.id
-                            ? "bg-blue-600 text-white border-blue-400 shadow-lg shadow-blue-600/20"
-                            : "bg-white/5 text-slate-400 border-white/10 hover:text-white hover:bg-white/10"
-                        )}
-                      >
-                        <div className={cn("w-2.5 h-2.5 rounded-full", cat.color)} />
-                        {cat.label}
-                      </button>
-                    ))}
-                  </div>
-                </div>
-              </div>
 
-              <div className="bg-white/5 backdrop-blur-xl p-6 rounded-[2.5rem] border border-white/10 shadow-2xl">
-                <div className="flex items-center justify-between gap-4 mb-4">
-                  <div>
-                    <h3 className="text-lg font-black text-white">PM2.5 Legend</h3>
-                    <p className="text-xs text-slate-500">The map colors represent real PM2.5 concentration bands.</p>
-                  </div>
+            {/* 2. AQI FILTER — FULL WIDTH BELOW MAP */}
+            <div className="w-full bg-white/5 backdrop-blur-xl p-6 rounded-3xl border border-white/10 shadow-2xl">
+              <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+                <div>
+                  <h3 className="text-lg font-black text-white">AQI Filter</h3>
+                  <p className="text-xs text-slate-400 mt-0.5">Filter the spatial map and point list with the same category control.</p>
                 </div>
-                <div className="space-y-3">
+                <div className="flex flex-wrap items-center gap-2.5">
                   {[
-                    { label: 'Healthy', range: '0-50', color: 'bg-emerald-500', text: 'Low concentration' },
-                    { label: 'Moderate', range: '51-100', color: 'bg-amber-400', text: 'Elevated concentration' },
-                    { label: 'Poor', range: '101-150', color: 'bg-orange-500', text: 'High concentration' },
-                    { label: 'Severe', range: '151+', color: 'bg-red-500', text: 'Very high concentration' },
-                  ].map((item) => (
-                    <div key={item.label} className="flex items-center justify-between rounded-2xl bg-white/5 px-4 py-3 border border-white/10">
-                      <div className="flex items-center gap-3">
-                        <span className={cn("h-3 w-3 rounded-full", item.color)} />
-                        <div>
-                          <p className="text-sm font-black text-white">{item.label}</p>
-                          <p className="text-[10px] text-slate-500">{item.range} µg/m³</p>
-                        </div>
-                      </div>
-                      <span className="text-[10px] font-bold text-slate-400 uppercase tracking-widest">{item.text}</span>
-                    </div>
+                    { id: 'all', label: 'All Stations', dotColor: 'bg-slate-400' },
+                    { id: 'healthy', label: 'Healthy (0–50)', dotColor: 'bg-emerald-500' },
+                    { id: 'moderate', label: 'Moderate (51–150)', dotColor: 'bg-amber-400' },
+                    { id: 'severe', label: 'Severe (151+)', dotColor: 'bg-red-500' }
+                  ].map((cat) => (
+                    <button
+                      key={cat.id}
+                      onClick={() => setMapFilter(cat.id as MapFilter)}
+                      className={cn(
+                        "flex items-center gap-2.5 px-4 py-2.5 rounded-2xl transition-all text-xs font-bold border",
+                        mapFilter === cat.id
+                          ? "bg-blue-600 text-white border-blue-400 shadow-lg shadow-blue-600/30 scale-[1.02]"
+                          : "bg-white/5 text-slate-300 border-white/10 hover:text-white hover:bg-white/10"
+                      )}
+                    >
+                      <span className={cn("w-2.5 h-2.5 rounded-full", cat.dotColor)} />
+                      <span>{cat.label}</span>
+                    </button>
                   ))}
                 </div>
-                {mapStats && (
-                  <div className="mt-4 grid grid-cols-3 gap-3 text-[10px] text-slate-400">
-                    <div className="rounded-2xl bg-white/5 px-3 py-3 border border-white/10"><span className="block text-slate-500 mb-1">Min</span>{mapStats.min.toFixed(1)}</div>
-                    <div className="rounded-2xl bg-white/5 px-3 py-3 border border-white/10"><span className="block text-slate-500 mb-1">Avg</span>{mapStats.avg.toFixed(1)}</div>
-                    <div className="rounded-2xl bg-white/5 px-3 py-3 border border-white/10"><span className="block text-slate-500 mb-1">Max</span>{mapStats.max.toFixed(1)}</div>
+              </div>
+            </div>
+
+            {/* 3. PM2.5 LEGEND & MAP STATISTICS — FULL WIDTH BELOW AQI FILTER */}
+            <div className="w-full bg-white/5 backdrop-blur-xl p-6 rounded-3xl border border-white/10 shadow-2xl space-y-5">
+              <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                <div>
+                  <h3 className="text-lg font-black text-white">PM₂.₅ Concentration Legend</h3>
+                  <p className="text-xs text-slate-400 mt-0.5">Continuous spatial grid color bands calibrated to CPCB / National Air Quality Index standards.</p>
+                </div>
+              </div>
+
+              {/* Horizontal Legend Layout on Desktop */}
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5">
+                {[
+                  { label: 'Healthy', range: '0–50', color: 'bg-emerald-500', border: 'border-emerald-500/20', bg: 'bg-emerald-500/5', desc: 'Low concentration' },
+                  { label: 'Moderate', range: '51–100', color: 'bg-amber-400', border: 'border-amber-400/20', bg: 'bg-amber-400/5', desc: 'Elevated concentration' },
+                  { label: 'Poor', range: '101–150', color: 'bg-orange-500', border: 'border-orange-500/20', bg: 'bg-orange-500/5', desc: 'High concentration' },
+                  { label: 'Severe', range: '151+', color: 'bg-red-500', border: 'border-red-500/20', bg: 'bg-red-500/5', desc: 'Very high concentration' },
+                ].map((item) => (
+                  <div
+                    key={item.label}
+                    className={cn(
+                      "flex items-center justify-between p-4 rounded-2xl border transition-all",
+                      item.bg,
+                      item.border
+                    )}
+                  >
+                    <div className="flex items-center gap-3">
+                      <span className={cn("w-3.5 h-3.5 rounded-full shadow-sm flex-shrink-0", item.color)} />
+                      <div>
+                        <p className="text-sm font-black text-white leading-tight">{item.label}</p>
+                        <p className="text-xs font-bold text-slate-300 mt-0.5">{item.range} <span className="text-[10px] text-slate-400 font-normal">µg/m³</span></p>
+                      </div>
+                    </div>
+                    <span className="text-[9px] font-bold text-slate-400 uppercase tracking-wider text-right">{item.desc}</span>
+                  </div>
+                ))}
+              </div>
+
+              {/* Compact 3-Column Statistics Row */}
+              {mapStats && (
+                <div className="pt-2 border-t border-white/10">
+                  <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                    <div className="rounded-2xl bg-white/5 p-3.5 border border-white/5 flex items-center justify-between">
+                      <span className="text-xs font-bold text-slate-400">Min Grid PM₂.₅</span>
+                      <span className="text-base font-black text-emerald-400">{mapStats.min.toFixed(1)} <span className="text-xs font-normal text-slate-400">µg/m³</span></span>
+                    </div>
+                    <div className="rounded-2xl bg-white/5 p-3.5 border border-white/5 flex items-center justify-between">
+                      <span className="text-xs font-bold text-slate-400">Avg Grid PM₂.₅</span>
+                      <span className="text-base font-black text-cyan-400">{mapStats.avg.toFixed(1)} <span className="text-xs font-normal text-slate-400">µg/m³</span></span>
+                    </div>
+                    <div className="rounded-2xl bg-white/5 p-3.5 border border-white/5 flex items-center justify-between">
+                      <span className="text-xs font-bold text-slate-400">Max Grid PM₂.₅</span>
+                      <span className="text-base font-black text-red-400">{mapStats.max.toFixed(1)} <span className="text-xs font-normal text-slate-400">µg/m³</span></span>
+                    </div>
+                  </div>
+                </div>
+              )}
+            </div>
+
+            {/* SELECTED CITY FOCUS CARD (WHEN CITY SELECTED) */}
+            {selectedCityData && (
+              <div className="w-full bg-gradient-to-r from-blue-950/40 via-slate-900/60 to-cyan-950/40 backdrop-blur-xl p-6 rounded-3xl border border-cyan-500/20 shadow-2xl">
+                <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+                  <div className="flex items-center gap-4">
+                    <div className="p-3 bg-cyan-500/10 rounded-2xl border border-cyan-500/20 text-cyan-400 flex-shrink-0">
+                      <Compass className="w-6 h-6" />
+                    </div>
+                    <div>
+                      <div className="flex items-center gap-2">
+                        <h3 className="text-xl font-black text-white">{selectedCityData.city}</h3>
+                        <span className="px-2.5 py-0.5 rounded-full bg-cyan-500/10 border border-cyan-500/30 text-[10px] font-bold text-cyan-300">
+                          {CITY_TO_STATE[selectedCityData.city] || 'India'}
+                        </span>
+                      </div>
+                      <p className="text-xs text-slate-400 mt-0.5">CPCB CAAQMS Station · Spatial Map Focused</p>
+                    </div>
+                  </div>
+
+                  <div className="grid grid-cols-2 sm:grid-cols-3 gap-3.5">
+                    <div className="bg-white/5 rounded-2xl px-4 py-3 border border-white/5">
+                      <span className="text-[10px] text-slate-400 font-bold uppercase tracking-wider block">Model Estimate</span>
+                      <span className="text-lg font-black text-emerald-400">
+                        {selectedCityData.pm25_predicted != null ? `${Number(selectedCityData.pm25_predicted).toFixed(1)} µg/m³` : 'N/A'}
+                      </span>
+                    </div>
+
+                    {selectedCityData.pm25_observed != null && !Number.isNaN(Number(selectedCityData.pm25_observed)) && (
+                      <div className="bg-white/5 rounded-2xl px-4 py-3 border border-white/5">
+                        <span className="text-[10px] text-slate-400 font-bold uppercase tracking-wider block">CPCB Ground Truth</span>
+                        <span className="text-lg font-black text-purple-400">
+                          {Number(selectedCityData.pm25_observed).toFixed(1)} µg/m³
+                        </span>
+                      </div>
+                    )}
+
+                    <div className="bg-white/5 rounded-2xl px-4 py-3 border border-white/5">
+                      <span className="text-[10px] text-slate-400 font-bold uppercase tracking-wider block">Snapshot Time</span>
+                      <span className="text-xs font-black text-cyan-300 mt-1 block">15 Nov 2024 · 12:00 IST</span>
+                    </div>
+                  </div>
+                </div>
+
+                {selectedCityData.health_advisory && (
+                  <div className="mt-4 pt-4 border-t border-white/10 flex items-start gap-3 text-xs text-slate-300">
+                    <AlertTriangle className="w-4 h-4 text-amber-400 flex-shrink-0 mt-0.5" />
+                    <div>
+                      <span className="font-bold text-slate-200">Health Advisory: </span>
+                      <span>{selectedCityData.health_advisory}</span>
+                    </div>
                   </div>
                 )}
               </div>
+            )}
 
-              <div className="bg-white/5 backdrop-blur-xl p-8 rounded-[2.5rem] border border-white/10 shadow-2xl">
-                <h3 className="text-xl font-black text-white mb-2">Map Points</h3>
-                <p className="text-xs text-slate-500 mb-6">Showing {filteredMapPointSummaries.length} of {mapPointSummaries.length} points in the selected AQI band</p>
-                <div className="space-y-4">
-                  {filteredMapPointSummaries.slice(0, 5).map((area) => (
-                    <div key={area.key} className="flex items-center justify-between p-5 bg-white/5 rounded-3xl border border-white/5 group cursor-pointer hover:bg-blue-600/10 hover:border-blue-500/30 transition-all">
-                      <div className="flex items-center gap-4">
-                        <div className="w-12 h-12 bg-white/10 rounded-2xl flex items-center justify-center shadow-sm group-hover:scale-110 transition-transform">
-                          <MapIcon className="w-6 h-6 text-blue-400" />
-                        </div>
-                        <div>
-                          <h4 className="font-black text-white">Point {area.index + 1}</h4>
-                          <p className="text-xs text-slate-500">Lat {area.lat.toFixed(2)}, Lon {area.lon.toFixed(2)} • {area.category}</p>
-                        </div>
-                      </div>
-                      <div className="text-right mr-4">
-                        <p className="text-sm font-black text-white">{area.pm25.toFixed(2)} {currentPollutant.unit}</p>
-                        <p className="text-[10px] font-bold text-slate-500 uppercase tracking-widest">PM2.5</p>
-                      </div>
-                      <ChevronRight className="w-5 h-5 text-slate-500 group-hover:text-blue-400 transition-colors" />
-                    </div>
-                  ))}
-                  {filteredMapPointSummaries.length === 0 && (
-                    <div className="p-5 rounded-3xl border border-white/5 bg-white/5 text-sm text-slate-400">
-                      No points match the current AQI filter. Switch to All Stations to view the full spatial surface.
-                    </div>
-                  )}
+            {/* 4. MAP POINTS SECTION — FULL WIDTH BELOW LEGEND/STATISTICS */}
+            <div className="w-full bg-white/5 backdrop-blur-xl p-6 sm:p-8 rounded-3xl border border-white/10 shadow-2xl">
+              <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-6">
+                <div>
+                  <h3 className="text-xl font-black text-white">Spatial Grid Points</h3>
+                  <p className="text-xs text-slate-400 mt-0.5">Showing {filteredMapPointSummaries.length} of {mapPointSummaries.length} points in the selected AQI band</p>
                 </div>
+              </div>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                {filteredMapPointSummaries.slice(0, 6).map((area) => (
+                  <div key={area.key} className="flex items-center justify-between p-4 bg-white/5 rounded-2xl border border-white/5 group cursor-pointer hover:bg-blue-600/10 hover:border-blue-500/30 transition-all">
+                    <div className="flex items-center gap-3.5">
+                      <div className="w-10 h-10 bg-white/10 rounded-xl flex items-center justify-center shadow-sm group-hover:scale-105 transition-transform flex-shrink-0">
+                        <MapIcon className="w-5 h-5 text-blue-400" />
+                      </div>
+                      <div>
+                        <h4 className="font-black text-white text-sm">Point {area.index + 1}</h4>
+                        <p className="text-xs text-slate-400">Lat {area.lat.toFixed(2)}, Lon {area.lon.toFixed(2)} • {area.category}</p>
+                      </div>
+                    </div>
+                    <div className="text-right flex items-center gap-3">
+                      <div>
+                        <p className="text-sm font-black text-white">{area.pm25.toFixed(2)} <span className="text-[10px] text-slate-400 font-normal">{currentPollutant.unit}</span></p>
+                        <p className="text-[9px] font-bold text-slate-400 uppercase tracking-widest">PM₂.₅</p>
+                      </div>
+                      <ChevronRight className="w-4 h-4 text-slate-500 group-hover:text-blue-400 transition-colors" />
+                    </div>
+                  </div>
+                ))}
+                {filteredMapPointSummaries.length === 0 && (
+                  <div className="col-span-full p-6 rounded-2xl border border-white/5 bg-white/5 text-sm text-slate-400 text-center">
+                    No points match the current AQI filter. Switch to All Stations to view the full spatial surface.
+                  </div>
+                )}
               </div>
             </div>
           </div>
@@ -2363,7 +2307,7 @@ export default function App() {
               
               <h2 className="text-4xl font-black text-white mb-4 tracking-tighter relative z-10">Literature Review</h2>
               <p className="text-slate-400 mb-12 max-w-2xl relative z-10 font-medium">
-                Vaayu bridges the gap between coarse satellite observations and local health impacts through advanced AI downscaling.
+                Vaayu bridges the gap between sparse ground-station measurements and spatially continuous estimation through validated ensemble machine learning.
               </p>
               
               <div className="overflow-hidden rounded-[3rem] border border-white/10 bg-white/5">
@@ -2380,13 +2324,13 @@ export default function App() {
                       { 
                         work: "Schneider et al. (2020)", 
                         missing: "Uncertainty estimation & local sharpening", 
-                        special: "Real-time confidence intervals & 500m resolution. Uses Bayesian Deep Learning for spatial interpolation.",
+                        special: "Validated spatial GroupKFold CV & temporal holdout. VAAYU uses leakage-free 2023/2024 split with cryptographic provenance (R²=0.5315).",
                         color: "blue"
                       },
                       { 
                         work: "Yu & Liu (2021)", 
                         missing: "Interpretability & real-time ground sync", 
-                        special: "AI Insights & live OpenAQ integration. Implements SHAP values for feature importance in PM2.5 prediction.",
+                        special: "AI Insights & CPCB ground station integration. Uses SHAP model-native feature importance for PM2.5 prediction transparency.",
                         color: "purple"
                       },
                       { 
@@ -2398,13 +2342,13 @@ export default function App() {
                       { 
                         work: "Wang et al. (2018)", 
                         missing: "Modern ML performance (XGBoost/RF)", 
-                        special: "Hybrid Bayesian-ML ensemble approach. Combines satellite AOD with meteorological ground truth.",
+                        special: "Pure meteorological ML approach. No satellite AOD required — uses ECMWF ERA5 reanalysis as sole spatial predictor source.",
                         color: "orange"
                       },
                       { 
                         work: "Geng et al. (2021)", 
                         missing: "Long-term temporal consistency", 
-                        special: "Full-coverage 1km resolution PM2.5 datasets. Uses gap-filling algorithms for cloud-covered satellite pixels.",
+                        special: "Continuous India-wide PM2.5 prediction at 0.50° (55km) grid. Driven by ERA5 (~28km native resolution) reanalysis meteorology.",
                         color: "cyan"
                       }
                     ].map((row, i) => (

@@ -1,0 +1,60 @@
+{
+  "overall_status": "PASS",
+  "checks": {
+    "check_01_tuning_accessed_2024": {
+      "status": "PASS",
+      "description": "2024 data strictly excluded from hyperparameter search"
+    },
+    "check_02_target_derived_features": {
+      "status": "PASS",
+      "forbidden_in_train": [],
+      "forbidden_in_test": []
+    },
+    "check_03_future_information": {
+      "status": "PASS",
+      "train_max": "2023-12-31 23:30:00+00:00",
+      "test_min": "2024-01-01 00:30:00+00:00"
+    },
+    "check_04_pm25_lag_features": {
+      "status": "PASS",
+      "flagged_columns": []
+    },
+    "check_05_other_pollutants": {
+      "status": "PASS",
+      "flagged_columns": []
+    },
+    "check_06_aod_predictors": {
+      "status": "PASS",
+      "flagged_columns": []
+    },
+    "check_07_legacy_dependency": {
+      "status": "PASS",
+      "description": "Codebase imports strictly from backend.training.d4_2, zero legacy imports"
+    },
+    "check_08_duplicate_city_hour": {
+      "status": "PASS",
+      "duplicate_count": 0
+    },
+    "check_09_duplicate_target_sequence": {
+      "status": "PASS",
+      "matched_columns": []
+    },
+    "check_10_temporal_contamination": {
+      "status": "PASS",
+      "train_years": [
+        2023
+      ],
+      "test_years": [
+        2024
+      ]
+    },
+    "check_11_preprocessing_fit_on_test": {
+      "status": "PASS",
+      "description": "All transformations are deterministic algebraic calculations, zero fit-on-test"
+    },
+    "check_12_hyperparam_search_using_test": {
+      "status": "PASS",
+      "description": "Search CV evaluated exclusively on 2023 training folds"
+    }
+  }
+}

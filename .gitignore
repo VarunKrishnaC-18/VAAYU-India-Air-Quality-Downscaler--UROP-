@@ -1,8 +1,99 @@
+# ── Build artifacts ──────────────────────────────────────────────
 node_modules/
 build/
 dist/
 coverage/
-.DS_Store
-*.log
-.env*
+
+# ── Python ───────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyc
+.pytest_cache/
+.mypy_cache/
+*.egg-info/
+.eggs/
+
+# ── Virtual environments ──────────────────────────────────────────
+.venv/
+venv/
+env/
+
+# ── Secrets and environment files ────────────────────────────────
+.env
+.env.local
+.env.production
+.env.staging
 !.env.example
+
+# ── OS artifacts ─────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── Logs ─────────────────────────────────────────────────────────
+*.log
+
+# ── Large raw data files (never commit) ──────────────────────────
+# Raw CPCB station CSVs (~364 MB)
+vaayu_ml/authoritative_data/cpcb_raw/
+
+# Raw Kaggle dataset (~519 MB)
+vaayu_ml/raw_kaggle/
+
+# Large station-level intermediate CSVs
+vaayu_ml/authoritative_data/cpcb_pm25_station_hourly.csv
+vaayu_ml/authoritative_data/authoritative_meteorology_hourly.csv
+
+# Raw ERA5 meteorology JSON files per city (~72 MB)
+vaayu_ml/authoritative_data/raw_meteorology/
+
+# Raw OpenAQ data
+vaayu_ml/authoritative_data/raw_openaq/
+
+# SHAP numpy arrays (large binary)
+vaayu_ml/d4/shap/shap_values.npy
+vaayu_ml/d4_1/shap/shap_values.npy
+vaayu_ml/d4_2/shap/shap_values.npy
+
+# Large training datasets (~21-45 MB)
+vaayu_ml/training_data.csv
+vaayu_ml/authoritative_data/vaayu_authoritative_joined_dataset.csv
+vaayu_ml/authoritative_data/cpcb_pm25_city_hourly.csv
+
+# D4.1 boundary layer height data
+vaayu_ml/d4_1/data/blh_openmeteo_era5.csv
+
+# Legacy/superseded model artifacts (large PKL files)
+vaayu_ml/model_lgb.pkl
+vaayu_ml/model_xgboost.pkl
+vaayu_ml/model_rf.pkl
+vaayu_ml/model_best.pkl
+vaayu_ml/model_best_advanced.pkl
+vaayu_ml/lightgbm_advanced.pkl
+vaayu_ml/xgboost_advanced.pkl
+vaayu_ml/scaler.pkl
+vaayu_ml/scaler_advanced.pkl
+vaayu_ml/d4/models/final_model.pkl
+vaayu_ml/d4/models/lightgbm_model.pkl
+vaayu_ml/d4/models/xgboost_model.pkl
+vaayu_ml/d4_1/models/final_model_d4_1.pkl
+
+# Legacy datasets in root legacy/ folder (too large or superseded)
+legacy/datasets/
+legacy/models/
+legacy/scalers/
+legacy/spatial_outputs/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Temporary and scratch files
+scratch_eval.js
+cpcb_main.js
+test_cpcb_api.py
+station_availability.json
+cpcb_all_stations_master.json
+cpcb_matched_catalog.json
+metadata.json
+
+# Legacy pipeline raw data (Kaggle-based)
+backend/training/raw_data/raw_data.csv

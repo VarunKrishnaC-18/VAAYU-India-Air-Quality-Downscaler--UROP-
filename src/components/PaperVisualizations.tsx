@@ -1,19 +1,14 @@
 import React, { useState, useEffect } from 'react';
 import {
   BarChart, Bar, LineChart, Line, ScatterChart, Scatter, XAxis, YAxis,
-  CartesianGrid, Tooltip, Legend, ResponsiveContainer, Cell, ComposedChart
+  CartesianGrid, Tooltip, Legend, ResponsiveContainer, Cell, ComposedChart, ReferenceLine
 } from 'recharts';
 import { fetchStaticJson } from '../lib/api-client';
 
 interface ModelMetrics {
-  generated: string;
   best_model: string;
-  models: Record<string, { r2: number; rmse: number; mae: number }>;
-  training_samples: number;
-  test_samples: number;
-  features_count: number;
-  target: string;
-  cities_covered: number;
+  models: Record<string, { train: { r2: number; rmse: number; mae: number }; test: { r2: number; rmse: number; mae: number } }>;
+  dataset: { train_size: number; test_size: number; n_features: number };
 }
 
 interface FeatureImportance {
@@ -23,18 +18,13 @@ interface FeatureImportance {
 
 interface CityPrediction {
   city: string;
-  state: string;
   lat: number;
   lon: number;
-  zone: string;
   pm25_predicted: number;
-  pm25_actual: number;
+  pm25_actual?: number;
   aqi: number;
   category: string;
-  color: string;
-  health_advisory: string;
-  data_date: string;
-  model_used: string;
+  date: string;
 }
 
 interface SpatialPoint {
@@ -75,7 +65,13 @@ export const PaperVisualizations: React.FC = () => {
         }
 
         setModelMetrics(metricsData);
-        setFeatures(Array.isArray(featureData) ? featureData.filter((f: FeatureImportance) => f.importance > 0).slice(0, 15) : []);
+        const featureRows = Array.isArray(featureData)
+          ? featureData
+          : Object.entries(featureData.feature_importance ?? {}).map(([feature, value]: [string, any]) => ({
+              feature,
+              importance: value.importance,
+            }));
+        setFeatures(featureRows.filter((f: FeatureImportance) => f.importance > 0).slice(0, 15));
         setCities(Array.isArray(citiesData) ? citiesData : []);
         
         if (spatialMapData && spatialMapData.features && Array.isArray(spatialMapData.features)) {
@@ -116,27 +112,27 @@ export const PaperVisualizations: React.FC = () => {
     ? [
         {
           metric: 'R² Score',
-          XGBoost: Math.max(-0.0045, 0),
-          RandomForest: Math.max(-0.1261, 0),
-          LightGBM: Math.max(-0.0185, 0),
+          XGBoost: modelMetrics.models.XGBoost.test.r2,
+          RandomForest: modelMetrics.models.RandomForest.test.r2,
+          LightGBM: modelMetrics.models.LightGBM.test.r2,
         },
         {
           metric: 'RMSE',
-          XGBoost: modelMetrics.models.XGBoost.rmse,
-          RandomForest: modelMetrics.models.RandomForest.rmse,
-          LightGBM: modelMetrics.models.LightGBM.rmse,
+          XGBoost: modelMetrics.models.XGBoost.test.rmse,
+          RandomForest: modelMetrics.models.RandomForest.test.rmse,
+          LightGBM: modelMetrics.models.LightGBM.test.rmse,
         },
         {
           metric: 'MAE',
-          XGBoost: modelMetrics.models.XGBoost.mae,
-          RandomForest: modelMetrics.models.RandomForest.mae,
-          LightGBM: modelMetrics.models.LightGBM.mae,
+          XGBoost: modelMetrics.models.XGBoost.test.mae,
+          RandomForest: modelMetrics.models.RandomForest.test.mae,
+          LightGBM: modelMetrics.models.LightGBM.test.mae,
         },
       ]
     : [];
 
   // Prepare data for Predicted vs Actual
-  const predictedVsActualData = cities.map((city) => ({
+  const predictedVsActualData = cities.filter((city) => Number.isFinite(city.pm25_actual)).map((city) => ({
     city: city.city,
     predicted: city.pm25_predicted,
     actual: city.pm25_actual,
@@ -156,7 +152,10 @@ export const PaperVisualizations: React.FC = () => {
   }));
 
   // Prepare data for Spatial Distribution
-  const spatialDistributionData = spatialData.slice(0, 50).map((point, idx) => ({
+  const spatialSampleStride = Math.max(1, Math.floor(spatialData.length / 3000));
+  const spatialDistributionData = spatialData
+    .filter((_, index) => index % spatialSampleStride === 0)
+    .map((point, idx) => ({
     id: idx,
     lat: point.geometry.coordinates[1],
     lon: point.geometry.coordinates[0],
@@ -192,9 +191,8 @@ export const PaperVisualizations: React.FC = () => {
           <p className="text-lg text-gray-600">VAAYU India Air Quality Downscaler - Real Model Data</p>
           {modelMetrics && (
             <p className="text-sm text-gray-500 mt-2">
-              Generated: {new Date(modelMetrics.generated).toLocaleDateString()} | 
-              Training Samples: {modelMetrics.training_samples} | 
-              Test Samples: {modelMetrics.test_samples}
+              Training Samples: {modelMetrics.dataset.train_size} |
+              Test Samples: {modelMetrics.dataset.test_size}
             </p>
           )}
         </div>
@@ -212,12 +210,14 @@ export const PaperVisualizations: React.FC = () => {
               <CartesianGrid strokeDasharray="3 3" stroke="#e5e7eb" />
               <XAxis dataKey="metric" />
               <YAxis />
+              <ReferenceLine y={0} stroke="#334155" strokeDasharray="4 4" />
               <Tooltip
                 contentStyle={{
                   backgroundColor: '#f9fafb',
                   border: '1px solid #e5e7eb',
                   borderRadius: '8px',
                 }}
+                formatter={(value) => formatNumericValue(value)}
               />
               <Legend />
               <Bar dataKey="XGBoost" fill={COLORS.XGBoost} radius={[8, 8, 0, 0]} />
@@ -228,15 +228,15 @@ export const PaperVisualizations: React.FC = () => {
           <div className="mt-6 grid grid-cols-3 gap-4 text-sm">
             <div className="bg-blue-50 p-3 rounded">
               <p className="font-semibold text-blue-900">XGBoost (Best Model)</p>
-              <p className="text-gray-600">R²: {modelMetrics?.models.XGBoost.r2.toFixed(4)} | RMSE: {modelMetrics?.models.XGBoost.rmse.toFixed(2)}</p>
+              <p className="text-gray-600">R²: {modelMetrics?.models.XGBoost.test.r2.toFixed(4)} | RMSE: {modelMetrics?.models.XGBoost.test.rmse.toFixed(2)}</p>
             </div>
             <div className="bg-green-50 p-3 rounded">
               <p className="font-semibold text-green-900">Random Forest</p>
-              <p className="text-gray-600">R²: {modelMetrics?.models.RandomForest.r2.toFixed(4)} | RMSE: {modelMetrics?.models.RandomForest.rmse.toFixed(2)}</p>
+              <p className="text-gray-600">R²: {modelMetrics?.models.RandomForest.test.r2.toFixed(4)} | RMSE: {modelMetrics?.models.RandomForest.test.rmse.toFixed(2)}</p>
             </div>
             <div className="bg-amber-50 p-3 rounded">
               <p className="font-semibold text-amber-900">LightGBM</p>
-              <p className="text-gray-600">R²: {modelMetrics?.models.LightGBM.r2.toFixed(4)} | RMSE: {modelMetrics?.models.LightGBM.rmse.toFixed(2)}</p>
+              <p className="text-gray-600">R²: {modelMetrics?.models.LightGBM.test.r2.toFixed(4)} | RMSE: {modelMetrics?.models.LightGBM.test.rmse.toFixed(2)}</p>
             </div>
           </div>
         </div>
@@ -349,9 +349,9 @@ export const PaperVisualizations: React.FC = () => {
           </ResponsiveContainer>
           <div className="mt-6 p-4 bg-purple-50 rounded-lg">
             <p className="text-sm text-gray-700">
-              <span className="font-semibold">Total Features: {modelMetrics?.features_count}</span>
+              <span className="font-semibold">Total Features: {modelMetrics?.dataset.n_features}</span>
               <br />
-              The top features (Latitude, Distance to IGP, AOD) have the highest predictive power for determining air quality levels.
+              Ranked model-native gain importance from the trained XGBoost estimator (not SHAP attribution).
             </p>
           </div>
         </div>
@@ -438,7 +438,7 @@ export const PaperVisualizations: React.FC = () => {
           <div className="mt-8 grid grid-cols-4 gap-4">
             <div className="bg-gradient-to-br from-blue-50 to-blue-100 p-4 rounded-lg">
               <p className="text-sm text-gray-600">Cities Covered</p>
-              <p className="text-2xl font-bold text-blue-900">{modelMetrics?.cities_covered || 0}</p>
+              <p className="text-2xl font-bold text-blue-900">{cities.length}</p>
             </div>
             <div className="bg-gradient-to-br from-purple-50 to-purple-100 p-4 rounded-lg">
               <p className="text-sm text-gray-600">Monitoring Points</p>
@@ -473,17 +473,17 @@ export const PaperVisualizations: React.FC = () => {
               <p className="font-semibold mb-2">Model Configuration</p>
               <ul className="space-y-1 text-blue-100">
                 <li>• Best Model: {modelMetrics?.best_model}</li>
-                <li>• Training Samples: {modelMetrics?.training_samples}</li>
-                <li>• Test Samples: {modelMetrics?.test_samples}</li>
-                <li>• Total Features: {modelMetrics?.features_count}</li>
+                <li>• Training Samples: {modelMetrics?.dataset.train_size}</li>
+                <li>• Test Samples: {modelMetrics?.dataset.test_size}</li>
+                <li>• Total Features: {modelMetrics?.dataset.n_features}</li>
               </ul>
             </div>
             <div>
               <p className="font-semibold mb-2">Data Snapshot</p>
               <ul className="space-y-1 text-blue-100">
-                <li>• Cities Analyzed: {modelMetrics?.cities_covered}</li>
-                <li>• Target Variable: {modelMetrics?.target}</li>
-                <li>• Data Date: {modelMetrics?.generated.split('T')[0]}</li>
+                <li>• Cities Analyzed: {cities.length}</li>
+                <li>• Target Variable: PM2.5</li>
+                <li>• Data Date: Current artifact snapshot</li>
                 <li>• Geographic Focus: All India</li>
               </ul>
             </div>

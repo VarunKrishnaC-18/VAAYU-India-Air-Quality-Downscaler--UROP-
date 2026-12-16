@@ -1,26 +1,94 @@
 {
-  "generated": "2026-04-09T19:04:27.550623",
-  "best_model": "XGBoost",
-  "models": {
-    "XGBoost": {
-      "r2": -0.0045,
-      "rmse": 19.98,
-      "mae": 16.43
+  "project": "VAAYU \u2013 AI-Powered High-Resolution PM2.5 Estimation and Air Quality Mapping Using Ensemble Machine Learning",
+  "model_version": "D4.2-LightGBM",
+  "model_stage": "D5 (frozen spatial inference)",
+  "active_model": {
+    "algorithm": "LightGBM (LGBMRegressor)",
+    "n_estimators": 162,
+    "feature_count": 23,
+    "sha256": "9fcfe538253eda41626a5153c5fdb84eaaef3e93520d045ea3ce59b08536d2cb"
+  },
+  "training": {
+    "period": "2023",
+    "rows": 176140,
+    "cities": 22,
+    "method": "Spatial GroupKFold CV (5 folds, city-disjoint)"
+  },
+  "spatial_cv": {
+    "mean_r2": 0.4819,
+    "std_r2": 0.103,
+    "mean_rmse": 31.2,
+    "mean_mae": 21.87
+  },
+  "temporal_holdout_2024": {
+    "period": "2024",
+    "rows": 173346,
+    "cities": 20,
+    "r2": 0.5315,
+    "rmse": 30.92,
+    "mae": 18.7,
+    "median_absolute_error": 11.65,
+    "mean_bias_error": 2.25,
+    "pearson_r": 0.7453,
+    "spearman_rho": 0.7766
+  },
+  "d5_spatial_inference": {
+    "timestamp_utc": "2024-11-15T06:30:00Z",
+    "timestamp_ist": "2024-11-15 12:00 IST",
+    "grid_resolution_deg": 0.5,
+    "total_cells": 1095,
+    "supported_cells": 930,
+    "caution_cells": 143,
+    "extrapolation_cells": 22,
+    "predicted_pm25_mean": 66.2,
+    "predicted_pm25_std": 36.16,
+    "meteorological_source": "ECMWF ERA5 (Open-Meteo Archive API)"
+  },
+  "model_comparison": {
+    "D4_LightGBM_baseline": {
+      "spatial_cv_r2": 0.4697,
+      "test_r2": 0.5154,
+      "test_rmse": 31.45,
+      "test_mae": 19.07
     },
-    "RandomForest": {
-      "r2": -0.1261,
-      "rmse": 21.15,
-      "mae": 17.56
-    },
-    "LightGBM": {
-      "r2": -0.0185,
-      "rmse": 20.12,
-      "mae": 16.54
+    "D4_2_LightGBM_final": {
+      "spatial_cv_r2": 0.4819,
+      "test_r2": 0.5315,
+      "test_rmse": 30.92,
+      "test_mae": 18.7
     }
   },
-  "training_samples": 200,
-  "test_samples": 50,
-  "features_count": 28,
-  "target": "PM2.5 (\u00b5g/m\u00b3)",
-  "cities_covered": 25
+  "data_integrity": {
+    "d3_dataset_sha256": "98fb8d606b7695c52e713c54493523182596bee81f1271ace1fc6389654281d1",
+    "model_sha256": "9fcfe538253eda41626a5153c5fdb84eaaef3e93520d045ea3ce59b08536d2cb",
+    "leakage_checks": "12/12 PASS",
+    "d5_tests": "20/20 PASS"
+  },
+  "best_model": "LightGBM (D4.2 Frozen)",
+  "training_samples": "176,140 (2023) / 173,346 (2024)",
+  "cities_covered": 22,
+  "features_count": 23,
+  "models": {
+    "5-Fold Spatial GroupKFold CV": {
+      "r2": 0.4819,
+      "rmse": 31.2,
+      "mae": 21.87
+    },
+    "2024 Temporal Holdout": {
+      "r2": 0.5315,
+      "rmse": 30.92,
+      "mae": 18.7
+    },
+    "D4 Baseline (Reference)": {
+      "r2": 0.4697,
+      "rmse": 31.45,
+      "mae": 19.07
+    },
+    "LightGBM": {
+      "r2": 0.5315,
+      "rmse": 30.92,
+      "mae": 18.7,
+      "spatial_cv_r2": 0.4819
+    }
+  }
 }

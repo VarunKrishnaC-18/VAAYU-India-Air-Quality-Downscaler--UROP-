@@ -1,0 +1,72 @@
+{
+  "dataset_sha256": "98fb8d606b7695c52e713c54493523182596bee81f1271ace1fc6389654281d1",
+  "feature_count": 23,
+  "features": [
+    "temp_2m_c",
+    "humidity_pct",
+    "dew_point_c",
+    "wind_speed_kmh",
+    "surface_pressure_hpa",
+    "precipitation_mm",
+    "cloud_cover_pct",
+    "solar_radiation_wm2",
+    "wind_dir_sin",
+    "wind_dir_cos",
+    "dew_point_depression",
+    "latitude",
+    "longitude",
+    "hour",
+    "day_of_week",
+    "month",
+    "day_of_year",
+    "is_weekend",
+    "season",
+    "hour_sin",
+    "hour_cos",
+    "day_of_year_sin",
+    "day_of_year_cos"
+  ],
+  "selected_model": "LightGBM",
+  "hyperparameters": {
+    "learning_rate": 0.08,
+    "num_leaves": 95,
+    "max_depth": -1,
+    "min_child_samples": 50,
+    "subsample": 0.9,
+    "colsample_bytree": 0.7,
+    "reg_alpha": 0.05,
+    "reg_lambda": 3.0,
+    "n_estimators": 500,
+    "recommended_n_estimators": 162
+  },
+  "final_estimators": 162,
+  "training_period": "2023-01-01 to 2023-12-31",
+  "test_period": "2024-01-01 to 2024-12-31",
+  "training_rows": 176140,
+  "test_rows": 173346,
+  "random_seed": 42,
+  "environment": {
+    "python_version": "3.14.2 (v3.14.2:df793163d58, Dec  5 2025, 12:18:06) [Clang 16.0.0 (clang-1600.0.26.6)]",
+    "platform": "macOS-15.5-arm64-arm-64bit-Mach-O"
+  },
+  "spatial_cv_metrics": {
+    "model": "LightGBM",
+    "mean_r2": 0.4819284,
+    "std_r2": 0.10295482077999069,
+    "mean_rmse": 31.197900000000004,
+    "std_rmse": 5.189010486402971,
+    "mean_mae": 21.871879999999997,
+    "std_mae": 3.8391345209044188,
+    "median_best_iteration": 162
+  },
+  "test_metrics": {
+    "r2": 0.531475,
+    "rmse": 30.9204,
+    "mae": 18.702,
+    "median_absolute_error": 11.6509,
+    "mean_bias_error": 2.2535,
+    "pearson_r": 0.7453,
+    "spearman_rho": 0.7766,
+    "n_samples": 173346
+  }
+}

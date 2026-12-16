@@ -1,0 +1,30 @@
+{
+  "model": "LightGBM",
+  "n_samples": 5000,
+  "status": "PASS",
+  "mean_abs_shap": {
+    "day_of_year_cos": 12.716978,
+    "latitude": 8.596642,
+    "surface_pressure_hpa": 7.147611,
+    "dew_point_c": 4.579279,
+    "longitude": 4.540318,
+    "day_of_year": 3.199895,
+    "wind_speed_kmh": 2.868945,
+    "day_of_year_sin": 2.321105,
+    "hour": 2.124935,
+    "solar_radiation_wm2": 2.056838,
+    "cloud_cover_pct": 1.770985,
+    "temp_2m_c": 1.688693,
+    "dew_point_depression": 1.381476,
+    "hour_sin": 1.326854,
+    "humidity_pct": 0.903405,
+    "precipitation_mm": 0.856378,
+    "wind_dir_sin": 0.61456,
+    "hour_cos": 0.58457,
+    "wind_dir_cos": 0.527363,
+    "day_of_week": 0.490892,
+    "month": 0.335975,
+    "season": 0.31302,
+    "is_weekend": 0.035878
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "d3_dataset_path": "/Users/varunkrishnac/Downloads/VAAYU-India-Air-Quality-Downscaler--main/vaayu_ml/authoritative_data/vaayu_authoritative_joined_dataset.csv",
+  "d3_dataset_checksum": "98fb8d606b7695c52e713c54493523182596bee81f1271ace1fc6389654281d1",
+  "feature_list": [
+    "temp_2m_c",
+    "humidity_pct",
+    "dew_point_c",
+    "wind_speed_kmh",
+    "surface_pressure_hpa",
+    "precipitation_mm",
+    "cloud_cover_pct",
+    "solar_radiation_wm2",
+    "wind_dir_sin",
+    "wind_dir_cos",
+    "dew_point_depression",
+    "latitude",
+    "longitude",
+    "hour",
+    "day_of_week",
+    "month",
+    "day_of_year",
+    "is_weekend",
+    "season",
+    "hour_sin",
+    "hour_cos",
+    "day_of_year_sin",
+    "day_of_year_cos"
+  ],
+  "feature_count": 23,
+  "target": "pm25_city_mean",
+  "training_year": 2023,
+  "test_year": 2024,
+  "groupkfold_config": {
+    "n_splits": 5,
+    "group_col": "canonical_city"
+  },
+  "random_seeds": {
+    "global": 42,
+    "xgboost": 42,
+    "lightgbm": 42,
+    "random_forest": 42
+  },
+  "model_params": {
+    "XGBoost": {
+      "n_estimators": 1000,
+      "learning_rate": 0.05,
+      "max_depth": 7,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "reg_alpha": 0.1,
+      "reg_lambda": 1.0,
+      "min_child_weight": 5,
+      "early_stopping_rounds": 50,
+      "tree_method": "hist"
+    },
+    "LightGBM": {
+      "n_estimators": 1000,
+      "learning_rate": 0.05,
+      "num_leaves": 63,
+      "min_child_samples": 20,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "reg_alpha": 0.1,
+      "reg_lambda": 1.0,
+      "early_stopping": 50
+    },
+    "RandomForest": {
+      "n_estimators": 300,
+      "max_depth": 20,
+      "min_samples_leaf": 5,
+      "max_features": 0.6
+    }
+  },
+  "library_versions": {
+    "python": "3.14.2",
+    "pandas": "2.3.3",
+    "numpy": "2.3.5",
+    "xgboost": "3.2.0",
+    "lightgbm": "4.6.0",
+    "sklearn": "1.5.2",
+    "shap": "0.51.0"
+  },
+  "execution_timestamp": "2026-09-25T14:16:00.303781+00:00",
+  "selected_model": "LightGBM",
+  "selection_criterion": "highest mean spatial GroupKFold R\u00b2"
+}

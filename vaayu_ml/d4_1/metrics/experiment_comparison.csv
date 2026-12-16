@@ -1,0 +1,6 @@
+experiment,spatial_cv_r2,spatial_cv_std,spatial_cv_rmse,spatial_cv_mae,test_r2,test_rmse,test_mae,best_params,n_estimators
+D4_BASE,0.36141199999999996,0.3116900438223845,33.57268,23.252460000000003,0.515438,31.4452,19.0669,,
+D4.1-A,0.4871790000000001,0.1023257249317101,31.049580000000002,21.70866,0.537236,30.7297,18.6516,"{'learning_rate': 0.08, 'num_leaves': 31, 'max_depth': 9, 'min_child_samples': 20, 'subsample': 0.9, 'colsample_bytree': 0.7, 'reg_alpha': 0.0, 'reg_lambda': 1.0, 'n_estimators': 800, 'recommended_n_estimators': 280}",280.0
+D4.1-B,0.4662288,0.14721292322401588,31.46108,22.02624,0.53122,30.9289,18.6273,,197.0
+D4.1-C,0.4792478,0.10606073051869858,31.330219999999997,21.91424,0.536145,30.7659,18.557,,205.0
+D4.1-D,0.483366,0.11541147937878625,31.130380000000002,21.69092,0.530603,30.9492,18.6007,"{'learning_rate': 0.05, 'num_leaves': 63, 'max_depth': -1, 'min_child_samples': 20, 'subsample': 0.8, 'colsample_bytree': 0.8, 'reg_alpha': 0.1, 'reg_lambda': 1.0, 'n_estimators': 500, 'recommended_n_estimators': 153}",180.0

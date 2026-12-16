@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "checks": {
+    "file_exists_catalog": true,
+    "file_exists_provenance": true,
+    "file_exists_station_hr": true,
+    "file_exists_station_qc": true,
+    "file_exists_city_hr": true,
+    "file_exists_city_cov": true,
+    "file_exists_joined": true,
+    "no_duplicate_station_hour": true,
+    "pm25_physical_bounds": true,
+    "no_duplicate_city_hour": true,
+    "timestamps_monotonic": true,
+    "no_duplicate_joined_keys": true,
+    "target_pm25_no_nulls": true,
+    "meteo_no_nulls": true,
+    "no_aod_in_joined": true,
+    "provenance_source_cpcb": true,
+    "provenance_no_openaq": true,
+    "provenance_no_imputation": true
+  }
+}

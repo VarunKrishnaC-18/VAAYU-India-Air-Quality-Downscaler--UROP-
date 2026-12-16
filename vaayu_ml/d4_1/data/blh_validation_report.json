@@ -1,0 +1,41 @@
+{
+  "duplicate_city_hour": 0,
+  "openmeteo_gap_note": "Open-Meteo ERA5 archive has an interim processing gap for 2024-H1 (Jan-Jun 2024)",
+  "n_null": 96096,
+  "n_negative": 0,
+  "n_extreme": 0,
+  "min_blh": 10.0,
+  "max_blh": 5150.0,
+  "mean_blh": 473.99015772478884,
+  "years_present": [
+    2023,
+    2024
+  ],
+  "cities_present": [
+    "Agartala",
+    "Ahmedabad",
+    "Bengaluru",
+    "Bhopal",
+    "Bhubaneswar",
+    "Chandigarh",
+    "Chennai",
+    "Dehradun",
+    "Delhi",
+    "Gangtok",
+    "Gurugram",
+    "Guwahati",
+    "Hyderabad",
+    "Jaipur",
+    "Kolkata",
+    "Lucknow",
+    "Mumbai",
+    "Patna",
+    "Raipur",
+    "Shillong",
+    "Thiruvananthapuram",
+    "Visakhapatnam"
+  ],
+  "n_cities": 22,
+  "status": "PASS",
+  "issues": []
+}
