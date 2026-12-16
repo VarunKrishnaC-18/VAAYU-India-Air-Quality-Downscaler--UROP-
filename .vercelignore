@@ -1,0 +1,37 @@
+# Vercel: do not upload these paths at all.
+# Keeps the deployment bundle small and avoids the 500 MB function limit.
+
+# Development and test files
+tests/
+legacy/
+paper_visualizations/
+
+# Python virtual environment
+.venv/
+
+# Node modules
+node_modules/
+
+# Large raw data directories (hundreds of MB, not needed for inference)
+vaayu_ml/authoritative_data/cpcb_raw/
+vaayu_ml/authoritative_data/raw_meteorology/
+vaayu_ml/authoritative_data/raw_openaq/
+
+# Large intermediate datasets (gitignored locally but listed here for safety)
+vaayu_ml/authoritative_data/vaayu_authoritative_joined_dataset.csv
+vaayu_ml/authoritative_data/cpcb_pm25_station_hourly.csv
+vaayu_ml/authoritative_data/authoritative_meteorology_hourly.csv
+vaayu_ml/authoritative_data/cpcb_pm25_city_hourly.csv
+
+# Superseded model PKL files (not needed for inference)
+vaayu_ml/d4/models/
+vaayu_ml/d4_1/models/
+
+# SHAP numpy arrays (large binary, pre-computed JSON is used instead)
+vaayu_ml/d4/shap/shap_values.npy
+vaayu_ml/d4_1/shap/shap_values.npy
+vaayu_ml/d4_2/shap/shap_values.npy
+
+# Scratch and temporary files
+scratch_eval.js
+cpcb_main.js
