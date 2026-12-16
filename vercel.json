@@ -1,17 +1,4 @@
 {
-  "functions": {
-    "backend/main.py": {
-      "maxDuration": 30,
-      "excludeFiles": "vaayu_ml/**/shap_values.npy"
-    }
-  },
   "buildCommand": "npm run build",
-  "outputDirectory": "dist",
-  "rewrites": [
-    { "source": "/api/(.*)", "destination": "/backend/main.py" },
-    { "source": "/cities", "destination": "/backend/main.py" },
-    { "source": "/map", "destination": "/backend/main.py" },
-    { "source": "/metrics", "destination": "/backend/main.py" },
-    { "source": "/predict", "destination": "/backend/main.py" }
-  ]
+  "outputDirectory": "dist"
 }
